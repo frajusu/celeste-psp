@@ -109,9 +109,15 @@ echo "linking..."
 psp-gcc "${CFLAGS[@]}" "${OBJS[@]}" -o "$OUTDIR/celeste.elf" "${LIBS[@]}" || { echo "LINK FAILED"; exit 1; }
 psp-fixup-imports "$OUTDIR/celeste.elf" || exit 1
 psp-prxgen "$OUTDIR/celeste.elf" "$OUTDIR/celeste.prx" || exit 1
-mksfoex -d MEMSIZE=1 'Celeste' "$OUTDIR/PARAM.SFO" || exit 1
-pack-pbp "$OUTDIR/EBOOT.PBP" "$OUTDIR/PARAM.SFO" "$ART/ICON0.PNG" NULL NULL "$ART/PIC1.PNG" NULL "$OUTDIR/celeste.prx" NULL || exit 1
+# Two EBOOT variants: PSP-1000 uses MEMSIZE=1; PSP-2000/3000/Street uses MEMSIZE=0
+# (32 MB mode) so the PSP-1000-tuned memory/GC limits do not hurt 64 MB consoles.
+mksfoex -d MEMSIZE=1 'Celeste' "$OUTDIR/PARAM-PSP1000.SFO" || exit 1
+pack-pbp "$OUTDIR/EBOOT-PSP1000.PBP" "$OUTDIR/PARAM-PSP1000.SFO" "$ART/ICON0.PNG" NULL NULL "$ART/PIC1.PNG" NULL "$OUTDIR/celeste.prx" NULL || exit 1
+mksfoex -d MEMSIZE=0 'Celeste' "$OUTDIR/PARAM-PSP2000-3000.SFO" || exit 1
+pack-pbp "$OUTDIR/EBOOT-PSP2000-3000.PBP" "$OUTDIR/PARAM-PSP2000-3000.SFO" "$ART/ICON0.PNG" NULL NULL "$ART/PIC1.PNG" NULL "$OUTDIR/celeste.prx" NULL || exit 1
 mkdir -p "$ROOT/dist"
-cp -f "$OUTDIR/EBOOT.PBP" "$ROOT/dist/EBOOT.PBP"
-echo "built $ROOT/dist/EBOOT.PBP"
-ls -la "$ROOT/dist/EBOOT.PBP"
+cp -f "$OUTDIR/EBOOT-PSP1000.PBP" "$ROOT/dist/EBOOT-PSP1000.PBP"
+cp -f "$OUTDIR/EBOOT-PSP2000-3000.PBP" "$ROOT/dist/EBOOT-PSP2000-3000.PBP"
+echo "built $ROOT/dist/EBOOT-PSP1000.PBP"
+echo "built $ROOT/dist/EBOOT-PSP2000-3000.PBP"
+ls -la "$ROOT/dist/EBOOT-PSP1000.PBP" "$ROOT/dist/EBOOT-PSP2000-3000.PBP"

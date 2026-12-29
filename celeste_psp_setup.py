@@ -9,13 +9,15 @@ It guides you through everything needed to play on a PSP:
   1. finds your purchased Celeste (Steam) installation,
   2. installs the Python packages (`numpy`, `Pillow`) if missing,
   3. installs the .NET 8 SDK if missing (local user install, no admin needed),
-  4. downloads the prebuilt EBOOT.PBP from release v1.3 if dist/EBOOT.PBP is missing,
+  4. lets you choose your PSP model (PSP-1000 or PSP-2000/3000/Street) and
+     downloads the matching prebuilt EBOOT.PBP from release v1.4 if needed,
   5. runs the existing asset scripts:
        - Windows:     prepare_assets.py + prepare_audio.py
        - macOS/Linux: prepare_assets.py + prepare_audio_unix.py
   6. tells you exactly which files to copy to the PSP.
 
-Options: --celeste-dir DIR (skip path prompt), --check (only inspect, change nothing).
+Options: --celeste-dir DIR (skip path prompt), --psp-model 1000|2000,
+         --check (only inspect, change nothing).
 """
 import argparse
 import os
@@ -30,8 +32,12 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 TOOLS = HERE / "celeste-gate0" / "tools"
 DIST = HERE / "dist"
-EBOOT_VERSION = "v1.3"
-EBOOT_URL = "https://github.com/frajusu/celeste-psp/releases/download/%s/EBOOT.PBP" % EBOOT_VERSION
+EBOOT_VERSION = "v1.4"
+EBOOT_RELEASE_URL = "https://github.com/frajusu/celeste-psp/releases/download/%s" % EBOOT_VERSION
+PSP_MODELS = {
+    "1000": ("PSP-1000", "EBOOT-PSP1000.PBP"),
+    "2000": ("PSP-2000 / PSP-3000 / PSP Street", "EBOOT-PSP2000-3000.PBP"),
+}
 
 
 def hr(title):
@@ -48,7 +54,7 @@ def ask_yes_no(question, default=True):
         return default
     if not ans:
         return default
-    return ans in ("y", "yes", "s", "si", "sí", "o", "oui")
+    return ans in ("y", "yes", "s", "si", "o", "oui")
 
 
 def run(cmd, env=None, cwd=None):
@@ -131,7 +137,7 @@ def ask_celeste_dir(cli_dir):
         return d.resolve()
     found = detect_celeste()
     if found:
-        print("Celeste detectado en: %s" % found)
+        print("Celeste detected at: %s" % found)
         if ask_yes_no("Use this Celeste installation?", True):
             return found
     else:
@@ -256,43 +262,71 @@ def install_dotnet(auto):
 def ensure_dotnet(auto):
     exe = dotnet_path()
     if exe and dotnet_has_8(exe):
-        print("SDK .NET 8 encontrado: %s" % exe)
+        print(".NET 8 SDK found: %s" % exe)
         return exe
     if exe:
         print("Found dotnet at %s but it is not SDK 8.x." % exe)
     return install_dotnet(auto)
 
 
-def ensure_eboot(auto):
+def ask_psp_model(cli_model):
+    if cli_model:
+        return cli_model
+    print("Which PSP model are you using?")
+    print("  1) PSP-1000")
+    print("  2) PSP-2000 / PSP-3000 / PSP Street")
+    print("The installer downloads the matching EBOOT.PBP (both use the same game data).")
+    while True:
+        try:
+            ans = input("Select [1/2] (default 2): ").strip().lower()
+        except EOFError:
+            return "2000"
+        if ans in ("", "2", "2000", "3000", "psp2000", "psp3000", "psp-2000", "psp-3000"):
+            return "2000"
+        if ans in ("1", "1000", "psp1000", "psp-1000"):
+            return "1000"
+        print("Please enter 1 or 2.")
+
+
+def ensure_eboot(auto, psp_model):
+    label, asset = PSP_MODELS[psp_model]
     p = DIST / "EBOOT.PBP"
-    if p.is_file() and p.stat().st_size > 1000000:
-        print("EBOOT.PBP ya existe en dist/.")
+    cached = DIST / asset
+    url = "%s/%s" % (EBOOT_RELEASE_URL, asset)
+    if cached.is_file() and cached.stat().st_size > 1000000:
+        shutil.copyfile(str(cached), str(p))
+        print("EBOOT.PBP for %s ready: %s (%d bytes)." % (label, p, p.stat().st_size))
         return p
-    print("EBOOT.PBP is not in dist/; downloading it from release %s." % EBOOT_VERSION)
+    print("Downloading the EBOOT for %s from release %s ..." % (label, EBOOT_VERSION))
     if not auto:
+        if p.is_file() and p.stat().st_size > 1000000:
+            print("Using existing dist/EBOOT.PBP (not verified for %s in --check mode)." % label)
+            return p
         return None
     try:
         DIST.mkdir(parents=True, exist_ok=True)
-        tmp = p.with_suffix(".part")
-        print("Downloading %s ..." % EBOOT_URL)
-        req = urllib.request.Request(EBOOT_URL, headers={"User-Agent": "celeste-psp-setup"})
+        tmp = cached.with_suffix(".part")
+        req = urllib.request.Request(url, headers={"User-Agent": "celeste-psp-setup"})
         with urllib.request.urlopen(req, timeout=120) as r, open(str(tmp), "wb") as f:
             shutil.copyfileobj(r, f)
         if tmp.stat().st_size < 1000000:
             tmp.unlink(missing_ok=True)
-            raise RuntimeError("descarga demasiado chica")
-        os.replace(str(tmp), str(p))
-        print("EBOOT.PBP descargado (%d bytes)." % p.stat().st_size)
+            raise RuntimeError("download too small")
+        os.replace(str(tmp), str(cached))
+        shutil.copyfile(str(cached), str(p))
+        print("EBOOT.PBP for %s downloaded: %s (%d bytes)." % (label, p, p.stat().st_size))
         return p
     except Exception as e:
         print("Could not download the EBOOT automatically: %s" % e)
-        print("Download it manually from https://github.com/frajusu/celeste-psp/releases/tag/%s and save it as dist/EBOOT.PBP." % EBOOT_VERSION)
+        print("Download %s manually from https://github.com/frajusu/celeste-psp/releases/tag/%s and save it as dist/EBOOT.PBP." % (asset, EBOOT_VERSION))
+        if p.is_file() and p.stat().st_size > 1000000:
+            print("Using existing dist/EBOOT.PBP (make sure it matches your PSP model).")
+            return p
         return None
-
 
 def maybe_skip_existing(path, label):
     if path.is_file() and path.stat().st_size > 100000:
-        print("%s ya existe (%d MB)." % (label, path.stat().st_size // (1024 * 1024)))
+        print("%s already exists (%d MB)." % (label, path.stat().st_size // (1024 * 1024)))
         if not ask_yes_no("Regenerate it?", False):
             return True  # skip
     return False  # run
@@ -301,6 +335,7 @@ def maybe_skip_existing(path, label):
 def main():
     ap = argparse.ArgumentParser(description="Celeste PSP interactive setup")
     ap.add_argument("--celeste-dir", default="", help="Celeste folder (skip prompt)")
+    ap.add_argument("--psp-model", choices=("1000", "2000"), default="", help="PSP model family: 1000 or 2000/3000/Street (skip prompt)")
     ap.add_argument("--check", action="store_true", help="only show detected paths/dependencies; do not install or build")
     args = ap.parse_args()
     auto = not args.check
@@ -329,7 +364,8 @@ def main():
         print("Warning: without the .NET 8 SDK content.xpk cannot be generated (prepare_assets.py will fail).")
 
     hr("4/5  EBOOT.PBP")
-    eboot = ensure_eboot(auto)
+    psp_model = ask_psp_model(args.psp_model)
+    eboot = ensure_eboot(auto, psp_model)
 
     if args.check:
         print("\n--check: nothing was installed or generated.")
@@ -347,7 +383,7 @@ def main():
     env["CELESTE_CONTENT"] = str(content)
     env["DOTNET"] = str(dotnet)
 
-    hr("5/5  Preparando data/ (puede tardar varios minutos)")
+    hr("5/5  Preparing data/ (this may take several minutes)")
     out_content = DIST / "data" / "content.xpk"
     if not maybe_skip_existing(out_content, "dist/data/content.xpk"):
         run([sys.executable, str(TOOLS / "prepare_assets.py"), "--celeste-dir", str(celeste)], env=env, cwd=HERE)
@@ -397,7 +433,7 @@ On the Memory Stick they should look like this:
   PSP/GAME/CELESTE/data/content.xpk
   PSP/GAME/CELESTE/data/audio.pak
 
-On the PSP, you can turn off Fondo (BG) and Animaciones in Opciones for better performance.
+On the PSP, you can turn off Background (BG) and Animations in Options for better performance.
 """)
     return 0
 

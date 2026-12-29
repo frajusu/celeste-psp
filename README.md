@@ -13,7 +13,7 @@ purchased copy of Celeste (Steam). The setup script bakes your copy into
 - **Python 3.8+** installed on your PC.
 - Your own purchased copy of **Celeste** installed with Steam.
 - Internet connection (the script downloads missing Python packages, the .NET 8 SDK if needed,
-  and the prebuilt `EBOOT.PBP` from the v1.3 release).
+  and the prebuilt `EBOOT.PBP` for your PSP model from the v1.4 release).
 - Windows, macOS or Linux.
 
 You do **not** need to install `numpy`, `Pillow`, the .NET SDK, or download the EBOOT by hand:
@@ -41,8 +41,14 @@ The script will ask you a few simple questions and do everything else:
 - finds your Celeste installation automatically (or asks you for its folder),
 - installs `numpy` and `Pillow` with `pip` if they are missing,
 - installs the **.NET 8 SDK** locally (`~/.dotnet`) if it is missing,
-- downloads the prebuilt `EBOOT.PBP` from release `v1.3` into `dist/EBOOT.PBP`,
+- lets you choose your PSP model (**PSP-1000** or **PSP-2000 / PSP-3000 / PSP Street**) and
+  downloads the matching `EBOOT.PBP` from release `v1.4` into `dist/EBOOT.PBP`,
 - generates `dist/data/content.xpk` and `dist/data/audio.pak` from your Celeste copy.
+
+Two EBOOT builds are published with each release: `EBOOT-PSP1000.PBP` (PSP-1000) and
+`EBOOT-PSP2000-3000.PBP` (PSP-2000/3000/Street). They use identical game code; the
+PSP-2000/3000 build runs in 32 MB memory mode so the PSP-1000-tuned memory/GC limits do not
+hurt performance on 64 MB consoles. Use the build that matches your PSP model.
 
 It may take several minutes (the audio conversion is the slowest part). When it finishes it prints
 the three files you need to copy. If a file already exists it asks whether to regenerate it.
@@ -79,8 +85,11 @@ performance for a real PSP-1000:
 - macOS/Linux use `prepare_audio_unix.py` (`.NET 8` + the game's native `libfmod.dylib` /
   `libfmod.so`). The script locates it automatically; if auto-detection fails, set `FMOD_LIB` to
   its path. On Apple Silicon the script installs the x64 .NET SDK (via Rosetta) to match Celeste.
-- The prebuilt `EBOOT.PBP` from the release is enough to play; rebuilding the EBOOT from source
-  with `build.sh` requires pspdev and is optional.
+- The prebuilt `EBOOT.PBP` from the release is enough to play; if you copy it manually from
+  the release page, download `EBOOT-PSP1000.PBP` for PSP-1000 or `EBOOT-PSP2000-3000.PBP` for
+  PSP-2000/3000/Street and rename it to `EBOOT.PBP`.
+- Rebuilding the EBOOTs from source with `build.sh` requires pspdev and is optional; it builds
+  both variants into `dist/`.
 - The individual scripts remain in `celeste-gate0/tools/` for advanced/manual use; you do not
   need to call them directly.
 
