@@ -11,7 +11,6 @@
 #define MAX_SNAP        32
 #define MAX_ENVS        14
 #define MAX_PARAM       10
-#define MAX_CHILD_INST  8
 #define RING_FRAMES     8192
 #define RING_MASK       (RING_FRAMES - 1)
 #define BLOCK_FRAMES    1024
@@ -142,7 +141,6 @@ typedef struct {
     int16_t  envGlobal[MAX_ENVS]; uint8_t envN;
     uint8_t  envPhase[MAX_ENVS]; float envT[MAX_ENVS]; float envVal[MAX_ENVS]; float envRelStart[MAX_ENVS];
     /* children */
-    int16_t  childIdx[MAX_CHILD_INST]; uint8_t childN;
     uint8_t  trigState[TRIG_BYTES];
     float    stopTimer;
     uint16_t pickSeq[4];
@@ -956,14 +954,22 @@ static void inst_free_slot(int slot) {
     in->state = 0; in->inUse = 0;
 }
 
+/* Port (PSP): nested child instances are found by scanning the instance table.  The old
+ * fixed-size child list was never pruned when a child finished on its own, so stale
+ * entries filled it and later nested children (e.g. looping sounds under a parameter
+ * trigger) were not tracked: they survived the parent and accumulated forever. */
+static int inst_is_live_child(int parent, int child) {
+    if (child < 0 || child >= MAX_INST) return 0;
+    Inst *c = &g_inst[child];
+    return c->state != 0 && c->inUse && c->parent == parent;
+}
+
 /* 1 if the instance still has something alive: a voice, a live nested child instance or an owned snapshot. */
-static int inst_has_activity(Inst *in, int slot) {
+static int inst_has_activity(int slot) {
     for (int i = 0; i < MAX_VOICES; i++)
         if (g_voices[i].active && g_voices[i].instIdx == slot) return 1;
-    for (int c = 0; c < in->childN; c++) {
-        int ci = in->childIdx[c];
-        if (ci >= 0 && ci < MAX_INST && g_inst[ci].state != 0 && g_inst[ci].parent == slot) return 1;
-    }
+    for (int ci = 0; ci < MAX_INST; ci++)
+        if (inst_is_live_child(slot, ci)) return 1;
     for (int s = 0; s < MAX_SNAP; s++)
         if (g_snap[s].active && g_snap[s].ownerInst == slot) return 1;
     return 0;
@@ -978,12 +984,9 @@ static void finalize_inst(int slot) {
             g_snap[i].active = 0;
         }
     }
-    for (int c = 0; c < in->childN; c++) {
-        int ci = in->childIdx[c];
-        /* a child that already ended on its own frees its slot; only touch it if it is still ours */
-        if (ci >= 0 && ci < MAX_INST && g_inst[ci].state != 0 && g_inst[ci].parent == slot) { g_inst[ci].parent = -1; finalize_inst(ci); }
+    for (int ci = 0; ci < MAX_INST; ci++) {
+        if (inst_is_live_child(slot, ci)) { g_inst[ci].parent = -1; finalize_inst(ci); }
     }
-    in->childN = 0;
     if (in->isChild) { inst_free_slot(slot); }
     else {
         in->state = 3; /* completed, wait release */
@@ -996,11 +999,9 @@ static void restart_inst(int slot) {
     inst_kill_voices(slot);
     for (int i = 0; i < MAX_SNAP; i++)
         if (g_snap[i].active && g_snap[i].ownerInst == slot) g_snap[i].active = 0;
-    for (int c = 0; c < in->childN; c++) {
-        int ci = in->childIdx[c];
-        if (ci >= 0 && ci < MAX_INST && g_inst[ci].state != 0 && g_inst[ci].parent == slot) { g_inst[ci].parent = -1; finalize_inst(ci); }
+    for (int ci = 0; ci < MAX_INST; ci++) {
+        if (inst_is_live_child(slot, ci)) { g_inst[ci].parent = -1; finalize_inst(ci); }
     }
-    in->childN = 0;
     memset(in->trigState, 0, sizeof(in->trigState));
     for (int i = 0; i < MAX_ENVS; i++) { in->envPhase[i] = 0; in->envT[i] = 0.0f; in->envVal[i] = 0.0f; in->envRelStart[i] = 0.0f; }
     in->stopTimer = 0.0f; in->started = 0; in->playhead = 0u; in->blockBase = 0u;
@@ -1089,7 +1090,6 @@ static void fire_node(Inst *in, int slot, int nodeG, float inhGainDb, float inhP
             for (uint16_t p = 0; p < c->paramCount; p++)
                 for (uint16_t q = 0; q < in->paramCount; q++)
                     if (c->paramHashes[p] == in->paramHashes[q]) { c->params[p] = in->params[q]; break; }
-            if (in->childN < MAX_CHILD_INST) in->childIdx[in->childN++] = (int16_t)ci;
             inst_start_common(c, ci);
         }
     } else if (n->kind == 5) { /* SNAPSHOT node */
@@ -1249,9 +1249,8 @@ static void trigger_scan(Inst *in, int slot, uint32_t prevP, uint32_t newP, int 
                         if (g_adsr[ai].prop == 3) { int s = env_find(in, ai); if (s >= 0) env_release(in, s, NULL); }
                     }
                 } else if (n->kind == 4) {
-                    for (int ci = 0; ci < in->childN; ci++) {
-                        int cs = in->childIdx[ci];
-                        if (cs >= 0 && g_inst[cs].state && g_inst[cs].parent == slot && g_inst[cs].parentNode == (int)tg->nodeIdx) stop_inst(cs, 1);
+                    for (int cs = 0; cs < MAX_INST; cs++) {
+                        if (inst_is_live_child(slot, cs) && g_inst[cs].parentNode == (int)tg->nodeIdx) stop_inst(cs, 1);
                     }
                 }
             }
@@ -1293,7 +1292,7 @@ static void tick_inst(Inst *in, int slot, int frames, float dt) {
         trigger_scan(in, slot, baseP, newStart, 0);
         /* one-shot events without timeline length (footstep, landing, grab, debris...): the event is over
          * once nothing it spawned is alive; otherwise a fire-and-forget instance would hold its slot forever. */
-        if (ev->lengthFrames == 0 && ev->oneshot && in->released && !inst_has_activity(in, slot)) {
+        if (ev->lengthFrames == 0 && ev->oneshot && in->released && !inst_has_activity(slot)) {
             finalize_inst(slot);
             return;
         }
@@ -1372,7 +1371,7 @@ static uint16_t g_hGen[CEL_HANDLES];
 static volatile uint8_t g_hState[CEL_HANDLES], g_hPaused[CEL_HANDLES];
 static uint64_t g_hUsed;
 static uint32_t g_cmdDrop, g_hFull;
-static void propagate_param(Inst *in, uint32_t hash, int len, float value);
+static void propagate_param(int slot, uint32_t hash, int len, float value);
 static void cel_cmd_push(uint32_t op, int h, float a, float b, float c, uint32_t u, int32_t v) {
     uint32_t head = g_cmdHead, tail = g_cmdTail;
     if (head - tail >= CEL_CMDQ) { g_cmdDrop++; return; }
@@ -1431,7 +1430,7 @@ static void cel_cmd_exec(const CelCmd *m) {
                     in->params[p] = m->a; break;
                 }
             }
-            propagate_param(in, hash, len, m->a);
+            propagate_param(slot, hash, len, m->a);
         }
         break;
     case CEL_CMD_POS:
@@ -1763,10 +1762,9 @@ int cel_audio_instance_set_volume(int handle, float vol) {
     if (h >= 0) cel_cmd_push(CEL_CMD_VOLUME, h, vol, 0.0f, 0.0f, 0u, 0);
     return 0;
 }
-static void propagate_param(Inst *in, uint32_t hash, int len, float value) {
-    for (int c = 0; c < in->childN; c++) {
-        int cs = in->childIdx[c];
-        if (cs < 0 || g_inst[cs].state == 0) continue;
+static void propagate_param(int slot, uint32_t hash, int len, float value) {
+    for (int cs = 0; cs < MAX_INST; cs++) {
+        if (!inst_is_live_child(slot, cs)) continue;
         Inst *ch = &g_inst[cs];
         for (uint16_t p = 0; p < ch->paramCount; p++) {
             if (ch->paramHashes[p] == hash) {
@@ -1774,7 +1772,7 @@ static void propagate_param(Inst *in, uint32_t hash, int len, float value) {
                 if (g_param[cev->paramOff + p].nameLen == (uint16_t)len) ch->params[p] = value;
             }
         }
-        propagate_param(ch, hash, len, value);
+        propagate_param(cs, hash, len, value);
     }
 }
 int cel_audio_instance_set_param(int handle, uint32_t hash, int len, float value) {
