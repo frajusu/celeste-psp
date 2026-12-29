@@ -111,7 +111,7 @@ Useful options:
 ### 4. Prepare `audio.pak` (sound and music)
 
 ```bash
-python celeste-gate0/tools/prepare_audio.py
+python celeste-gate0/tools/prepare_audio.py --celeste-dir "C:\Program Files (x86)\Steam\steamapps\common\Celeste"
 ```
 
 This parses Celeste's FMOD banks (`Content/FMOD/Desktop`), compiles the event database
