@@ -8,25 +8,6 @@ C# -> IL2C -> C -> `psp-gcc` -> `EBOOT.PBP`.
 purchased copy of Celeste (Steam). The scripts in `celeste-gate0/tools/` bake your copy into
 `data/content.xpk` (graphics, maps, dialog) and `data/audio.pak` (converted FMOD audio).
 
-## Repository layout
-
-- `mgrt/` - toolkit fork with the PSP runtime (GU renderer, audio engine, tile fast paths, memory
-  management). `mgrt/build/games/celeste/gen/` holds the generated + patched C compiled into the
-  game; `mgrt/local.mk` points at the game project and content folder.
-- `mgrt/build/games/celeste/assets.txt` - asset list used by the content baker.
-- `celeste-gate0/scan-src/` - decompiled and port-adapted game source (C#).
-- `celeste-gate0/src/` - original decompiled source before the PSP port adaptations.
-- `celeste-gate0/psp_art/` - `ICON0.PNG` and `PIC1.PNG` used when packing the EBOOT.
-- `celeste-gate0/tools/` - asset preparation scripts:
-  - `prepare_assets.py` - one-shot pipeline for `dist/data/content.xpk`.
-  - `bake_pages.py`, `bake_skybox.py`, `bake_vtx.py`, `make_mgcb.py`, `compress_vt.py` - individual
-    baking steps (also usable separately).
-  - `prepare_audio.py`, `audio_parse.py`, `audio/compile_events.py`, `audio/AudioPackBuilder.cs` -
-    FMOD bank parsing and `dist/data/audio.pak` builder.
-  - `compress_pages.py`, `bake_pages128.py`, `patch_xpk_pages.py`, `patch_audio_db.py` - optional
-    experimental variants.
-- `build.sh` / `build.ps1` - build `dist/EBOOT.PBP`.
-
 ## Requirements
 
 ### To prepare the game data (from your own Celeste copy)
@@ -165,37 +146,6 @@ PSP/GAME/CELESTE/
    - **Animaciones**: `On` plays decorative animations; `Off` freezes non-player animations
      (dream blocks, tiles, floating debris, lamps, etc.). The player stays animated.
 4. The options are saved next to the EBOOT in `bg.cfg` and `anim.cfg`.
-
-### 8. Troubleshooting
-
-- **`content.xpk not found` / black screen:** check that `data/content.xpk` and
-  `data/audio.pak` are inside the `data` folder next to `EBOOT.PBP` (exact names, lowercase).
-- **Game returns to XMB on launch:** make sure the PSP has custom firmware/HEN able to run
-  homebrew, and that `EBOOT.PBP` is under `PSP/GAME/CELESTE/`.
-- **No sound:** `audio.pak` is missing or is an old version; rerun `prepare_audio.py` and copy
-  the new file.
-- **`prepare_assets.py`: "Celeste Content folder not found":** pass the right `--celeste-dir`
-  (the folder that contains `Content\`), not the `Content` folder itself.
-- **`prepare_assets.py`: `xnapipe` / `dotnet` errors:** install the .NET 8 SDK, set `DOTNET`,
-  and make sure the first run has internet access for NuGet restore.
-- **`prepare_audio.py`: csc.exe not found:** install .NET Framework 4.x (included in Windows);
-  the script looks in `%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe`.
-- **`build.sh`: psp-gcc not found:** add `pspdev/bin` to `PATH` or set `PSPDEV`.
-- **Link errors after editing headers:** run `./build.sh --clean`.
-- **Low FPS in game:** turn **Fondo (BG)** and **Animaciones** to `Off` in Opciones.
-
-## Options and files created at runtime
-
-- `bg.cfg` - internal flag for `Fondo (BG)` (`1` = hidden/disabled, `0` = enabled).
-- `anim.cfg` - internal flag for `Animaciones` (`1` = frozen/disabled, `0` = enabled).
-- The build defines `MGRT_PSP_LOGFILE`; diagnostic logs/`features.cfg` are optional helpers and
-  can be deleted safely from the PSP folder. `save.bin` stores your progress - keep it.
-
-## Release
-
-`v1.0` ships `celeste-psp-v1.0.zip` (containing `EBOOT.PBP` + install notes) and the raw
-`EBOOT.PBP`. No game assets are included; produce `dist/data/content.xpk` and
-`dist/data/audio.pak` with the scripts above before copying to the PSP.
 
 ## Credits / legal
 
