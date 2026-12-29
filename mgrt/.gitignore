@@ -1,0 +1,21 @@
+bin/
+obj/
+*.elf
+*.cdi
+flycast.log
+.vscode/
+games/*/
+!games/patches/
+__pycache__/
+*.pyc
+*:Zone.Identifier
+
+# Keep the patched toolkit build inputs used by this port (see root README):
+/build/*
+!/build/games/
+/build/games/*
+!/build/games/celeste/
+/build/games/celeste/*
+!/build/games/celeste/gen/
+!/build/games/celeste/assets.txt
+!/build/games/celeste/readers.txt

@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>Library</OutputType>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Authors>Masusder</Authors>
+		<PackageId>FModBankParser</PackageId>
+		<PackageTags>FMOD;Soundbank;Audio</PackageTags>
+		<Nullable>enable</Nullable>
+		<Version>1.2.0</Version>
+		<Title>FMOD Soundbank Parser</Title>
+		<Description>FMOD Soundbank file parser library for .NET</Description>
+		<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+		<PackageProjectUrl>https://github.com/Masusder/FModBankParser</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/Masusder/FModBankParser.git</RepositoryUrl>
+		<PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="..\README.md" Pack="true" PackagePath="" Link="README.md" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Fmod5Sharp\Fmod5Sharp\Fmod5Sharp.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="SubstreamSharp" Version="1.0.3" />
+	</ItemGroup>
+
+	<PropertyGroup>
+		
+	</PropertyGroup>
+</Project>
+

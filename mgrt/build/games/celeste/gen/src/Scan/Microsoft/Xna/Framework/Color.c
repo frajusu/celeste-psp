@@ -1,0 +1,7481 @@
+﻿// [15-2] This is Scan native code translated by IL2C, do not edit.
+
+#include <Scan.h>
+#include <Scan_internal.h>
+
+#include <System.Private.CoreLib.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-1] Type: Microsoft.Xna.Framework.Color
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-2] File scope prototypes:
+
+//////////////////////////////////////////////////////////////////////////////////
+// [2-2] Static fields: Microsoft.Xna.Framework.Color
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__TransparentBlack_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__TransparentBlack_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__TransparentBlack_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Transparent_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Transparent_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Transparent_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__AliceBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__AliceBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__AliceBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__AntiqueWhite_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__AntiqueWhite_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__AntiqueWhite_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Aqua_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Aqua_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Aqua_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Aquamarine_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Aquamarine_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Aquamarine_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Azure_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Azure_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Azure_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Beige_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Beige_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Beige_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Bisque_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Bisque_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Bisque_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Black_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Black_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Black_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__BlanchedAlmond_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__BlanchedAlmond_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__BlanchedAlmond_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Blue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Blue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Blue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__BlueViolet_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__BlueViolet_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__BlueViolet_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Brown_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Brown_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Brown_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__BurlyWood_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__BurlyWood_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__BurlyWood_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__CadetBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__CadetBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__CadetBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Chartreuse_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Chartreuse_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Chartreuse_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Chocolate_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Chocolate_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Chocolate_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Coral_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Coral_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Coral_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__CornflowerBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__CornflowerBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__CornflowerBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Cornsilk_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Cornsilk_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Cornsilk_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Crimson_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Crimson_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Crimson_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Cyan_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Cyan_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Cyan_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkCyan_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkCyan_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkCyan_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkGoldenrod_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkGoldenrod_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkGoldenrod_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkGray_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkGray_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkGray_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkKhaki_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkKhaki_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkKhaki_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkMagenta_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkMagenta_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkMagenta_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkOliveGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkOliveGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkOliveGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkOrange_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkOrange_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkOrange_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkOrchid_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkOrchid_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkOrchid_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkRed_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkRed_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkRed_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkSalmon_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkSalmon_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkSalmon_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkSeaGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkSeaGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkSeaGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkSlateBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkSlateBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkSlateBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkSlateGray_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkSlateGray_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkSlateGray_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkTurquoise_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkTurquoise_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkTurquoise_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkViolet_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DarkViolet_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DarkViolet_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DeepPink_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DeepPink_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DeepPink_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DeepSkyBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DeepSkyBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DeepSkyBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DimGray_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DimGray_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DimGray_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DodgerBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__DodgerBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__DodgerBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Firebrick_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Firebrick_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Firebrick_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__FloralWhite_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__FloralWhite_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__FloralWhite_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__ForestGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__ForestGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__ForestGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Fuchsia_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Fuchsia_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Fuchsia_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Gainsboro_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Gainsboro_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Gainsboro_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__GhostWhite_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__GhostWhite_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__GhostWhite_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Gold_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Gold_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Gold_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Goldenrod_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Goldenrod_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Goldenrod_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Gray_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Gray_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Gray_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Green_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Green_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Green_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__GreenYellow_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__GreenYellow_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__GreenYellow_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Honeydew_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Honeydew_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Honeydew_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__HotPink_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__HotPink_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__HotPink_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__IndianRed_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__IndianRed_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__IndianRed_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Indigo_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Indigo_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Indigo_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Ivory_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Ivory_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Ivory_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Khaki_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Khaki_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Khaki_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Lavender_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Lavender_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Lavender_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LavenderBlush_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LavenderBlush_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LavenderBlush_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LawnGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LawnGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LawnGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LemonChiffon_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LemonChiffon_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LemonChiffon_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightCoral_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightCoral_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightCoral_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightCyan_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightCyan_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightCyan_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightGoldenrodYellow_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightGoldenrodYellow_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightGoldenrodYellow_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightGray_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightGray_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightGray_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightPink_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightPink_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightPink_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightSalmon_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightSalmon_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightSalmon_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightSeaGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightSeaGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightSeaGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightSkyBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightSkyBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightSkyBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightSlateGray_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightSlateGray_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightSlateGray_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightSteelBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightSteelBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightSteelBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightYellow_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LightYellow_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LightYellow_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Lime_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Lime_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Lime_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LimeGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__LimeGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__LimeGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Linen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Linen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Linen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Magenta_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Magenta_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Magenta_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Maroon_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Maroon_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Maroon_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumAquamarine_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MediumAquamarine_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MediumAquamarine_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MediumBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MediumBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumOrchid_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MediumOrchid_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MediumOrchid_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumPurple_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MediumPurple_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MediumPurple_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumSeaGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MediumSeaGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MediumSeaGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumSlateBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MediumSlateBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MediumSlateBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumSpringGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MediumSpringGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MediumSpringGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumTurquoise_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MediumTurquoise_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MediumTurquoise_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumVioletRed_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MediumVioletRed_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MediumVioletRed_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MidnightBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MidnightBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MidnightBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MintCream_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MintCream_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MintCream_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MistyRose_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MistyRose_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MistyRose_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Moccasin_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Moccasin_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Moccasin_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MonoGameOrange_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__MonoGameOrange_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__MonoGameOrange_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__NavajoWhite_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__NavajoWhite_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__NavajoWhite_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Navy_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Navy_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Navy_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__OldLace_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__OldLace_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__OldLace_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Olive_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Olive_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Olive_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__OliveDrab_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__OliveDrab_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__OliveDrab_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Orange_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Orange_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Orange_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__OrangeRed_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__OrangeRed_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__OrangeRed_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Orchid_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Orchid_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Orchid_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PaleGoldenrod_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__PaleGoldenrod_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__PaleGoldenrod_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PaleGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__PaleGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__PaleGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PaleTurquoise_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__PaleTurquoise_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__PaleTurquoise_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PaleVioletRed_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__PaleVioletRed_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__PaleVioletRed_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PapayaWhip_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__PapayaWhip_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__PapayaWhip_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PeachPuff_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__PeachPuff_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__PeachPuff_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Peru_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Peru_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Peru_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Pink_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Pink_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Pink_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Plum_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Plum_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Plum_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PowderBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__PowderBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__PowderBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Purple_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Purple_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Purple_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Red_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Red_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Red_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__RosyBrown_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__RosyBrown_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__RosyBrown_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__RoyalBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__RoyalBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__RoyalBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SaddleBrown_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__SaddleBrown_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__SaddleBrown_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Salmon_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Salmon_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Salmon_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SandyBrown_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__SandyBrown_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__SandyBrown_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SeaGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__SeaGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__SeaGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SeaShell_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__SeaShell_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__SeaShell_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Sienna_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Sienna_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Sienna_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Silver_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Silver_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Silver_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SkyBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__SkyBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__SkyBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SlateBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__SlateBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__SlateBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SlateGray_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__SlateGray_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__SlateGray_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Snow_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Snow_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Snow_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SpringGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__SpringGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__SpringGreen_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SteelBlue_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__SteelBlue_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__SteelBlue_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Tan_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Tan_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Tan_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Teal_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Teal_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Teal_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Thistle_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Thistle_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Thistle_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Tomato_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Tomato_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Tomato_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Turquoise_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Turquoise_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Turquoise_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Violet_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Violet_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Violet_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Wheat_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Wheat_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Wheat_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__White_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__White_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__White_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__WhiteSmoke_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__WhiteSmoke_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__WhiteSmoke_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Yellow_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__Yellow_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__Yellow_k__BackingField_HANDLER__())
+
+extern Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__YellowGreen_k__BackingField_HANDLER__(void);
+/* private static */ #define Microsoft_Xna_Framework_Color__YellowGreen_k__BackingField_REF__ (Microsoft_Xna_Framework_Color__YellowGreen_k__BackingField_HANDLER__())
+
+//////////////////////////////////////////////////////////////////////////////////
+// [2-3] Methods: Microsoft.Xna.Framework.Color
+
+static void Microsoft_Xna_Framework_Color__cctor(void);
+extern /* private sealed */ void Microsoft_Xna_Framework_Color__ctor__System_UInt32(Microsoft_Xna_Framework_Color* this__, uint32_t packedValue);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_TransparentBlack__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Transparent__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_AliceBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_AntiqueWhite__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Aqua__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Aquamarine__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Azure__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Beige__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Bisque__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Black__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_BlanchedAlmond__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Blue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_BlueViolet__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Brown__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_BurlyWood__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_CadetBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Chartreuse__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Chocolate__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Coral__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_CornflowerBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Cornsilk__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Crimson__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Cyan__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkCyan__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkGoldenrod__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkGray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkKhaki__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkMagenta__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkOliveGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkOrange__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkOrchid__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkRed__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkSalmon__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkSeaGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkSlateBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkSlateGray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkTurquoise__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DarkViolet__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DeepPink__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DeepSkyBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DimGray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_DodgerBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Firebrick__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_FloralWhite__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_ForestGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Fuchsia__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Gainsboro__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_GhostWhite__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Gold__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Goldenrod__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Gray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Green__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_GreenYellow__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Honeydew__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_HotPink__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_IndianRed__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Indigo__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Ivory__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Khaki__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Lavender__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LavenderBlush__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LawnGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LemonChiffon__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightCoral__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightCyan__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightGoldenrodYellow__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightGray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightPink__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightSalmon__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightSeaGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightSkyBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightSlateGray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightSteelBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LightYellow__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Lime__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_LimeGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Linen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Magenta__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Maroon__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MediumAquamarine__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MediumBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MediumOrchid__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MediumPurple__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MediumSeaGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MediumSlateBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MediumSpringGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MediumTurquoise__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MediumVioletRed__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MidnightBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MintCream__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MistyRose__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Moccasin__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_MonoGameOrange__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_NavajoWhite__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Navy__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_OldLace__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Olive__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_OliveDrab__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Orange__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_OrangeRed__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Orchid__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_PaleGoldenrod__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_PaleGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_PaleTurquoise__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_PaleVioletRed__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_PapayaWhip__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_PeachPuff__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Peru__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Pink__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Plum__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_PowderBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Purple__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Red__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_RosyBrown__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_RoyalBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_SaddleBrown__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Salmon__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_SandyBrown__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_SeaGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_SeaShell__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Sienna__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Silver__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_SkyBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_SlateBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_SlateGray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Snow__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_SpringGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_SteelBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Tan__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Teal__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Thistle__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Tomato__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Turquoise__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Violet__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Wheat__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_White__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_WhiteSmoke__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_Yellow__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+extern /* private static sealed */ void Microsoft_Xna_Framework_Color_set_YellowGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value);
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-3] Static field handlers:
+
+static IL2C_TYPE_INITIALIZER_INFORMATION Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__ = { 0, 0 };
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-4] Static fields:
+
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__TransparentBlack_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Transparent_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__AliceBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__AntiqueWhite_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Aqua_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Aquamarine_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Azure_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Beige_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Bisque_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Black_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__BlanchedAlmond_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Blue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__BlueViolet_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Brown_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__BurlyWood_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__CadetBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Chartreuse_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Chocolate_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Coral_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__CornflowerBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Cornsilk_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Crimson_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Cyan_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkCyan_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkGoldenrod_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkGray_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkKhaki_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkMagenta_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkOliveGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkOrange_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkOrchid_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkRed_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkSalmon_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkSeaGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkSlateBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkSlateGray_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkTurquoise_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DarkViolet_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DeepPink_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DeepSkyBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DimGray_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__DodgerBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Firebrick_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__FloralWhite_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__ForestGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Fuchsia_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Gainsboro_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__GhostWhite_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Gold_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Goldenrod_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Gray_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Green_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__GreenYellow_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Honeydew_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__HotPink_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__IndianRed_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Indigo_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Ivory_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Khaki_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Lavender_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LavenderBlush_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LawnGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LemonChiffon_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightCoral_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightCyan_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightGoldenrodYellow_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightGray_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightPink_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightSalmon_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightSeaGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightSkyBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightSlateGray_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightSteelBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LightYellow_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Lime_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__LimeGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Linen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Magenta_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Maroon_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MediumAquamarine_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MediumBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MediumOrchid_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MediumPurple_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MediumSeaGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MediumSlateBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MediumSpringGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MediumTurquoise_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MediumVioletRed_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MidnightBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MintCream_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MistyRose_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Moccasin_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__MonoGameOrange_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__NavajoWhite_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Navy_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__OldLace_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Olive_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__OliveDrab_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Orange_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__OrangeRed_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Orchid_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__PaleGoldenrod_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__PaleGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__PaleTurquoise_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__PaleVioletRed_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__PapayaWhip_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__PeachPuff_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Peru_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Pink_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Plum_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__PowderBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Purple_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Red_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__RosyBrown_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__RoyalBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__SaddleBrown_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Salmon_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__SandyBrown_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__SeaGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__SeaShell_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Sienna_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Silver_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__SkyBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__SlateBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__SlateGray_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Snow_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__SpringGreen_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__SteelBlue_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Tan_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Teal_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Thistle_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Tomato_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Turquoise_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Violet_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Wheat_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__White_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__WhiteSmoke_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__Yellow_k__BackingField = { };
+static Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color__YellowGreen_k__BackingField = { };
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-5] Type initializer handler:
+
+static void Microsoft_Xna_Framework_Color__TryIntialize__(void)
+{
+    il2c_try_intialize_type__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__, NULL, Microsoft_Xna_Framework_Color__cctor);
+}
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-6] Static field access handlers:
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__TransparentBlack_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__TransparentBlack_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Transparent_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Transparent_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__AliceBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__AliceBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__AntiqueWhite_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__AntiqueWhite_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Aqua_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Aqua_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Aquamarine_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Aquamarine_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Azure_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Azure_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Beige_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Beige_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Bisque_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Bisque_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Black_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Black_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__BlanchedAlmond_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__BlanchedAlmond_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Blue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Blue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__BlueViolet_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__BlueViolet_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Brown_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Brown_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__BurlyWood_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__BurlyWood_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__CadetBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__CadetBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Chartreuse_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Chartreuse_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Chocolate_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Chocolate_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Coral_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Coral_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__CornflowerBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__CornflowerBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Cornsilk_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Cornsilk_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Crimson_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Crimson_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Cyan_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Cyan_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkCyan_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkCyan_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkGoldenrod_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkGoldenrod_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkGray_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkGray_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkKhaki_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkKhaki_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkMagenta_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkMagenta_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkOliveGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkOliveGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkOrange_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkOrange_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkOrchid_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkOrchid_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkRed_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkRed_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkSalmon_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkSalmon_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkSeaGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkSeaGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkSlateBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkSlateBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkSlateGray_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkSlateGray_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkTurquoise_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkTurquoise_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DarkViolet_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DarkViolet_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DeepPink_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DeepPink_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DeepSkyBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DeepSkyBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DimGray_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DimGray_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__DodgerBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__DodgerBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Firebrick_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Firebrick_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__FloralWhite_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__FloralWhite_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__ForestGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__ForestGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Fuchsia_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Fuchsia_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Gainsboro_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Gainsboro_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__GhostWhite_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__GhostWhite_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Gold_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Gold_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Goldenrod_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Goldenrod_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Gray_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Gray_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Green_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Green_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__GreenYellow_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__GreenYellow_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Honeydew_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Honeydew_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__HotPink_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__HotPink_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__IndianRed_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__IndianRed_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Indigo_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Indigo_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Ivory_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Ivory_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Khaki_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Khaki_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Lavender_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Lavender_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LavenderBlush_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LavenderBlush_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LawnGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LawnGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LemonChiffon_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LemonChiffon_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightCoral_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightCoral_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightCyan_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightCyan_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightGoldenrodYellow_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightGoldenrodYellow_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightGray_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightGray_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightPink_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightPink_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightSalmon_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightSalmon_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightSeaGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightSeaGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightSkyBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightSkyBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightSlateGray_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightSlateGray_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightSteelBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightSteelBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LightYellow_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LightYellow_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Lime_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Lime_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__LimeGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__LimeGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Linen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Linen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Magenta_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Magenta_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Maroon_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Maroon_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumAquamarine_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MediumAquamarine_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MediumBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumOrchid_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MediumOrchid_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumPurple_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MediumPurple_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumSeaGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MediumSeaGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumSlateBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MediumSlateBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumSpringGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MediumSpringGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumTurquoise_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MediumTurquoise_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MediumVioletRed_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MediumVioletRed_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MidnightBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MidnightBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MintCream_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MintCream_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MistyRose_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MistyRose_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Moccasin_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Moccasin_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__MonoGameOrange_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__MonoGameOrange_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__NavajoWhite_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__NavajoWhite_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Navy_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Navy_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__OldLace_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__OldLace_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Olive_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Olive_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__OliveDrab_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__OliveDrab_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Orange_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Orange_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__OrangeRed_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__OrangeRed_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Orchid_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Orchid_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PaleGoldenrod_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__PaleGoldenrod_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PaleGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__PaleGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PaleTurquoise_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__PaleTurquoise_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PaleVioletRed_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__PaleVioletRed_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PapayaWhip_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__PapayaWhip_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PeachPuff_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__PeachPuff_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Peru_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Peru_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Pink_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Pink_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Plum_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Plum_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__PowderBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__PowderBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Purple_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Purple_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Red_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Red_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__RosyBrown_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__RosyBrown_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__RoyalBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__RoyalBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SaddleBrown_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__SaddleBrown_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Salmon_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Salmon_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SandyBrown_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__SandyBrown_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SeaGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__SeaGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SeaShell_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__SeaShell_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Sienna_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Sienna_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Silver_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Silver_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SkyBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__SkyBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SlateBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__SlateBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SlateGray_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__SlateGray_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Snow_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Snow_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SpringGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__SpringGreen_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__SteelBlue_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__SteelBlue_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Tan_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Tan_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Teal_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Teal_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Thistle_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Thistle_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Tomato_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Tomato_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Turquoise_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Turquoise_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Violet_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Violet_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Wheat_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Wheat_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__White_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__White_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__WhiteSmoke_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__WhiteSmoke_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__Yellow_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__Yellow_k__BackingField;
+}
+
+Microsoft_Xna_Framework_Color* Microsoft_Xna_Framework_Color__YellowGreen_k__BackingField_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&Microsoft_Xna_Framework_Color_TYPE_INITIALIZER_INFORMATION__))
+    {
+        Microsoft_Xna_Framework_Color__TryIntialize__();
+    }
+    return &Microsoft_Xna_Framework_Color__YellowGreen_k__BackingField;
+}
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-7] Type: Microsoft.Xna.Framework.Color
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color..cctor()
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color__cctor(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    int32_t stack0_0__;
+    Microsoft_Xna_Framework_Color stack0_1__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = 0;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_TransparentBlack__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = 0;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Transparent__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1808;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_AliceBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2626566;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_AntiqueWhite__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -256;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Aqua__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2818177;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Aquamarine__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Azure__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2296331;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Beige__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -3873537;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Bisque__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16777216;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Black__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -3281921;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_BlanchedAlmond__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -65536;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Blue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1954934;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_BlueViolet__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -14013787;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Brown__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7882530;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_BurlyWood__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -6250913;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_CadetBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16711809;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Chartreuse__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -14784046;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Chocolate__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -11501569;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Coral__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1206940;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_CornflowerBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2295553;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Cornsilk__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -12839716;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Crimson__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -256;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Cyan__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7667712;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7632128;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkCyan__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16021832;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkGoldenrod__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -5658199;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkGray__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16751616;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -9717827;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkKhaki__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7667573;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkMagenta__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -13669547;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkOliveGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16741121;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkOrange__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -3394919;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkOrchid__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16777077;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkRed__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -8743191;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkSalmon__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7619441;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkSeaGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7652024;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkSlateBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -11579601;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkSlateGray__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -3027456;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkTurquoise__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2948972;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DarkViolet__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7138049;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DeepPink__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16640;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DeepSkyBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -9868951;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DimGray__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -28642;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_DodgerBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -14540110;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Firebrick__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -984321;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_FloralWhite__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -14513374;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_ForestGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -65281;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Fuchsia__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2302756;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Gainsboro__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1800;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_GhostWhite__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16721921;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Gold__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -14637606;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Goldenrod__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -8355712;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Gray__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16744448;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Green__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -13631571;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_GreenYellow__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -983056;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Honeydew__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -4953601;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_HotPink__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -10724147;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_IndianRed__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -8257461;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Indigo__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -983041;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Ivory__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7543056;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Khaki__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -334106;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Lavender__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -659201;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LavenderBlush__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16712580;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LawnGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -3278081;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LemonChiffon__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1648467;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -8355600;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightCoral__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -32;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightCyan__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2950406;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightGoldenrodYellow__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2894893;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightGray__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7278960;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -4081921;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightPink__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -8740609;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightSalmon__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -5590496;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightSeaGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -340345;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightSkyBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -6715273;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightSlateGray__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2177872;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightSteelBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2031617;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LightYellow__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16711936;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Lime__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -13447886;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_LimeGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1642246;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Linen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -65281;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Magenta__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16777088;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Maroon__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -5583514;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MediumAquamarine__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -3342336;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MediumBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2927174;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MediumOrchid__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2396013;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MediumPurple__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -9325764;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MediumSeaGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1152901;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MediumSlateBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -6620672;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MediumSpringGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -3354296;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MediumTurquoise__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -8055353;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MediumVioletRed__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -9430759;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MidnightBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -327691;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MintCream__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1972993;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MistyRose__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -4856577;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Moccasin__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16761625;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_MonoGameOrange__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -5382401;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_NavajoWhite__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -8388608;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Navy__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1640963;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_OldLace__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16744320;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Olive__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -14446997;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_OliveDrab__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16734721;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Orange__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16759297;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_OrangeRed__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2723622;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Orchid__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -5576466;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_PaleGoldenrod__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -6751336;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_PaleGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1118545;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_PaleTurquoise__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7114533;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_PaleVioletRed__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2756609;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_PapayaWhip__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -4596993;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_PeachPuff__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -12614195;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Peru__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -3424001;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Pink__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2252579;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Plum__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1646416;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_PowderBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -8388480;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Purple__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16776961;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Red__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7368772;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_RosyBrown__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2004671;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_RoyalBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -15514229;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_SaddleBrown__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -9273094;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Salmon__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -10443532;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_SandyBrown__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -11039954;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_SeaGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1116673;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_SeaShell__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -13806944;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Sienna__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -4144960;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Silver__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1323385;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_SkyBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -3319190;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_SlateBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7307152;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_SlateGray__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -328961;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Snow__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -8388864;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_SpringGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -4947386;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_SteelBlue__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -7555886;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Tan__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -8355840;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Teal__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -2572328;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Thistle__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -12098561;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Tomato__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -3088320;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Turquoise__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1146130;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Violet__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -4989195;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Wheat__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -1;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_White__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -657931;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_WhiteSmoke__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -16711681;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_Yellow__Microsoft_Xna_Framework_Color(stack0_1__);
+    stack0_0__ = -13447782;
+    memset(&stack0_1__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_UInt32(&stack0_1__, (uint32_t)stack0_0__);
+    Microsoft_Xna_Framework_Color_set_YellowGreen__Microsoft_Xna_Framework_Color(stack0_1__);
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Virtual: Microsoft.Xna.Framework.Color.GetHashCode()
+
+//-------------------
+// [3-2] Function body:
+
+int32_t Microsoft_Xna_Framework_Color_GetHashCode(Microsoft_Xna_Framework_Color* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    uint32_t* stack0_1__;
+    int32_t stack0_2__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack0_1__ = &stack0_0__->_packedValue;
+    stack0_2__ = System_UInt32_GetHashCode(stack0_1__);
+    il2c_return_with_value(stack0_2__);
+}
+
+///////////////////////////////////////
+// [3] Virtual: Microsoft.Xna.Framework.Color.Equals(System.Object)
+
+//-------------------
+// [3-7] Declare execution frame:
+
+typedef struct Microsoft_Xna_Framework_Color_Equals__System_Object_EXECUTION_FRAME_DECL
+{
+    const IL2C_EXECUTION_FRAME* pNext__;
+    const uint16_t objRefCount__;
+    const uint16_t valueCount__;
+    //-------------------- objref
+    System_Object* stack0_0__;
+    System_ValueType* stack0_1__;
+    System_Object* stack1_0__;
+} Microsoft_Xna_Framework_Color_Equals__System_Object_EXECUTION_FRAME__;
+
+//-------------------
+// [3-2] Function body:
+
+bool Microsoft_Xna_Framework_Color_Equals__System_Object(Microsoft_Xna_Framework_Color* this__, System_Object* obj)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_2__;
+    bool stack0_3__;
+    int32_t stack0_4__;
+    Microsoft_Xna_Framework_Color stack1_1__;
+
+    //-------------------
+    // [3-5] Setup execution frame:
+
+    Microsoft_Xna_Framework_Color_Equals__System_Object_EXECUTION_FRAME__ frame__ =
+        { NULL, 3 };
+    il2c_link_execution_frame(&frame__);
+
+    //-------------------
+    // [3-6] IL body:
+
+    frame__.stack0_0__ = obj;
+    frame__.stack0_1__ = il2c_isinst(frame__.stack0_0__, Microsoft_Xna_Framework_Color);
+    if (frame__.stack0_1__ == NULL) goto IL_0015;
+    stack0_2__ = this__;
+    frame__.stack1_0__ = obj;
+    stack1_1__ = *il2c_unbox(frame__.stack1_0__, Microsoft_Xna_Framework_Color);
+    stack0_3__ = Microsoft_Xna_Framework_Color_Equals__Microsoft_Xna_Framework_Color(stack0_2__, stack1_1__);
+    il2c_return_unlink_with_value(&frame__, stack0_3__);
+IL_0015:
+    stack0_4__ = 0;
+    il2c_return_unlink_with_value(&frame__, (bool)stack0_4__);
+}
+
+///////////////////////////////////////
+// [3] Virtual: Microsoft.Xna.Framework.Color.ToString()
+
+//-------------------
+// [3-7] Declare execution frame:
+
+typedef struct Microsoft_Xna_Framework_Color_ToString_EXECUTION_FRAME_DECL
+{
+    const IL2C_EXECUTION_FRAME* pNext__;
+    const uint16_t objRefCount__;
+    const uint16_t valueCount__;
+    //-------------------- objref
+    System_Text_StringBuilder* stack0_1__;
+    System_String* stack0_2__;
+    System_Text_StringBuilder* stack1_0__;
+    System_String* stack2_0__;
+} Microsoft_Xna_Framework_Color_ToString_EXECUTION_FRAME__;
+
+//-------------------
+// [3-2] Function body:
+
+System_String* Microsoft_Xna_Framework_Color_ToString(Microsoft_Xna_Framework_Color* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    int32_t stack0_0__;
+    Microsoft_Xna_Framework_Color* stack2_1__;
+    uint8_t stack2_2__;
+
+    //-------------------
+    // [3-5] Setup execution frame:
+
+    Microsoft_Xna_Framework_Color_ToString_EXECUTION_FRAME__ frame__ =
+        { NULL, 4 };
+    il2c_link_execution_frame(&frame__);
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = 25;
+    frame__.stack0_1__ = il2c_get_uninitialized_object(System_Text_StringBuilder);
+    System_Text_StringBuilder__ctor__System_Int32(frame__.stack0_1__, stack0_0__);
+    frame__.stack1_0__ = frame__.stack0_1__;
+    frame__.stack2_0__ = Scan_string5717__;
+    frame__.stack1_0__ = System_Text_StringBuilder_Append__System_String(frame__.stack1_0__, frame__.stack2_0__);
+    frame__.stack1_0__ = frame__.stack0_1__;
+    stack2_1__ = this__;
+    stack2_2__ = Microsoft_Xna_Framework_Color_get_R(stack2_1__);
+    frame__.stack1_0__ = System_Text_StringBuilder_Append__System_Byte(frame__.stack1_0__, stack2_2__);
+    frame__.stack1_0__ = frame__.stack0_1__;
+    frame__.stack2_0__ = Scan_string5718__;
+    frame__.stack1_0__ = System_Text_StringBuilder_Append__System_String(frame__.stack1_0__, frame__.stack2_0__);
+    frame__.stack1_0__ = frame__.stack0_1__;
+    stack2_1__ = this__;
+    stack2_2__ = Microsoft_Xna_Framework_Color_get_G(stack2_1__);
+    frame__.stack1_0__ = System_Text_StringBuilder_Append__System_Byte(frame__.stack1_0__, stack2_2__);
+    frame__.stack1_0__ = frame__.stack0_1__;
+    frame__.stack2_0__ = Scan_string5719__;
+    frame__.stack1_0__ = System_Text_StringBuilder_Append__System_String(frame__.stack1_0__, frame__.stack2_0__);
+    frame__.stack1_0__ = frame__.stack0_1__;
+    stack2_1__ = this__;
+    stack2_2__ = Microsoft_Xna_Framework_Color_get_B(stack2_1__);
+    frame__.stack1_0__ = System_Text_StringBuilder_Append__System_Byte(frame__.stack1_0__, stack2_2__);
+    frame__.stack1_0__ = frame__.stack0_1__;
+    frame__.stack2_0__ = Scan_string5720__;
+    frame__.stack1_0__ = System_Text_StringBuilder_Append__System_String(frame__.stack1_0__, frame__.stack2_0__);
+    frame__.stack1_0__ = frame__.stack0_1__;
+    stack2_1__ = this__;
+    stack2_2__ = Microsoft_Xna_Framework_Color_get_A(stack2_1__);
+    frame__.stack1_0__ = System_Text_StringBuilder_Append__System_Byte(frame__.stack1_0__, stack2_2__);
+    frame__.stack1_0__ = frame__.stack0_1__;
+    frame__.stack2_0__ = Scan_string237__;
+    frame__.stack1_0__ = System_Text_StringBuilder_Append__System_String(frame__.stack1_0__, frame__.stack2_0__);
+    frame__.stack0_2__ = frame__.stack0_1__->vptr0__->ToString((System_Object*)frame__.stack0_1__);
+    il2c_return_unlink_with_objref(&frame__, frame__.stack0_2__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.Equals(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+bool Microsoft_Xna_Framework_Color_Equals__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color* this__, Microsoft_Xna_Framework_Color other)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    uint32_t stack0_1__;
+    int32_t stack0_2__;
+    Microsoft_Xna_Framework_Color* stack1_0__;
+    uint32_t stack1_1__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack0_1__ = Microsoft_Xna_Framework_Color_get_PackedValue(stack0_0__);
+    stack1_0__ = &other;
+    stack1_1__ = Microsoft_Xna_Framework_Color_get_PackedValue(stack1_0__);
+    stack0_2__ = (int32_t)stack0_1__ == (int32_t)stack1_1__;
+    il2c_return_with_value((bool)stack0_2__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_DarkSlateBlue()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_DarkSlateBlue(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__DarkSlateBlue_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Yellow()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Yellow(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Yellow_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Lime()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Lime(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Lime_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.op_Multiply(Microsoft.Xna.Framework.Color,System.Single)
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_op_Multiply__Microsoft_Xna_Framework_Color_System_Single(Microsoft_Xna_Framework_Color value, float scale)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    uint8_t stack0_1__;
+    float stack0_2__;
+    int32_t stack0_3__;
+    Microsoft_Xna_Framework_Color stack0_4__;
+    float stack1_0__;
+    Microsoft_Xna_Framework_Color* stack1_1__;
+    uint8_t stack1_2__;
+    int32_t stack1_3__;
+    float stack2_0__;
+    Microsoft_Xna_Framework_Color* stack2_1__;
+    uint8_t stack2_2__;
+    int32_t stack2_3__;
+    float stack3_0__;
+    Microsoft_Xna_Framework_Color* stack3_1__;
+    uint8_t stack3_2__;
+    int32_t stack3_3__;
+    float stack4_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = &value;
+    stack0_1__ = Microsoft_Xna_Framework_Color_get_R(stack0_0__);
+    stack0_2__ = (float)stack0_1__;
+    stack1_0__ = scale;
+    stack0_2__ = stack0_2__ * stack1_0__;
+    stack0_3__ = (int32_t)stack0_2__;
+    stack1_1__ = &value;
+    stack1_2__ = Microsoft_Xna_Framework_Color_get_G(stack1_1__);
+    stack1_0__ = (float)stack1_2__;
+    stack2_0__ = scale;
+    stack1_0__ = stack1_0__ * stack2_0__;
+    stack1_3__ = (int32_t)stack1_0__;
+    stack2_1__ = &value;
+    stack2_2__ = Microsoft_Xna_Framework_Color_get_B(stack2_1__);
+    stack2_0__ = (float)stack2_2__;
+    stack3_0__ = scale;
+    stack2_0__ = stack2_0__ * stack3_0__;
+    stack2_3__ = (int32_t)stack2_0__;
+    stack3_1__ = &value;
+    stack3_2__ = Microsoft_Xna_Framework_Color_get_A(stack3_1__);
+    stack3_0__ = (float)stack3_2__;
+    stack4_0__ = scale;
+    stack3_0__ = stack3_0__ * stack4_0__;
+    stack3_3__ = (int32_t)stack3_0__;
+    memset(&stack0_4__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_Int32_System_Int32_System_Int32_System_Int32(&stack0_4__, stack0_3__, stack1_3__, stack2_3__, stack3_3__);
+    il2c_return_with_value(stack0_4__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_White()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_White(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__White_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Black()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Black(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Black_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Red()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Red(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Red_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Aqua()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Aqua(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Aqua_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Green()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Green(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Green_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color..ctor(System.Single,System.Single,System.Single)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color__ctor__System_Single_System_Single_System_Single(Microsoft_Xna_Framework_Color* this__, float r, float g, float b)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    int32_t stack1_0__;
+    float stack1_1__;
+    uint8_t stack1_2__;
+    float stack2_0__;
+    float stack3_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack1_0__ = 0;
+    stack0_0__->_packedValue = (uint32_t)stack1_0__;
+    stack0_0__ = this__;
+    stack1_1__ = r;
+    stack2_0__ = 255.0f;
+    stack1_1__ = stack1_1__ * stack2_0__;
+    stack2_0__ = 0.0f;
+    stack3_0__ = 255.0f;
+    stack1_1__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Single_System_Single_System_Single(stack1_1__, stack2_0__, stack3_0__);
+    stack1_2__ = (uint8_t)(uint32_t)stack1_1__;
+    Microsoft_Xna_Framework_Color_set_R__System_Byte(stack0_0__, stack1_2__);
+    stack0_0__ = this__;
+    stack1_1__ = g;
+    stack2_0__ = 255.0f;
+    stack1_1__ = stack1_1__ * stack2_0__;
+    stack2_0__ = 0.0f;
+    stack3_0__ = 255.0f;
+    stack1_1__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Single_System_Single_System_Single(stack1_1__, stack2_0__, stack3_0__);
+    stack1_2__ = (uint8_t)(uint32_t)stack1_1__;
+    Microsoft_Xna_Framework_Color_set_G__System_Byte(stack0_0__, stack1_2__);
+    stack0_0__ = this__;
+    stack1_1__ = b;
+    stack2_0__ = 255.0f;
+    stack1_1__ = stack1_1__ * stack2_0__;
+    stack2_0__ = 0.0f;
+    stack3_0__ = 255.0f;
+    stack1_1__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Single_System_Single_System_Single(stack1_1__, stack2_0__, stack3_0__);
+    stack1_2__ = (uint8_t)(uint32_t)stack1_1__;
+    Microsoft_Xna_Framework_Color_set_B__System_Byte(stack0_0__, stack1_2__);
+    stack0_0__ = this__;
+    stack1_0__ = 255;
+    Microsoft_Xna_Framework_Color_set_A__System_Byte(stack0_0__, (uint8_t)stack1_0__);
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_LightPink()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_LightPink(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__LightPink_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Orange()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Orange(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Orange_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_DarkSlateGray()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_DarkSlateGray(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__DarkSlateGray_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_LightGray()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_LightGray(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__LightGray_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_DarkOrange()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_DarkOrange(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__DarkOrange_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color..ctor(System.Single,System.Single,System.Single,System.Single)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color__ctor__System_Single_System_Single_System_Single_System_Single(Microsoft_Xna_Framework_Color* this__, float r, float g, float b, float alpha)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    int32_t stack1_0__;
+    float stack1_1__;
+    uint8_t stack1_2__;
+    float stack2_0__;
+    float stack3_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack1_0__ = 0;
+    stack0_0__->_packedValue = (uint32_t)stack1_0__;
+    stack0_0__ = this__;
+    stack1_1__ = r;
+    stack2_0__ = 255.0f;
+    stack1_1__ = stack1_1__ * stack2_0__;
+    stack2_0__ = 0.0f;
+    stack3_0__ = 255.0f;
+    stack1_1__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Single_System_Single_System_Single(stack1_1__, stack2_0__, stack3_0__);
+    stack1_2__ = (uint8_t)(uint32_t)stack1_1__;
+    Microsoft_Xna_Framework_Color_set_R__System_Byte(stack0_0__, stack1_2__);
+    stack0_0__ = this__;
+    stack1_1__ = g;
+    stack2_0__ = 255.0f;
+    stack1_1__ = stack1_1__ * stack2_0__;
+    stack2_0__ = 0.0f;
+    stack3_0__ = 255.0f;
+    stack1_1__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Single_System_Single_System_Single(stack1_1__, stack2_0__, stack3_0__);
+    stack1_2__ = (uint8_t)(uint32_t)stack1_1__;
+    Microsoft_Xna_Framework_Color_set_G__System_Byte(stack0_0__, stack1_2__);
+    stack0_0__ = this__;
+    stack1_1__ = b;
+    stack2_0__ = 255.0f;
+    stack1_1__ = stack1_1__ * stack2_0__;
+    stack2_0__ = 0.0f;
+    stack3_0__ = 255.0f;
+    stack1_1__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Single_System_Single_System_Single(stack1_1__, stack2_0__, stack3_0__);
+    stack1_2__ = (uint8_t)(uint32_t)stack1_1__;
+    Microsoft_Xna_Framework_Color_set_B__System_Byte(stack0_0__, stack1_2__);
+    stack0_0__ = this__;
+    stack1_1__ = alpha;
+    stack2_0__ = 255.0f;
+    stack1_1__ = stack1_1__ * stack2_0__;
+    stack2_0__ = 0.0f;
+    stack3_0__ = 255.0f;
+    stack1_1__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Single_System_Single_System_Single(stack1_1__, stack2_0__, stack3_0__);
+    stack1_2__ = (uint8_t)(uint32_t)stack1_1__;
+    Microsoft_Xna_Framework_Color_set_A__System_Byte(stack0_0__, stack1_2__);
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_LightSkyBlue()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_LightSkyBlue(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__LightSkyBlue_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Transparent()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Transparent(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Transparent_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color..ctor(Microsoft.Xna.Framework.Vector3)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color__ctor__Microsoft_Xna_Framework_Vector3(Microsoft_Xna_Framework_Color* this__, Microsoft_Xna_Framework_Vector3 color)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    int32_t stack1_0__;
+    Microsoft_Xna_Framework_Vector3 stack1_1__;
+    float stack1_2__;
+    uint8_t stack1_3__;
+    float stack2_0__;
+    float stack3_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack1_0__ = 0;
+    stack0_0__->_packedValue = (uint32_t)stack1_0__;
+    stack0_0__ = this__;
+    stack1_1__ = color;
+    stack1_2__ = stack1_1__.X;
+    stack2_0__ = 255.0f;
+    stack1_2__ = stack1_2__ * stack2_0__;
+    stack2_0__ = 0.0f;
+    stack3_0__ = 255.0f;
+    stack1_2__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Single_System_Single_System_Single(stack1_2__, stack2_0__, stack3_0__);
+    stack1_3__ = (uint8_t)(uint32_t)stack1_2__;
+    Microsoft_Xna_Framework_Color_set_R__System_Byte(stack0_0__, stack1_3__);
+    stack0_0__ = this__;
+    stack1_1__ = color;
+    stack1_2__ = stack1_1__.Y;
+    stack2_0__ = 255.0f;
+    stack1_2__ = stack1_2__ * stack2_0__;
+    stack2_0__ = 0.0f;
+    stack3_0__ = 255.0f;
+    stack1_2__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Single_System_Single_System_Single(stack1_2__, stack2_0__, stack3_0__);
+    stack1_3__ = (uint8_t)(uint32_t)stack1_2__;
+    Microsoft_Xna_Framework_Color_set_G__System_Byte(stack0_0__, stack1_3__);
+    stack0_0__ = this__;
+    stack1_1__ = color;
+    stack1_2__ = stack1_1__.Z;
+    stack2_0__ = 255.0f;
+    stack1_2__ = stack1_2__ * stack2_0__;
+    stack2_0__ = 0.0f;
+    stack3_0__ = 255.0f;
+    stack1_2__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Single_System_Single_System_Single(stack1_2__, stack2_0__, stack3_0__);
+    stack1_3__ = (uint8_t)(uint32_t)stack1_2__;
+    Microsoft_Xna_Framework_Color_set_B__System_Byte(stack0_0__, stack1_3__);
+    stack0_0__ = this__;
+    stack1_0__ = 255;
+    Microsoft_Xna_Framework_Color_set_A__System_Byte(stack0_0__, (uint8_t)stack1_0__);
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.Lerp(Microsoft.Xna.Framework.Color,Microsoft.Xna.Framework.Color,System.Single)
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_Lerp__Microsoft_Xna_Framework_Color_Microsoft_Xna_Framework_Color_System_Single(Microsoft_Xna_Framework_Color value1, Microsoft_Xna_Framework_Color value2, float amount)
+{
+    //-------------------
+    // [3-3] Local variables (!objref):
+
+    float local0__ = 0.0f;
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    float stack0_0__;
+    Microsoft_Xna_Framework_Color* stack0_1__;
+    uint8_t stack0_2__;
+    int32_t stack0_3__;
+    Microsoft_Xna_Framework_Color stack0_4__;
+    float stack1_0__;
+    Microsoft_Xna_Framework_Color* stack1_1__;
+    uint8_t stack1_2__;
+    int32_t stack1_3__;
+    float stack2_0__;
+    Microsoft_Xna_Framework_Color* stack2_1__;
+    uint8_t stack2_2__;
+    int32_t stack2_3__;
+    float stack3_0__;
+    Microsoft_Xna_Framework_Color* stack3_1__;
+    uint8_t stack3_2__;
+    int32_t stack3_3__;
+    float stack4_0__;
+    Microsoft_Xna_Framework_Color* stack4_1__;
+    uint8_t stack4_2__;
+    float stack5_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = amount;
+    local0__ = stack0_0__;
+    stack0_0__ = local0__;
+    stack1_0__ = 0.0f;
+    stack2_0__ = 1.0f;
+    stack0_0__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Single_System_Single_System_Single(stack0_0__, stack1_0__, stack2_0__);
+    local0__ = stack0_0__;
+    stack0_1__ = &value1;
+    stack0_2__ = Microsoft_Xna_Framework_Color_get_R(stack0_1__);
+    stack0_0__ = (float)stack0_2__;
+    stack1_1__ = &value2;
+    stack1_2__ = Microsoft_Xna_Framework_Color_get_R(stack1_1__);
+    stack1_0__ = (float)stack1_2__;
+    stack2_0__ = local0__;
+    stack0_0__ = Microsoft_Xna_Framework_MathHelper_Lerp__System_Single_System_Single_System_Single(stack0_0__, stack1_0__, stack2_0__);
+    stack0_3__ = (int32_t)stack0_0__;
+    stack1_1__ = &value1;
+    stack1_2__ = Microsoft_Xna_Framework_Color_get_G(stack1_1__);
+    stack1_0__ = (float)stack1_2__;
+    stack2_1__ = &value2;
+    stack2_2__ = Microsoft_Xna_Framework_Color_get_G(stack2_1__);
+    stack2_0__ = (float)stack2_2__;
+    stack3_0__ = local0__;
+    stack1_0__ = Microsoft_Xna_Framework_MathHelper_Lerp__System_Single_System_Single_System_Single(stack1_0__, stack2_0__, stack3_0__);
+    stack1_3__ = (int32_t)stack1_0__;
+    stack2_1__ = &value1;
+    stack2_2__ = Microsoft_Xna_Framework_Color_get_B(stack2_1__);
+    stack2_0__ = (float)stack2_2__;
+    stack3_1__ = &value2;
+    stack3_2__ = Microsoft_Xna_Framework_Color_get_B(stack3_1__);
+    stack3_0__ = (float)stack3_2__;
+    stack4_0__ = local0__;
+    stack2_0__ = Microsoft_Xna_Framework_MathHelper_Lerp__System_Single_System_Single_System_Single(stack2_0__, stack3_0__, stack4_0__);
+    stack2_3__ = (int32_t)stack2_0__;
+    stack3_1__ = &value1;
+    stack3_2__ = Microsoft_Xna_Framework_Color_get_A(stack3_1__);
+    stack3_0__ = (float)stack3_2__;
+    stack4_1__ = &value2;
+    stack4_2__ = Microsoft_Xna_Framework_Color_get_A(stack4_1__);
+    stack4_0__ = (float)stack4_2__;
+    stack5_0__ = local0__;
+    stack3_0__ = Microsoft_Xna_Framework_MathHelper_Lerp__System_Single_System_Single_System_Single(stack3_0__, stack4_0__, stack5_0__);
+    stack3_3__ = (int32_t)stack3_0__;
+    memset(&stack0_4__, 0x00, sizeof(Microsoft_Xna_Framework_Color));
+    Microsoft_Xna_Framework_Color__ctor__System_Int32_System_Int32_System_Int32_System_Int32(&stack0_4__, stack0_3__, stack1_3__, stack2_3__, stack3_3__);
+    il2c_return_with_value(stack0_4__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_R()
+
+//-------------------
+// [3-2] Function body:
+
+uint8_t Microsoft_Xna_Framework_Color_get_R(Microsoft_Xna_Framework_Color* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    uint32_t stack0_1__;
+    uint8_t stack0_2__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack0_1__ = stack0_0__->_packedValue;
+    stack0_2__ = (uint8_t)(uint32_t)stack0_1__;
+    il2c_return_with_value(stack0_2__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_G()
+
+//-------------------
+// [3-2] Function body:
+
+uint8_t Microsoft_Xna_Framework_Color_get_G(Microsoft_Xna_Framework_Color* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    uint32_t stack0_1__;
+    int32_t stack0_2__;
+    uint8_t stack0_3__;
+    int32_t stack1_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack0_1__ = stack0_0__->_packedValue;
+    stack1_0__ = 8;
+    stack0_2__ = (int32_t)((uint32_t)stack0_1__ >> (int32_t)stack1_0__);
+    stack0_3__ = (uint8_t)(uint32_t)stack0_2__;
+    il2c_return_with_value(stack0_3__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_B()
+
+//-------------------
+// [3-2] Function body:
+
+uint8_t Microsoft_Xna_Framework_Color_get_B(Microsoft_Xna_Framework_Color* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    uint32_t stack0_1__;
+    int32_t stack0_2__;
+    uint8_t stack0_3__;
+    int32_t stack1_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack0_1__ = stack0_0__->_packedValue;
+    stack1_0__ = 16;
+    stack0_2__ = (int32_t)((uint32_t)stack0_1__ >> (int32_t)stack1_0__);
+    stack0_3__ = (uint8_t)(uint32_t)stack0_2__;
+    il2c_return_with_value(stack0_3__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_A()
+
+//-------------------
+// [3-2] Function body:
+
+uint8_t Microsoft_Xna_Framework_Color_get_A(Microsoft_Xna_Framework_Color* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    uint32_t stack0_1__;
+    int32_t stack0_2__;
+    uint8_t stack0_3__;
+    int32_t stack1_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack0_1__ = stack0_0__->_packedValue;
+    stack1_0__ = 24;
+    stack0_2__ = (int32_t)((uint32_t)stack0_1__ >> (int32_t)stack1_0__);
+    stack0_3__ = (uint8_t)(uint32_t)stack0_2__;
+    il2c_return_with_value(stack0_3__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color..ctor(System.Int32,System.Int32,System.Int32,System.Int32)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color__ctor__System_Int32_System_Int32_System_Int32_System_Int32(Microsoft_Xna_Framework_Color* this__, int32_t r, int32_t g, int32_t b, int32_t alpha)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    int32_t stack1_0__;
+    uint8_t stack1_1__;
+    int32_t stack2_0__;
+    int32_t stack3_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack1_0__ = 0;
+    stack0_0__->_packedValue = (uint32_t)stack1_0__;
+    stack0_0__ = this__;
+    stack1_0__ = r;
+    stack2_0__ = 0;
+    stack3_0__ = 255;
+    stack1_0__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Int32_System_Int32_System_Int32(stack1_0__, stack2_0__, stack3_0__);
+    stack1_1__ = (uint8_t)(uint32_t)stack1_0__;
+    Microsoft_Xna_Framework_Color_set_R__System_Byte(stack0_0__, stack1_1__);
+    stack0_0__ = this__;
+    stack1_0__ = g;
+    stack2_0__ = 0;
+    stack3_0__ = 255;
+    stack1_0__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Int32_System_Int32_System_Int32(stack1_0__, stack2_0__, stack3_0__);
+    stack1_1__ = (uint8_t)(uint32_t)stack1_0__;
+    Microsoft_Xna_Framework_Color_set_G__System_Byte(stack0_0__, stack1_1__);
+    stack0_0__ = this__;
+    stack1_0__ = b;
+    stack2_0__ = 0;
+    stack3_0__ = 255;
+    stack1_0__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Int32_System_Int32_System_Int32(stack1_0__, stack2_0__, stack3_0__);
+    stack1_1__ = (uint8_t)(uint32_t)stack1_0__;
+    Microsoft_Xna_Framework_Color_set_B__System_Byte(stack0_0__, stack1_1__);
+    stack0_0__ = this__;
+    stack1_0__ = alpha;
+    stack2_0__ = 0;
+    stack3_0__ = 255;
+    stack1_0__ = Microsoft_Xna_Framework_MathHelper_Clamp__System_Int32_System_Int32_System_Int32(stack1_0__, stack2_0__, stack3_0__);
+    stack1_1__ = (uint8_t)(uint32_t)stack1_0__;
+    Microsoft_Xna_Framework_Color_set_A__System_Byte(stack0_0__, stack1_1__);
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Cyan()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Cyan(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Cyan_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_LawnGreen()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_LawnGreen(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__LawnGreen_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_ForestGreen()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_ForestGreen(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__ForestGreen_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_AliceBlue()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_AliceBlue(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__AliceBlue_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.op_Equality(Microsoft.Xna.Framework.Color,Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+bool Microsoft_Xna_Framework_Color_op_Equality__Microsoft_Xna_Framework_Color_Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color a, Microsoft_Xna_Framework_Color b)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    uint8_t stack0_1__;
+    int32_t stack0_2__;
+    Microsoft_Xna_Framework_Color* stack1_0__;
+    uint8_t stack1_1__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = &a;
+    stack0_1__ = Microsoft_Xna_Framework_Color_get_A(stack0_0__);
+    stack1_0__ = &b;
+    stack1_1__ = Microsoft_Xna_Framework_Color_get_A(stack1_0__);
+    if (stack0_1__ != stack1_1__) goto IL_0041;
+    stack0_0__ = &a;
+    stack0_1__ = Microsoft_Xna_Framework_Color_get_R(stack0_0__);
+    stack1_0__ = &b;
+    stack1_1__ = Microsoft_Xna_Framework_Color_get_R(stack1_0__);
+    if (stack0_1__ != stack1_1__) goto IL_0041;
+    stack0_0__ = &a;
+    stack0_1__ = Microsoft_Xna_Framework_Color_get_G(stack0_0__);
+    stack1_0__ = &b;
+    stack1_1__ = Microsoft_Xna_Framework_Color_get_G(stack1_0__);
+    if (stack0_1__ != stack1_1__) goto IL_0041;
+    stack0_0__ = &a;
+    stack0_1__ = Microsoft_Xna_Framework_Color_get_B(stack0_0__);
+    stack1_0__ = &b;
+    stack1_1__ = Microsoft_Xna_Framework_Color_get_B(stack1_0__);
+    stack0_2__ = (int32_t)stack0_1__ == (int32_t)stack1_1__;
+    il2c_return_with_value((bool)stack0_2__);
+IL_0041:
+    stack0_2__ = 0;
+    il2c_return_with_value((bool)stack0_2__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Gray()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Gray(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Gray_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_LightSeaGreen()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_LightSeaGreen(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__LightSeaGreen_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Purple()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Purple(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Purple_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Teal()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Teal(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Teal_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_BlueViolet()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_BlueViolet(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__BlueViolet_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_PackedValue()
+
+//-------------------
+// [3-2] Function body:
+
+uint32_t Microsoft_Xna_Framework_Color_get_PackedValue(Microsoft_Xna_Framework_Color* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    uint32_t stack0_1__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack0_1__ = stack0_0__->_packedValue;
+    il2c_return_with_value(stack0_1__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_CornflowerBlue()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_CornflowerBlue(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__CornflowerBlue_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_HotPink()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_HotPink(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__HotPink_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_DarkGray()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_DarkGray(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__DarkGray_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_LimeGreen()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_LimeGreen(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__LimeGreen_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_PaleVioletRed()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_PaleVioletRed(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__PaleVioletRed_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.ToVector3()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Vector3 Microsoft_Xna_Framework_Color_ToVector3(Microsoft_Xna_Framework_Color* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    uint8_t stack0_1__;
+    float stack0_2__;
+    Microsoft_Xna_Framework_Vector3 stack0_3__;
+    float stack1_0__;
+    Microsoft_Xna_Framework_Color* stack1_1__;
+    uint8_t stack1_2__;
+    float stack2_0__;
+    Microsoft_Xna_Framework_Color* stack2_1__;
+    uint8_t stack2_2__;
+    float stack3_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack0_1__ = Microsoft_Xna_Framework_Color_get_R(stack0_0__);
+    stack0_2__ = (float)stack0_1__;
+    stack1_0__ = 255.0f;
+    stack0_2__ = stack0_2__ / stack1_0__;
+    stack1_1__ = this__;
+    stack1_2__ = Microsoft_Xna_Framework_Color_get_G(stack1_1__);
+    stack1_0__ = (float)stack1_2__;
+    stack2_0__ = 255.0f;
+    stack1_0__ = stack1_0__ / stack2_0__;
+    stack2_1__ = this__;
+    stack2_2__ = Microsoft_Xna_Framework_Color_get_B(stack2_1__);
+    stack2_0__ = (float)stack2_2__;
+    stack3_0__ = 255.0f;
+    stack2_0__ = stack2_0__ / stack3_0__;
+    memset(&stack0_3__, 0x00, sizeof(Microsoft_Xna_Framework_Vector3));
+    Microsoft_Xna_Framework_Vector3__ctor__System_Single_System_Single_System_Single(&stack0_3__, stack0_2__, stack1_0__, stack2_0__);
+    il2c_return_with_value(stack0_3__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Pink()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Pink(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Pink_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Gold()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Gold(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Gold_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_Blue()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_Blue(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__Blue_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_DarkBlue()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_DarkBlue(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__DarkBlue_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_R(System.Byte)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_R__System_Byte(Microsoft_Xna_Framework_Color* this__, uint8_t value)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    Microsoft_Xna_Framework_Color* stack1_0__;
+    uint32_t stack1_1__;
+    int32_t stack1_2__;
+    int32_t stack2_0__;
+    uint8_t stack2_1__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack1_0__ = this__;
+    stack1_1__ = stack1_0__->_packedValue;
+    stack2_0__ = -256;
+    stack1_2__ = stack1_1__ & stack2_0__;
+    stack2_1__ = value;
+    stack1_2__ = stack1_2__ | stack2_1__;
+    stack0_0__->_packedValue = (uint32_t)stack1_2__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_G(System.Byte)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_G__System_Byte(Microsoft_Xna_Framework_Color* this__, uint8_t value)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    Microsoft_Xna_Framework_Color* stack1_0__;
+    uint32_t stack1_1__;
+    int32_t stack1_2__;
+    int32_t stack2_0__;
+    uint8_t stack2_1__;
+    int32_t stack3_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack1_0__ = this__;
+    stack1_1__ = stack1_0__->_packedValue;
+    stack2_0__ = -65281;
+    stack1_2__ = stack1_1__ & stack2_0__;
+    stack2_1__ = value;
+    stack3_0__ = 8;
+    stack2_0__ = (int32_t)((uint32_t)stack2_1__ << (int32_t)stack3_0__);
+    stack1_2__ = stack1_2__ | stack2_0__;
+    stack0_0__->_packedValue = (uint32_t)stack1_2__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_B(System.Byte)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_B__System_Byte(Microsoft_Xna_Framework_Color* this__, uint8_t value)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    Microsoft_Xna_Framework_Color* stack1_0__;
+    uint32_t stack1_1__;
+    int32_t stack1_2__;
+    int32_t stack2_0__;
+    uint8_t stack2_1__;
+    int32_t stack3_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack1_0__ = this__;
+    stack1_1__ = stack1_0__->_packedValue;
+    stack2_0__ = -16711681;
+    stack1_2__ = stack1_1__ & stack2_0__;
+    stack2_1__ = value;
+    stack3_0__ = 16;
+    stack2_0__ = (int32_t)((uint32_t)stack2_1__ << (int32_t)stack3_0__);
+    stack1_2__ = stack1_2__ | stack2_0__;
+    stack0_0__->_packedValue = (uint32_t)stack1_2__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.get_DarkRed()
+
+//-------------------
+// [3-2] Function body:
+
+Microsoft_Xna_Framework_Color Microsoft_Xna_Framework_Color_get_DarkRed(void)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = *Microsoft_Xna_Framework_Color__DarkRed_k__BackingField_REF__;
+    il2c_return_with_value(stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_A(System.Byte)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_A__System_Byte(Microsoft_Xna_Framework_Color* this__, uint8_t value)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    Microsoft_Xna_Framework_Color* stack1_0__;
+    uint32_t stack1_1__;
+    int32_t stack1_2__;
+    int32_t stack2_0__;
+    uint8_t stack2_1__;
+    int32_t stack3_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack1_0__ = this__;
+    stack1_1__ = stack1_0__->_packedValue;
+    stack2_0__ = 16777215;
+    stack1_2__ = stack1_1__ & stack2_0__;
+    stack2_1__ = value;
+    stack3_0__ = 24;
+    stack2_0__ = (int32_t)((uint32_t)stack2_1__ << (int32_t)stack3_0__);
+    stack1_2__ = stack1_2__ | stack2_0__;
+    stack0_0__->_packedValue = (uint32_t)stack1_2__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color..ctor(System.UInt32)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color__ctor__System_UInt32(Microsoft_Xna_Framework_Color* this__, uint32_t packedValue)
+{
+    il2c_assert(this__ != NULL);
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color* stack0_0__;
+    uint32_t stack1_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = this__;
+    stack1_0__ = packedValue;
+    stack0_0__->_packedValue = stack1_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_TransparentBlack(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_TransparentBlack__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__TransparentBlack_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Transparent(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Transparent__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Transparent_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_AliceBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_AliceBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__AliceBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_AntiqueWhite(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_AntiqueWhite__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__AntiqueWhite_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Aqua(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Aqua__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Aqua_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Aquamarine(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Aquamarine__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Aquamarine_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Azure(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Azure__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Azure_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Beige(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Beige__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Beige_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Bisque(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Bisque__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Bisque_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Black(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Black__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Black_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_BlanchedAlmond(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_BlanchedAlmond__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__BlanchedAlmond_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Blue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Blue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Blue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_BlueViolet(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_BlueViolet__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__BlueViolet_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Brown(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Brown__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Brown_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_BurlyWood(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_BurlyWood__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__BurlyWood_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_CadetBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_CadetBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__CadetBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Chartreuse(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Chartreuse__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Chartreuse_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Chocolate(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Chocolate__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Chocolate_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Coral(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Coral__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Coral_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_CornflowerBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_CornflowerBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__CornflowerBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Cornsilk(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Cornsilk__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Cornsilk_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Crimson(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Crimson__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Crimson_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Cyan(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Cyan__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Cyan_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkCyan(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkCyan__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkCyan_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkGoldenrod(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkGoldenrod__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkGoldenrod_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkGray(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkGray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkGray_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkKhaki(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkKhaki__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkKhaki_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkMagenta(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkMagenta__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkMagenta_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkOliveGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkOliveGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkOliveGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkOrange(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkOrange__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkOrange_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkOrchid(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkOrchid__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkOrchid_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkRed(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkRed__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkRed_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkSalmon(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkSalmon__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkSalmon_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkSeaGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkSeaGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkSeaGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkSlateBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkSlateBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkSlateBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkSlateGray(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkSlateGray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkSlateGray_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkTurquoise(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkTurquoise__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkTurquoise_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DarkViolet(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DarkViolet__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DarkViolet_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DeepPink(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DeepPink__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DeepPink_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DeepSkyBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DeepSkyBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DeepSkyBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DimGray(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DimGray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DimGray_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_DodgerBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_DodgerBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__DodgerBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Firebrick(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Firebrick__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Firebrick_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_FloralWhite(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_FloralWhite__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__FloralWhite_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_ForestGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_ForestGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__ForestGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Fuchsia(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Fuchsia__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Fuchsia_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Gainsboro(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Gainsboro__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Gainsboro_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_GhostWhite(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_GhostWhite__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__GhostWhite_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Gold(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Gold__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Gold_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Goldenrod(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Goldenrod__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Goldenrod_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Gray(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Gray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Gray_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Green(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Green__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Green_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_GreenYellow(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_GreenYellow__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__GreenYellow_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Honeydew(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Honeydew__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Honeydew_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_HotPink(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_HotPink__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__HotPink_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_IndianRed(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_IndianRed__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__IndianRed_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Indigo(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Indigo__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Indigo_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Ivory(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Ivory__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Ivory_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Khaki(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Khaki__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Khaki_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Lavender(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Lavender__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Lavender_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LavenderBlush(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LavenderBlush__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LavenderBlush_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LawnGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LawnGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LawnGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LemonChiffon(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LemonChiffon__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LemonChiffon_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightCoral(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightCoral__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightCoral_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightCyan(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightCyan__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightCyan_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightGoldenrodYellow(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightGoldenrodYellow__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightGoldenrodYellow_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightGray(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightGray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightGray_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightPink(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightPink__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightPink_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightSalmon(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightSalmon__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightSalmon_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightSeaGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightSeaGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightSeaGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightSkyBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightSkyBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightSkyBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightSlateGray(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightSlateGray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightSlateGray_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightSteelBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightSteelBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightSteelBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LightYellow(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LightYellow__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LightYellow_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Lime(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Lime__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Lime_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_LimeGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_LimeGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__LimeGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Linen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Linen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Linen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Magenta(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Magenta__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Magenta_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Maroon(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Maroon__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Maroon_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MediumAquamarine(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MediumAquamarine__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MediumAquamarine_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MediumBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MediumBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MediumBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MediumOrchid(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MediumOrchid__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MediumOrchid_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MediumPurple(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MediumPurple__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MediumPurple_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MediumSeaGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MediumSeaGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MediumSeaGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MediumSlateBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MediumSlateBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MediumSlateBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MediumSpringGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MediumSpringGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MediumSpringGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MediumTurquoise(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MediumTurquoise__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MediumTurquoise_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MediumVioletRed(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MediumVioletRed__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MediumVioletRed_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MidnightBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MidnightBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MidnightBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MintCream(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MintCream__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MintCream_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MistyRose(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MistyRose__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MistyRose_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Moccasin(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Moccasin__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Moccasin_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_MonoGameOrange(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_MonoGameOrange__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__MonoGameOrange_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_NavajoWhite(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_NavajoWhite__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__NavajoWhite_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Navy(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Navy__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Navy_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_OldLace(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_OldLace__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__OldLace_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Olive(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Olive__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Olive_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_OliveDrab(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_OliveDrab__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__OliveDrab_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Orange(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Orange__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Orange_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_OrangeRed(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_OrangeRed__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__OrangeRed_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Orchid(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Orchid__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Orchid_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_PaleGoldenrod(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_PaleGoldenrod__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__PaleGoldenrod_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_PaleGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_PaleGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__PaleGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_PaleTurquoise(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_PaleTurquoise__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__PaleTurquoise_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_PaleVioletRed(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_PaleVioletRed__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__PaleVioletRed_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_PapayaWhip(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_PapayaWhip__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__PapayaWhip_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_PeachPuff(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_PeachPuff__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__PeachPuff_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Peru(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Peru__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Peru_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Pink(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Pink__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Pink_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Plum(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Plum__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Plum_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_PowderBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_PowderBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__PowderBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Purple(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Purple__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Purple_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Red(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Red__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Red_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_RosyBrown(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_RosyBrown__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__RosyBrown_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_RoyalBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_RoyalBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__RoyalBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_SaddleBrown(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_SaddleBrown__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__SaddleBrown_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Salmon(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Salmon__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Salmon_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_SandyBrown(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_SandyBrown__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__SandyBrown_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_SeaGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_SeaGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__SeaGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_SeaShell(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_SeaShell__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__SeaShell_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Sienna(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Sienna__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Sienna_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Silver(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Silver__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Silver_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_SkyBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_SkyBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__SkyBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_SlateBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_SlateBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__SlateBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_SlateGray(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_SlateGray__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__SlateGray_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Snow(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Snow__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Snow_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_SpringGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_SpringGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__SpringGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_SteelBlue(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_SteelBlue__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__SteelBlue_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Tan(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Tan__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Tan_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Teal(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Teal__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Teal_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Thistle(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Thistle__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Thistle_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Tomato(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Tomato__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Tomato_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Turquoise(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Turquoise__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Turquoise_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Violet(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Violet__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Violet_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Wheat(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Wheat__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Wheat_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_White(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_White__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__White_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_WhiteSmoke(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_WhiteSmoke__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__WhiteSmoke_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_Yellow(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_Yellow__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__Yellow_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+///////////////////////////////////////
+// [3] Microsoft.Xna.Framework.Color.set_YellowGreen(Microsoft.Xna.Framework.Color)
+
+//-------------------
+// [3-2] Function body:
+
+void Microsoft_Xna_Framework_Color_set_YellowGreen__Microsoft_Xna_Framework_Color(Microsoft_Xna_Framework_Color value)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    Microsoft_Xna_Framework_Color stack0_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    *Microsoft_Xna_Framework_Color__YellowGreen_k__BackingField_REF__ = stack0_0__;
+    il2c_return();
+}
+
+//////////////////////
+// [7] Runtime helpers:
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.GetHashCode()
+static int32_t Microsoft_Xna_Framework_Color_GetHashCode__Trampoline_VFunc__(System_ValueType* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy because it's truly objref
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_GetHashCode(pUnboxedValue__);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.Equals(System.Object)
+static bool Microsoft_Xna_Framework_Color_Equals__System_Object__Trampoline_VFunc__(System_ValueType* this__, System_Object* obj)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy because it's truly objref
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_Equals__System_Object(pUnboxedValue__, obj);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.ToString()
+static System_String* Microsoft_Xna_Framework_Color_ToString__Trampoline_VFunc__(System_ValueType* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy because it's truly objref
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_ToString(pUnboxedValue__);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.Equals(Microsoft.Xna.Framework.Color)
+static bool Microsoft_Xna_Framework_Color_Equals__Microsoft_Xna_Framework_Color__Trampoline_VFunc__(System_ValueType* this__, Microsoft_Xna_Framework_Color other)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy: interface calls mutate the box
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_Equals__Microsoft_Xna_Framework_Color(pUnboxedValue__, other);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.get_R()
+static uint8_t Microsoft_Xna_Framework_Color_get_R__Trampoline_VFunc__(System_ValueType* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy: interface calls mutate the box
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_get_R(pUnboxedValue__);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.get_G()
+static uint8_t Microsoft_Xna_Framework_Color_get_G__Trampoline_VFunc__(System_ValueType* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy: interface calls mutate the box
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_get_G(pUnboxedValue__);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.get_B()
+static uint8_t Microsoft_Xna_Framework_Color_get_B__Trampoline_VFunc__(System_ValueType* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy: interface calls mutate the box
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_get_B(pUnboxedValue__);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.get_A()
+static uint8_t Microsoft_Xna_Framework_Color_get_A__Trampoline_VFunc__(System_ValueType* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy: interface calls mutate the box
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_get_A(pUnboxedValue__);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.get_PackedValue()
+static uint32_t Microsoft_Xna_Framework_Color_get_PackedValue__Trampoline_VFunc__(System_ValueType* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy: interface calls mutate the box
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_get_PackedValue(pUnboxedValue__);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.ToVector3()
+static Microsoft_Xna_Framework_Vector3 Microsoft_Xna_Framework_Color_ToVector3__Trampoline_VFunc__(System_ValueType* this__)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy: interface calls mutate the box
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_ToVector3(pUnboxedValue__);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.set_R(System.Byte)
+static void Microsoft_Xna_Framework_Color_set_R__System_Byte__Trampoline_VFunc__(System_ValueType* this__, uint8_t value)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy: interface calls mutate the box
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_set_R__System_Byte(pUnboxedValue__, value);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.set_G(System.Byte)
+static void Microsoft_Xna_Framework_Color_set_G__System_Byte__Trampoline_VFunc__(System_ValueType* this__, uint8_t value)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy: interface calls mutate the box
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_set_G__System_Byte(pUnboxedValue__, value);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.set_B(System.Byte)
+static void Microsoft_Xna_Framework_Color_set_B__System_Byte__Trampoline_VFunc__(System_ValueType* this__, uint8_t value)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy: interface calls mutate the box
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_set_B__System_Byte(pUnboxedValue__, value);
+}
+
+// [7-12] Trampoline virtual function: Microsoft.Xna.Framework.Color.set_A(System.Byte)
+static void Microsoft_Xna_Framework_Color_set_A__System_Byte__Trampoline_VFunc__(System_ValueType* this__, uint8_t value)
+{
+    il2c_assert(this__ != NULL);
+
+    Microsoft_Xna_Framework_Color* pUnboxedValue__ =  // unbox without copy: interface calls mutate the box
+        il2c_unsafe_unbox__(this__, Microsoft_Xna_Framework_Color);
+    return Microsoft_Xna_Framework_Color_set_A__System_Byte(pUnboxedValue__, value);
+}
+
+// [7-10-2] VTable
+Microsoft_Xna_Framework_Color_VTABLE_DECL__ Microsoft_Xna_Framework_Color_VTABLE__ = {
+    0, // Adjustor offset
+    (bool (*)(void*, System_Object*))Microsoft_Xna_Framework_Color_Equals__System_Object__Trampoline_VFunc__,
+    (void (*)(void*))System_Object_Finalize,
+    (int32_t (*)(void*))Microsoft_Xna_Framework_Color_GetHashCode__Trampoline_VFunc__,
+    (System_String* (*)(void*))Microsoft_Xna_Framework_Color_ToString__Trampoline_VFunc__,
+};
+
+// [7-13] VTable for System.IEquatable(Color)
+System_IEquatable_Color__VTABLE_DECL__ Microsoft_Xna_Framework_Color_System_IEquatable_Color__VTABLE__ = {
+    .offset__ = sizeof(System_ValueType) + sizeof(Microsoft_Xna_Framework_Color) + 0 * sizeof(void*),
+    .Equals__Microsoft_Xna_Framework_Color = (bool (*)(void*, Microsoft_Xna_Framework_Color))Microsoft_Xna_Framework_Color_Equals__Microsoft_Xna_Framework_Color__Trampoline_VFunc__,
+};
+
+// [7-8] Runtime type information
+IL2C_RUNTIME_TYPE_BEGIN(Microsoft_Xna_Framework_Color, "Microsoft.Xna.Framework.Color", IL2C_TYPE_VALUE, sizeof(Microsoft_Xna_Framework_Color), System_ValueType, 0, 1)
+    IL2C_RUNTIME_TYPE_INTERFACE(Microsoft_Xna_Framework_Color, System_IEquatable_Color_)
+IL2C_RUNTIME_TYPE_END();
+
+#ifdef __cplusplus
+}
+#endif

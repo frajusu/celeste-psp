@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\FModBankParser\FModBankParser\FModBankParser.csproj" />
+    <ProjectReference Include="..\FModBankParser\Fmod5Sharp\Fmod5Sharp\Fmod5Sharp.csproj" />
+  </ItemGroup>
+</Project>

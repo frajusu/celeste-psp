@@ -1,0 +1,1264 @@
+EVENT	004df4c6-6fee-4fc5-a108-f414713a71e5	ERR=74
+EVENT	01068952-6592-4f80-ae9b-4c7234f64117	ERR=74
+EVENT	0184282c-539b-401d-a359-baa42185e5a4	ERR=74
+EVENT	032b6531-9a35-4d3a-9ef0-4847648f21fe	ERR=74
+EVENT	03761f1e-97b2-40a3-965e-67d50ec8e3f8	ERR=74
+EVENT	0459afbd-77ef-44f9-80d2-dc422d05cee1	ERR=74
+EVENT	056d451b-6a5e-4736-8389-6fcf2c9f6485	ERR=74
+EVENT	09a450ca-2288-49f1-8c2c-f8b3b2b46eb5	ERR=74
+EVENT	0bd61e7e-cacd-45d5-8ae3-c3093d3210e0	ERR=74
+EVENT	0ca99c3a-e237-483b-b113-e99ddd8a235f	ERR=74
+EVENT	0e246709-c328-46ea-be68-9e4335a5d60a	ERR=74
+EVENT	12e8935e-368b-4d52-b0c9-95739b264394	ERR=74
+EVENT	15e5f600-cad4-4627-897b-719fb6b6061b	ERR=74
+EVENT	17373622-2d11-491e-83e8-13ecc0eeb13a	ERR=74
+EVENT	17976556-1fbe-42a2-96ba-7fdf38a0f641	ERR=74
+EVENT	1876eced-526c-4824-906a-9a6df5d2c011	ERR=74
+EVENT	1d287260-a29e-4d56-962b-3e9a79e10877	ERR=74
+EVENT	1f3219da-b169-4fb7-8206-afdf81f65baa	ERR=74
+EVENT	1fcdc031-011d-47aa-be54-ffd0aab2c008	ERR=74
+EVENT	229ab2af-aaaf-4464-9d99-574e73d57120	ERR=74
+EVENT	29087f52-9fc1-4874-b3f1-2393d7bc1b53	ERR=74
+EVENT	2d16d1b8-f6c7-472d-879f-c583537302d7	ERR=74
+EVENT	302bac49-c68b-4555-8b39-a28b27a917e1	ERR=74
+EVENT	33b3f90f-9164-4e44-9fcc-a85d808f8e8e	ERR=74
+EVENT	340b78d5-3798-4f4a-b066-fb7636c1cd6b	ERR=74
+EVENT	344f404d-a5da-496a-916a-6159041ac31c	ERR=74
+EVENT	3664dabe-a058-4d2d-a7c6-b216239014dd	ERR=74
+EVENT	3ba4d58b-d983-47a4-904e-6c6b6a18c835	ERR=74
+EVENT	41abdcf4-3c94-42cd-88ef-be5894191cae	ERR=74
+EVENT	42391107-238a-462d-bc73-dc497e89eab0	ERR=74
+EVENT	446248e4-70a0-427c-affe-8849644bb88b	ERR=74
+EVENT	46be7460-b04f-4f8c-9288-4b0ac962eb08	ERR=74
+EVENT	4819c63c-3900-4f97-8674-18947123a7f8	ERR=74
+EVENT	4f9f9fd5-861b-4940-8915-0fdeca990b81	ERR=74
+EVENT	50c34e7f-2d83-4005-9e70-4445a92197cc	ERR=74
+EVENT	521907ad-5674-4ff3-91e7-f9c8a8de7af2	ERR=74
+EVENT	54dfb31d-bb05-4cd7-b9d5-d51b564a8503	ERR=74
+EVENT	578b311b-2e2a-4e27-b2d5-49144e75b02d	ERR=74
+EVENT	57b15668-4280-4e84-b943-df7cd3a68896	ERR=74
+EVENT	5e825846-11f5-469f-97b1-14c230dc9fa8	ERR=74
+EVENT	61c49c59-50a8-4040-90d1-55147f506a6a	ERR=74
+EVENT	63d2ccdb-8278-4706-9992-79974ceb897e	ERR=74
+EVENT	6605aea5-5af5-4c94-a3c4-103046a88e0b	ERR=74
+EVENT	6b275d1e-9d87-4160-a930-f98ea01da1ab	ERR=74
+EVENT	6f18a9da-861e-411f-aa31-ce82c6c26e75	ERR=74
+EVENT	6fd9f856-e77d-4dda-b06c-89324ef1439f	ERR=74
+EVENT	70eb97d0-458e-4485-9c73-f5975809ffab	ERR=74
+EVENT	72615fdd-4f82-45b9-909e-d688895097b4	ERR=74
+EVENT	776d2dad-b373-4cbc-aa3f-0919a23c6418	ERR=74
+EVENT	77bd53e0-b271-45ec-8cf8-0e12d7e1682b	ERR=74
+EVENT	78275770-2164-49ba-a020-9bb98a5fe854	ERR=74
+EVENT	7b9bdb8e-e193-45e8-bbb8-4affe87922a2	ERR=74
+EVENT	7f065a0f-390b-4952-a339-941d929e2716	ERR=74
+EVENT	86800b3a-8049-48c7-b74c-54270125c9b0	ERR=74
+EVENT	89c958c9-fff0-4f16-ab34-02b2986aef6b	ERR=74
+EVENT	89dc9292-c453-4296-9beb-9576faaca938	ERR=74
+EVENT	8a92da4e-e432-4f26-816c-4922a94a086c	ERR=74
+EVENT	8ae12519-0232-4a6b-a441-4f9a645f48e0	ERR=74
+EVENT	8b889193-a266-4c9b-8570-aa7720ac6ced	ERR=74
+EVENT	8dcb471f-128a-4474-8b8a-f25e6e25a6e6	ERR=74
+EVENT	8f390e03-758d-4f8b-b005-8921447595e7	ERR=74
+EVENT	8f836997-647c-4e0f-af43-a86eb3c5049f	ERR=74
+EVENT	94ca2d6f-9edf-4571-8e21-873750e183f7	ERR=74
+EVENT	96edfd79-49c3-40dc-9595-f01dc8f9a92a	ERR=74
+EVENT	98219552-698d-4944-bf10-1294c77fc422	ERR=74
+EVENT	9d30284a-f148-4081-a427-204c10e163b4	ERR=74
+EVENT	9dc7e9b6-4842-4a82-bd1a-8f12ba890941	ERR=74
+EVENT	9ecf0bac-9a79-448c-b48c-9f601951e4fd	ERR=74
+EVENT	a6be1324-2ec2-48d7-add6-9eba8d3d4433	ERR=74
+EVENT	a6d20e37-2096-4cbc-b6e7-46961658a2c7	ERR=74
+EVENT	a6e929f3-b6cb-44bc-8df5-1e254605b339	ERR=74
+EVENT	a7fbacf8-7ca6-4b1c-8c9b-aea7eb9d1f64	ERR=74
+EVENT	a98aad47-5468-4be7-a7a1-4a4f47db36dc	ERR=74
+EVENT	aba64434-6a21-4e38-aabe-ede508194e5b	ERR=74
+EVENT	ad92eb22-49bf-40ec-9a2c-ba60df19367d	ERR=74
+EVENT	b0a1d6df-3a64-4c09-afc7-b33523eb0c21	ERR=74
+EVENT	b6fb5da7-07c0-4b23-bd1f-369a7395f4fe	ERR=74
+EVENT	b6fb5ed5-630d-4ffe-afc2-4c762151d8b8	ERR=74
+EVENT	b8a73743-3db8-4470-aa9c-42ec9500d71e	ERR=74
+EVENT	ba9b868e-95e6-4041-b96c-52cb90da0acb	ERR=74
+EVENT	be656ae9-5942-4717-9caf-ab2f4bd40b58	ERR=74
+EVENT	be75faad-d699-4c88-b34e-966ed5a06d47	ERR=74
+EVENT	bf3b2921-1442-4713-bfe4-e549b5c7d28c	ERR=74
+EVENT	c00b82dc-5376-4685-b790-350984c0218a	ERR=74
+EVENT	c213c17d-68e3-4204-9999-905027b2efa3	ERR=74
+EVENT	c42b0fc5-9204-4bd4-b538-969a42182f0c	ERR=74
+EVENT	c439cab1-1e36-48d1-a477-dde147ab8b70	ERR=74
+EVENT	c58966b8-73fe-4b2c-8a8e-68137ad62ee3	ERR=74
+EVENT	c714b55a-3575-4445-89ff-5b3e5417dc92	ERR=74
+EVENT	c79a0fd4-ec2a-4bc2-b3fd-e9b3d54f6659	ERR=74
+EVENT	c98b6436-d6e1-477a-bf27-8ab81501ce74	ERR=74
+EVENT	cc28f7b9-6678-4027-b5e4-400bcb0e757e	ERR=74
+EVENT	d29c3fd7-70a9-4d61-9f46-bd103e7af33b	ERR=74
+EVENT	d2e0785c-55df-4409-9555-51fd3d94f3de	ERR=74
+EVENT	d6d43345-0e18-42e7-bcd4-48364915ce0c	ERR=74
+EVENT	d6db6d62-8ea2-4274-a049-0c47267c8b3c	ERR=74
+EVENT	d84208ec-02a3-4f50-b0dd-fed4407f41c4	ERR=74
+EVENT	da7aa729-747b-46d4-910b-0e13d47faf9b	ERR=74
+EVENT	dd9434f0-b151-405d-8e16-b5b3a1112d1c	ERR=74
+EVENT	ddc42ef0-bda4-4dec-9ba0-f05de6be21b6	ERR=74
+EVENT	e2cd4255-3bc0-487a-990d-01ec5ce0c4b6	ERR=74
+EVENT	e5791949-796e-4105-8a44-b810a4767c51	ERR=74
+EVENT	e6fbea37-fc5a-4e17-9695-516fc0297df6	ERR=74
+EVENT	eabe0b38-67c2-4b8e-99c1-c2e3fe175afa	ERR=74
+EVENT	ee1bb709-35a5-4199-a709-bf300fc1aec2	ERR=74
+EVENT	ef7df772-fe00-4ded-8998-474ffae7bf3e	ERR=74
+EVENT	event:/char/badeline/appear	len=3866	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/badeline/booster_begin	len=1283	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/char/badeline/booster_final	len=4900	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/badeline/booster_reappear	len=350	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/badeline/booster_relocate	len=566	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/badeline/booster_throw	len=2133	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/char/badeline/boss_bullet	len=2766	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=480	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/boss_hug	len=3300	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/char/badeline/boss_idle_air	len=333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/badeline/boss_laser_charge	len=1533	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=1050	maxD=2000	params=0
+EVENT	event:/char/badeline/boss_laser_fire	len=2266	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=1250	maxD=2200	params=0
+EVENT	event:/char/badeline/boss_prefight_getup	len=2850	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/climb_ledge	len=699	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/dash_red_left	len=817	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/dash_red_right	len=805	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/disappear	len=2566	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/badeline/dreamblock_enter	len=1444	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/dreamblock_exit	len=2045	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/dreamblock_travel	len=2160	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/duck	len=506	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/footstep	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=2
+  PARAM	surface_index	min=0	max=50	def=0	type=0	rawidx=0
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=1
+EVENT	event:/char/badeline/grab	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=2
+  PARAM	surface_index	min=0	max=50	def=0	type=0	rawidx=0
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=1
+EVENT	event:/char/badeline/grab_letgo	len=635	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/handhold	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=2
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+  PARAM	surface_index	min=0	max=50	def=0	type=0	rawidx=1
+EVENT	event:/char/badeline/jump	len=510	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/jump_assisted	len=823	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/jump_climb_left	len=727	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/jump_climb_right	len=721	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/jump_dreamblock	len=755	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/jump_special	len=951	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/jump_super	len=928	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/jump_superslide	len=969	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/jump_superwall	len=842	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/jump_wall_left	len=505	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/jump_wall_right	len=515	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/landing	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=2
+  PARAM	surface_index	min=0	max=50	def=0	type=0	rawidx=0
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=1
+EVENT	event:/char/badeline/level_entry	len=2769	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/maddy_join	len=1800	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/badeline/maddy_split	len=1116	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/badeline/stand	len=407	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+EVENT	event:/char/badeline/temple_move_chats	len=1983	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/char/badeline/temple_move_first	len=2566	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/char/badeline/wallslide	len=200	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=2
+  PARAM	chaser_count	min=0	max=4	def=0	type=0	rawidx=0
+  PARAM	surface_index	min=0	max=50	def=0	type=0	rawidx=1
+EVENT	event:/char/dialogue/badeline	len=1305983	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	dialogue_portrait	min=0	max=12	def=0	type=0	rawidx=0
+  PARAM	dialogue_end	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/char/dialogue/ex	len=105849	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	dialogue_end	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	dialogue_portrait	min=0	max=12	def=0	type=0	rawidx=1
+EVENT	event:/char/dialogue/granny	len=345865	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	dialogue_portrait	min=0	max=12	def=0	type=0	rawidx=0
+  PARAM	dialogue_end	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/char/dialogue/madeline	len=1261600	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	dialogue_portrait	min=0	max=12	def=0	type=0	rawidx=0
+  PARAM	dialogue_end	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/char/dialogue/madeline_mirror	len=600	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	dialogue_end	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	dialogue_portrait	min=0	max=12	def=0	type=0	rawidx=1
+EVENT	event:/char/dialogue/mom	len=225800	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	dialogue_end	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	dialogue_portrait	min=0	max=12	def=0	type=0	rawidx=1
+EVENT	event:/char/dialogue/oshiro	len=1066869	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	dialogue_portrait	min=0	max=12	def=0	type=0	rawidx=0
+  PARAM	dialogue_end	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/char/dialogue/secret_character	len=15908	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/dialogue/sfx_support/phone_static_ex	len=11640	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/dialogue/sfx_support/phone_static_mom	len=11640	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/dialogue/theo	len=902000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	dialogue_portrait	min=0	max=12	def=0	type=0	rawidx=0
+  PARAM	dialogue_end	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/char/dialogue/theo_mirror	len=600	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	dialogue_end	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	dialogue_portrait	min=0	max=12	def=0	type=0	rawidx=1
+EVENT	event:/char/dialogue/theo_webcam	len=1000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	dialogue_end	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	dialogue_portrait	min=0	max=12	def=0	type=0	rawidx=1
+EVENT	event:/char/granny/cane_tap	len=233	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/granny/laugh_firstphrase	len=1816	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	laugh_distance	min=350	max=650	def=350	type=1	rawidx=0
+EVENT	event:/char/granny/laugh_oneha	len=234	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	laugh_distance	min=350	max=650	def=350	type=1	rawidx=0
+EVENT	event:/char/madeline/backpack_drop	len=1000	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/campfire_sit	len=2700	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/campfire_stand	len=1016	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/climb_ledge	len=250	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/core_hair_charged	len=238	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/crystaltheo_lift	len=316	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/crystaltheo_throw	len=300	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/dash_pink_left	len=516	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/dash_pink_right	len=516	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/dash_red_left	len=516	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/dash_red_right	len=516	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/death	len=2266	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/madeline/dreamblock_enter	len=500	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/char/madeline/dreamblock_exit	len=500	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/char/madeline/dreamblock_travel	len=2160	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/char/madeline/duck	len=262	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/footstep	len=0	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	raining	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	surface_index	min=0	max=50	def=0	type=0	rawidx=1
+EVENT	event:/char/madeline/grab	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=2
+  PARAM	surface_index	min=0	max=50	def=0	type=0	rawidx=0
+  PARAM	raining	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/char/madeline/grab_letgo	len=185	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/handhold	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=2
+  PARAM	surface_index	min=0	max=50	def=0	type=0	rawidx=0
+  PARAM	raining	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/char/madeline/idle_crackknuckles	len=484	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/idle_scratch	len=2534	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/idle_sneeze	len=466	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/jump	len=93	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/jump_assisted	len=316	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/jump_climb_left	len=266	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/jump_climb_right	len=266	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/jump_dreamblock	len=350	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/jump_special	len=672	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/madeline/jump_super	len=716	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/jump_superslide	len=750	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/jump_superwall	len=554	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/jump_wall_left	len=71	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/jump_wall_right	len=70	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/landing	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=2
+  PARAM	surface_index	min=0	max=50	def=0	type=0	rawidx=0
+  PARAM	raining	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/char/madeline/mirrortemple_big_landing	len=2750	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/madeline/predeath	len=1633	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/madeline/revive	len=579	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/madeline/stand	len=205	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/summit_areastart	len=1816	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/madeline/summit_flytonext	len=3516	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/madeline/summit_sit	len=719	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/theo_collapse	len=2733	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/madeline/wallslide	len=200	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	surface_index	min=0	max=50	def=0	type=0	rawidx=0
+EVENT	event:/char/madeline/water_dash_gen	len=1700	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/water_dash_in	len=3700	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/water_dash_out	len=2766	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/water_in	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	deep	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/char/madeline/water_move_general	len=2050	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/water_move_shallow	len=2050	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/madeline/water_out	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	deep	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/char/oshiro/boss_charge	len=2966	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/oshiro/boss_enter_screen	len=2283	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/char/oshiro/boss_precharge	len=3650	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/oshiro/boss_reform	len=2400	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/char/oshiro/boss_slam_final	len=9100	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/oshiro/boss_slam_first	len=2359	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/oshiro/boss_transform_begin	len=4033	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/oshiro/boss_transform_burst	len=2650	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/char/oshiro/chat_collapse	len=452	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/oshiro/chat_get_up	len=346	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/oshiro/chat_turn_left	len=150	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/oshiro/chat_turn_right	len=150	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/oshiro/move_01_0xa_exit	len=2952	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=380	params=0
+EVENT	event:/char/oshiro/move_02_03a_exit	len=2508	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=380	params=0
+EVENT	event:/char/oshiro/move_03_08a_exit	len=2952	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=380	params=0
+EVENT	event:/char/oshiro/move_04_pace_left	len=2287	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=380	params=0
+EVENT	event:/char/oshiro/move_04_pace_right	len=1899	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=380	params=0
+EVENT	event:/char/oshiro/move_05_09b_exit	len=2384	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=380	params=0
+EVENT	event:/char/oshiro/move_06_04d_exit	len=2162	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=380	params=0
+EVENT	event:/char/oshiro/move_07_roof00_enter	len=2730	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=380	params=0
+EVENT	event:/char/oshiro/move_08_roof07_exit	len=3368	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=380	params=0
+EVENT	event:/char/theo/phone_taps_loop	len=800	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/theo/resort_ceilingvent_hey	len=475	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/theo/resort_ceilingvent_popoff	len=1316	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/theo/resort_ceilingvent_seeya	len=750	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/theo/resort_ceilingvent_shake	len=833	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/theo/resort_crawl	len=866	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	venture_forth	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/char/theo/resort_standtocrawl	len=450	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/theo/resort_vent_grab	len=450	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/theo/resort_vent_rip	len=2260	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/theo/resort_vent_tug	len=366	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/theo/resort_vent_tumble	len=691	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/char/theo/yolo_fist	len=1553	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/pico8_boot	len=544	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/pico8_mus_00	len=8499	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/pico8_mus_01	len=46741	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/pico8_mus_02	len=59493	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/pico8_mus_03	len=38243	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx0	len=558	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx1	len=315	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx13	len=1313	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx14	len=479	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx15	len=600	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx16	len=600	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx2	len=323	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx23	len=611	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx3	len=616	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx35	len=229	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx37	len=3277	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx38	len=2526	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx4	len=816	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx5	len=342	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx51	len=1725	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx54	len=472	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx55	len=866	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx6	len=519	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx61	len=4249	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx62	len=31000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx7	len=471	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx8	len=623	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/classic/sfx9	len=438	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/env/amb/00_prologue	len=47000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/env/amb/01_main	len=45000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/env/amb/02_awake	len=45000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/env/amb/02_dream	len=45000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/env/amb/03_exterior	len=45000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/env/amb/03_interior	len=50000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	basement	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/env/amb/03_pico8_closeup	len=3000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/env/amb/04_main	len=45000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	shrine	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	wind_direction	min=-1	max=1	def=0	type=0	rawidx=1
+  PARAM	strong_wind	min=0	max=1	def=0	type=0	rawidx=2
+EVENT	event:/env/amb/05_interior_dark	len=45000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/env/amb/05_interior_main	len=45000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/env/amb/05_mirror_sequence	len=45000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/env/amb/06_lake	len=45000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/env/amb/06_main	len=17000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	postboss	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/env/amb/09_main	len=20000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	has_conveyors	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	room_state	min=0	max=1	def=0	type=0	rawidx=1
+  PARAM	progress	min=0	max=3	def=0	type=0	rawidx=2
+EVENT	event:/env/amb/worldmap	len=33706	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/env/local/02_old_site/phone_lamp	len=2000	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	on	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/env/local/03_resort/broken_window_large	len=2100	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/env/local/03_resort/broken_window_small	len=2100	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/env/local/03_resort/pico8_machine	len=2060	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=415	params=1
+  PARAM	pico8_room	min=0	max=700	def=0	type=1	rawidx=0
+EVENT	event:/env/local/06_reflection/boss_idle_ground	len=11116	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=480	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/env/local/07_summit/flag_flap	len=1000	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/env/local/09_core/conveyor_idle	len=6000	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/env/local/09_core/fireballs_idle	len=6000	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/env/local/09_core/lavagate_idle	len=6000	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/env/local/campfire_loop	len=2100	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/env/local/campfire_start	len=1733	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/env/local/waterfall_big_in	len=2100	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/env/local/waterfall_big_main	len=2100	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/env/local/waterfall_small_in_deep	len=2100	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/env/local/waterfall_small_in_shallow	len=2100	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/env/local/waterfall_small_main	len=2100	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/env/state/underwater	len=12000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/00_prologue/bridge_rumble_loop	len=2500	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/00_prologue/bridge_support_break	len=2000	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/00_prologue/car_down	len=500	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/00_prologue/car_up	len=500	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/00_prologue/fallblock_first_impact	len=3333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/00_prologue/fallblock_first_shake	len=1650	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	release	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/00_prologue/intro_vignette	len=19084	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/01_forsaken_city/birdbros_finish	len=9000	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/01_forsaken_city/birdbros_fly_loop	len=5000	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/01_forsaken_city/birdbros_thrust	len=2550	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/01_forsaken_city/console_blue	len=516	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/01_forsaken_city/console_purple	len=516	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/01_forsaken_city/console_red	len=516	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/01_forsaken_city/console_static_long	len=2333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/01_forsaken_city/console_static_loop	len=2216	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/01_forsaken_city/console_static_short	len=216	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/01_forsaken_city/console_white	len=516	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/01_forsaken_city/console_yellow	len=516	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/01_forsaken_city/fallblock_ice_impact	len=3333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/01_forsaken_city/fallblock_ice_shake	len=916	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/01_forsaken_city/zip_mover	len=4275	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/02_old_site/lantern_hit	len=897	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/02_old_site/sequence_badeline_intro	len=3083	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/02_old_site/sequence_mirror	len=13983	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/02_old_site/sequence_phone_pickup	len=496	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/02_old_site/sequence_phone_ring_loop	len=10500	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/02_old_site/sequence_phone_ringtone_loop	len=4800	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/02_old_site/sequence_phone_transform	len=6016	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/02_old_site/theoselfie_foley	len=1827	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/02_old_site/theoselfie_photo_filter	len=3016	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/02_old_site/theoselfie_photo_in	len=1483	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/02_old_site/theoselfie_photo_out	len=1666	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/clutterswitch_books	len=7466	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/clutterswitch_boxes	len=7441	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/clutterswitch_finish	len=4700	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/clutterswitch_linens	len=7466	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/clutterswitch_return	len=183	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/clutterswitch_squish	len=183	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/deskbell_again	len=2027	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/door_metal_close	len=1466	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/door_metal_open	len=733	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/door_wood_close	len=400	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/door_wood_open	len=400	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/fallblock_wood_impact	len=3333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/fallblock_wood_shake	len=1033	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/fallblock_wooddistant_impact	len=4083	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/fluff_tendril_emerge	len=233	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/fluff_tendril_recede	len=234	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/fluff_tendril_touch	len=50	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/forcefield_bump	len=683	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/03_resort/forcefield_idle_loop	len=11984	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/03_resort/forcefield_vanish	len=1400	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/03_resort/key_unlock	len=4216	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/lantern_bump	len=2800	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/memo_in	len=4266	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/memo_out	len=1962	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/platform_horiz_left	len=2333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/platform_horiz_right	len=2250	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/platform_vert_down_loop	len=1200	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	ducking	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/03_resort/platform_vert_end	len=633	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/platform_vert_start	len=866	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/platform_vert_up_loop	len=1200	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/sequence_oshiro_intro	len=8008	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/sequence_oshirofluff_pt1	len=3683	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/sequence_oshirofluff_pt2	len=4966	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/suite_bad_ceilingbreak	len=4300	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/suite_bad_exittop	len=2116	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/suite_bad_intro	len=4733	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/suite_bad_mirrorbreak	len=5100	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/suite_bad_moveroof	len=1816	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/suite_bad_movestageleft	len=2533	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/03_resort/trapdoor_frombottom	len=1133	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/03_resort/trapdoor_fromtop	len=666	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/arrowblock_activate	len=1333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/04_cliffside/arrowblock_break	len=1683	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=600	params=0
+EVENT	event:/game/04_cliffside/arrowblock_debris	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	debris_velocity	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/04_cliffside/arrowblock_move	len=4000	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=700	params=2
+  PARAM	arrow_stop	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	arrow_influence	min=1	max=9	def=1	type=0	rawidx=1
+EVENT	event:/game/04_cliffside/arrowblock_reappear	len=1583	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=600	params=0
+EVENT	event:/game/04_cliffside/arrowblock_reform_begin	len=816	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=600	params=0
+EVENT	event:/game/04_cliffside/arrowblock_side_depress	len=83	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/arrowblock_side_release	len=108	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/cloud_blue_boost	len=816	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/cloud_pink_boost	len=1166	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/cloud_pink_reappear	len=683	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/gondola_cliffmechanism_start	len=10133	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/gondola_finish	len=5900	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/04_cliffside/gondola_halted_loop	len=2000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/04_cliffside/gondola_movement_loop	len=2500	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/04_cliffside/gondola_restart	len=6177	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/04_cliffside/gondola_scaryhair_01	len=5383	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/04_cliffside/gondola_scaryhair_02	len=5516	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/04_cliffside/gondola_scaryhair_03	len=5766	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/04_cliffside/gondola_theo_fall	len=4450	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/04_cliffside/gondola_theo_lever_fail	len=6033	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/04_cliffside/gondola_theo_lever_start	len=9433	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/04_cliffside/gondola_theo_recover	len=958	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/gondola_theoselfie_halt	len=5800	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/04_cliffside/greenbooster_dash	len=366	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/greenbooster_end	len=266	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/greenbooster_enter	len=238	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/greenbooster_reappear	len=316	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/snowball_impact	len=987	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/snowball_spawn	len=2061	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/04_cliffside/stone_blockade	len=1433	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/04_cliffside/whiteblock_fallthru	len=194	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/bladespinner_spin	len=450	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/button_activate	len=500	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/button_depress	len=283	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/button_return	len=216	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/crackedwall_vanish	len=1416	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/crystaltheo_break_free	len=4550	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/05_mirror_temple/crystaltheo_hit_ground	len=0	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	crystal_velocity	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/05_mirror_temple/crystaltheo_hit_side	len=1716	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/05_mirror_temple/eye_pulse	len=2900	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/05_mirror_temple/eyebro_eyemove	len=1100	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/eyewall_bounce	len=3183	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/eyewall_destroy	len=7000	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/05_mirror_temple/gate_main_close	len=733	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/gate_main_open	len=1368	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/gate_theo_close	len=716	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/gate_theo_open	len=1066	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/key_unlock_dark	len=4216	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/05_mirror_temple/key_unlock_light	len=4216	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/05_mirror_temple/mainmirror_reveal	len=633	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/mainmirror_torch_lit_1	len=4333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/mainmirror_torch_lit_2	len=4333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/mainmirror_torch_loop	len=16000	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/redbooster_dash	len=330	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/redbooster_end	len=683	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/redbooster_enter	len=300	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/redbooster_move	len=5166	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=480	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/05_mirror_temple/redbooster_reappear	len=400	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/room_lightlevel_down	len=2500	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/05_mirror_temple/room_lightlevel_up	len=2500	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/05_mirror_temple/seeker_aggro	len=966	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/seeker_booped	len=2250	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/seeker_dash	len=1333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/seeker_dash_turn	len=683	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/seeker_death	len=2556	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/seeker_hit_lightwall	len=2916	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/seeker_hit_normal	len=1183	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/seeker_playercontrolstart	len=3766	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/05_mirror_temple/seeker_revive	len=1453	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/seeker_statue_break	len=2950	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/05_mirror_temple/swapblock_move	len=266	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/swapblock_move_end	len=716	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/swapblock_return	len=4635	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=480	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/05_mirror_temple/swapblock_return_end	len=1033	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/05_mirror_temple/torch_activate	len=5500	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/06_reflection/badeline_feather_slice	len=4649	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/badeline_freakout_1	len=5383	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/badeline_freakout_2	len=5516	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/badeline_freakout_3	len=5766	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/badeline_freakout_4	len=5766	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/badeline_freakout_5	len=5766	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/badeline_pull_cliffbreak	len=3433	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/badeline_pull_impact	len=2500	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/badeline_pull_rumble_loop	len=2500	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/badeline_pull_whooshdown	len=5383	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/boss_spikes_burst	len=4116	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/crushblock_activate	len=766	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/06_reflection/crushblock_impact	len=700	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=600	params=0
+EVENT	event:/game/06_reflection/crushblock_move_loop	len=5500	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=2
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	submerged	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/game/06_reflection/crushblock_move_loop_covert	len=5500	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=2
+  PARAM	submerged	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/game/06_reflection/crushblock_rest	len=900	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/06_reflection/crushblock_rest_waypoint	len=900	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/06_reflection/crushblock_return_loop	len=7800	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	submerged	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/06_reflection/fall_spike_smash	len=1400	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/06_reflection/fallblock_boss_impact	len=1300	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/06_reflection/fallblock_boss_shake	len=633	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/06_reflection/feather_bubble_bounce	len=995	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/06_reflection/feather_bubble_get	len=1816	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/06_reflection/feather_bubble_renew	len=1133	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/06_reflection/feather_get	len=1466	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/06_reflection/feather_reappear	len=883	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/06_reflection/feather_renew	len=1100	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/06_reflection/feather_state_bump	len=1166	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/06_reflection/feather_state_end	len=800	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/06_reflection/feather_state_loop	len=89478252	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	feather_speed	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/06_reflection/feather_state_warning	len=616	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/hug_badeline_glow	len=9928	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/hug_image_1	len=4133	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/hug_image_2	len=4663	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/hug_image_3	len=4733	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/hug_levelup_text_in	len=1515	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/hug_levelup_text_out	len=466	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/pinballbumper_hit	len=816	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/06_reflection/pinballbumper_reset	len=267	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/06_reflection/scaryhair_move	len=3844	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/scaryhair_whoosh	len=3844	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/supersecret_dashflavour	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	dash_direction	min=1	max=9	def=1	type=0	rawidx=0
+EVENT	event:/game/06_reflection/supersecret_heartappear	len=3566	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/supersecret_torch_1	len=6000	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/supersecret_torch_2	len=6000	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/supersecret_torch_3	len=6000	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/06_reflection/supersecret_torch_4	len=6000	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/07_summit/altitude_count	len=2033	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/07_summit/checkpoint_confetti	len=704	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/07_summit/gem_get	len=3950	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/07_summit/gem_unlock_1	len=4016	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=650	params=1
+  PARAM	gem_distance	min=0	max=700	def=0	type=1	rawidx=0
+EVENT	event:/game/07_summit/gem_unlock_2	len=4016	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=650	params=1
+  PARAM	gem_distance	min=0	max=700	def=0	type=1	rawidx=0
+EVENT	event:/game/07_summit/gem_unlock_3	len=4016	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=650	params=1
+  PARAM	gem_distance	min=0	max=700	def=0	type=1	rawidx=0
+EVENT	event:/game/07_summit/gem_unlock_4	len=4016	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=650	params=1
+  PARAM	gem_distance	min=0	max=700	def=0	type=1	rawidx=0
+EVENT	event:/game/07_summit/gem_unlock_5	len=4016	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=650	params=1
+  PARAM	gem_distance	min=0	max=700	def=0	type=1	rawidx=0
+EVENT	event:/game/07_summit/gem_unlock_6	len=4016	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=650	params=1
+  PARAM	gem_distance	min=0	max=700	def=0	type=1	rawidx=0
+EVENT	event:/game/07_summit/gem_unlock_complete	len=2803	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=650	params=1
+  PARAM	gem_distance	min=0	max=700	def=0	type=1	rawidx=0
+EVENT	event:/game/09_core/bounceblock_break	len=2331	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/09_core/bounceblock_reappear	len=2421	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/09_core/bounceblock_touch	len=1451	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/09_core/conveyor_activate	len=5600	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/09_core/final_heart_get	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/09_core/frontdoor_heartfill	len=833	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/09_core/frontdoor_unlock	len=7233	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/09_core/hotpinball_activate	len=2333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/09_core/iceball_break	len=1368	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/09_core/iceblock_reappear	len=1833	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/09_core/iceblock_touch	len=2634	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/09_core/pinballbumper_hit	len=862	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/09_core/rising_threat	len=6000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	room_state	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	rising	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/game/09_core/switch_dies	len=1514	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/09_core/switch_to_cold	len=4000	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/09_core/switch_to_hot	len=3845	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/assist_dash_aim	len=19	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	dash_direction	min=1	max=9	def=1	type=0	rawidx=0
+EVENT	event:/game/general/assist_dreamblockbounce	len=287	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/assist_nonsolid_in	len=534	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/assist_nonsolid_out	len=33	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/assist_screenbottom	len=152	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/bird_in	len=2900	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/bird_land_dirt	len=466	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/bird_peck	len=633	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/bird_squawk	len=3333	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/bird_startle	len=3108	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/birdbaby_flyaway	len=1900	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/birdbaby_hop	len=96	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=400	params=0
+EVENT	event:/game/general/birdbaby_tweet_loop	len=600	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=400	params=0
+EVENT	event:/game/general/cassette_block_switch_1	len=2651	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/cassette_block_switch_2	len=2651	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/cassette_bubblereturn	len=1400	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/cassette_get	len=3596	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/cassette_preview	len=11500	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	remix	min=0	max=10	def=0	type=0	rawidx=0
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/game/general/crystalheart_blue_get	len=14865	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/general/crystalheart_bounce	len=1250	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/crystalheart_gold_get	len=14865	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/general/crystalheart_pulse	len=1466	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/crystalheart_red_get	len=14865	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/general/debris_dirt	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	debris_velocity	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/general/debris_stone	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	debris_velocity	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/general/debris_wood	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	debris_velocity	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/general/diamond_return	len=2000	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/diamond_touch	len=2000	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/fallblock_impact	len=3333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/fallblock_shake	len=1133	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/key_get	len=2670	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/lookout_move	len=100	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/lookout_use	len=496	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/passage_closed_behind	len=2666	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/platform_disintegrate	len=250	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/platform_return	len=100	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/secret_revealed	len=4979	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/seed_complete_berry	len=1700	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/seed_complete_main	len=7633	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	ahdsr_controller	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/game/general/seed_poof	len=600	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/seed_pulse	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	count	min=0	max=6	def=0	type=0	rawidx=0
+EVENT	event:/game/general/seed_reappear	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	count	min=0	max=6	def=0	type=0	rawidx=0
+EVENT	event:/game/general/seed_touch	len=0	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=1
+  PARAM	count	min=0	max=6	def=0	type=0	rawidx=0
+EVENT	event:/game/general/spotlight_intro	len=3582	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/spotlight_outro	len=1732	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/spring	len=899	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/strawberry_blue_pulse	len=216	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/strawberry_blue_touch	len=1185	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/strawberry_flyaway	len=1866	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/strawberry_get	len=0	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	count	min=0	max=6	def=0	type=0	rawidx=0
+  PARAM	colour	min=0	max=4	def=0	type=0	rawidx=1
+EVENT	event:/game/general/strawberry_laugh	len=573	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/strawberry_pulse	len=866	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/strawberry_touch	len=1185	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/strawberry_wingflap	len=283	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/thing_booped	len=144	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/game/general/touchswitch_any	len=1450	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/touchswitch_gate_finish	len=4600	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/touchswitch_gate_open	len=2800	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/touchswitch_last	len=8316	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/touchswitch_last_cutoff	len=3333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/touchswitch_last_oneshot	len=8316	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/game/general/wall_break_dirt	len=1300	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/wall_break_ice	len=1300	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/wall_break_stone	len=1333	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/game/general/wall_break_wood	len=1854	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/music/cassette/01_forsaken_city	len=5000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	sixteenth_note	min=1	max=257	def=1	type=0	rawidx=1
+  PARAM	ahdsr_controller	min=0	max=1	def=0	type=0	rawidx=2
+EVENT	event:/music/cassette/02_old_site	len=5000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	sixteenth_note	min=1	max=257	def=1	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+  PARAM	ahdsr_controller	min=0	max=1	def=0	type=0	rawidx=2
+EVENT	event:/music/cassette/03_resort	len=5000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	sixteenth_note	min=1	max=257	def=1	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+  PARAM	ahdsr_controller	min=0	max=1	def=0	type=0	rawidx=2
+EVENT	event:/music/cassette/04_cliffside	len=5000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	sixteenth_note	min=1	max=257	def=1	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+  PARAM	ahdsr_controller	min=0	max=1	def=0	type=0	rawidx=2
+EVENT	event:/music/cassette/05_mirror_temple	len=5000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	sixteenth_note	min=1	max=257	def=1	type=0	rawidx=1
+  PARAM	ahdsr_controller	min=0	max=1	def=0	type=0	rawidx=2
+EVENT	event:/music/cassette/06_reflection	len=5000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	sixteenth_note	min=1	max=257	def=1	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+  PARAM	ahdsr_controller	min=0	max=1	def=0	type=0	rawidx=2
+EVENT	event:/music/cassette/07_summit	len=5000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	sixteenth_note	min=1	max=257	def=1	type=0	rawidx=1
+  PARAM	ahdsr_controller	min=0	max=1	def=0	type=0	rawidx=2
+EVENT	event:/music/cassette/09_core	len=5000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	ahdsr_controller	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	sixteenth_note	min=1	max=257	def=1	type=0	rawidx=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=2
+EVENT	event:/music/lvl0/bridge	len=12600	is3d=False	oneshot=False	isSnap=False	hasCue=True	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl0/intro	len=54918	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl0/title_ping	len=5536	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl1/main	len=224000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=5
+  PARAM	layer2	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	layer3	min=0	max=1	def=1	type=0	rawidx=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=2
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=3
+  PARAM	layer1	min=0	max=1	def=1	type=0	rawidx=4
+EVENT	event:/music/lvl1/theo	len=53907	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl2/awake	len=128693	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl2/beginning	len=156666	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl2/chase	len=103098	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	escape	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+EVENT	event:/music/lvl2/dreamblock_sting_pt1	len=8553	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl2/dreamblock_sting_pt2	len=16666	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl2/evil_madeline	len=197215	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl2/mirror	len=148364	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl2/phone_end	len=11771	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl2/phone_loop	len=70000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl3/clean	len=107755	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	progress	min=0	max=4	def=1	type=0	rawidx=0
+  PARAM	escape	min=0	max=1	def=0	type=0	rawidx=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=2
+EVENT	event:/music/lvl3/explore	len=12000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=4
+  PARAM	progress	min=1	max=3	def=1	type=0	rawidx=0
+  PARAM	layer2	min=0	max=1	def=0	type=0	rawidx=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=2
+  PARAM	layer1	min=0	max=1	def=0	type=0	rawidx=3
+EVENT	event:/music/lvl3/intro	len=52075	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl3/oshiro_chase	len=102856	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl3/oshiro_theme	len=104000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl4/heavy_winds	len=102000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl4/main	len=200000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=4
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	layer3	min=0	max=1	def=0	type=0	rawidx=1
+  PARAM	layer1	min=0	max=1	def=0	type=0	rawidx=2
+  PARAM	layer2	min=0	max=1	def=0	type=0	rawidx=3
+EVENT	event:/music/lvl4/minigame	len=60069	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	gondola_idle	min=0	max=1	def=0	type=0	rawidx=1
+  PARAM	calm	min=0	max=1	def=1	type=0	rawidx=2
+EVENT	event:/music/lvl5/middle_temple	len=25000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	layer3	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+  PARAM	layer4	min=0	max=1	def=0	type=0	rawidx=2
+EVENT	event:/music/lvl5/mirror	len=240000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=8
+  PARAM	layer3	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	layer1	min=0	max=1	def=1	type=0	rawidx=1
+  PARAM	eye_distance	min=0	max=1	def=1	type=0	rawidx=2
+  PARAM	layer6	min=0	max=1	def=0	type=0	rawidx=3
+  PARAM	layer5	min=0	max=1	def=0	type=0	rawidx=4
+  PARAM	layer2	min=0	max=1	def=0	type=0	rawidx=5
+  PARAM	layer4	min=0	max=1	def=0	type=0	rawidx=6
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=7
+EVENT	event:/music/lvl5/mirror_cutscene	len=22000	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl5/normal	len=235199	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	layer2	min=0	max=1	def=0	type=0	rawidx=1
+  PARAM	layer1	min=0	max=1	def=1	type=0	rawidx=2
+EVENT	event:/music/lvl6/badeline_acoustic	len=215908	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	levelup	min=0	max=2	def=0	type=0	rawidx=1
+EVENT	event:/music/lvl6/badeline_fight	len=14000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	boss_pitch	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+EVENT	event:/music/lvl6/badeline_glitch	len=14000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	boss_pitch	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/music/lvl6/madeline_and_theo	len=125400	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl6/main	len=120000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=4
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	layer3	min=0	max=1	def=0	type=0	rawidx=1
+  PARAM	layer1	min=0	max=1	def=1	type=0	rawidx=2
+  PARAM	layer2	min=0	max=1	def=0	type=0	rawidx=3
+EVENT	event:/music/lvl6/secret_room	len=78566	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl6/starjump	len=36000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=4
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	layer3	min=0	max=1	def=0	type=0	rawidx=1
+  PARAM	layer2	min=0	max=1	def=0	type=0	rawidx=2
+  PARAM	layer1	min=0	max=1	def=1	type=0	rawidx=3
+EVENT	event:/music/lvl6/the_fall	len=120000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl7/final_ascent	len=188437	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	escape	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+EVENT	event:/music/lvl7/main	len=188437	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	progress	min=0	max=7	def=0	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+EVENT	event:/music/lvl8/main	len=138640	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/lvl9/main	len=10000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=4
+  PARAM	layer2	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+  PARAM	progress	min=0	max=4	def=0	type=0	rawidx=2
+  PARAM	layer1	min=0	max=1	def=0	type=0	rawidx=3
+EVENT	event:/music/menu/complete_area	len=27892	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/music/menu/complete_bside	len=27892	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+EVENT	event:/music/menu/complete_summit	len=27892	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+EVENT	event:/music/menu/credits	len=140000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	ahdsr_controller	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/music/menu/level_select	len=94000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	moon	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/music/remix/01_forsaken_city	len=152275	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/remix/02_old_site	len=205052	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/remix/03_resort	len=226285	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/remix/04_cliffside	len=263090	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/remix/05_mirror_temple	len=232727	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/remix/06_reflection	len=174545	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/music/remix/07_summit	len=520000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	escape	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/music/remix/09_core	len=232010	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/new_content/char/badeline/birdcrash_scene_float	len=1900	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/new_content/char/badeline/booster_finalfinal_part1	len=1283	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/char/badeline/booster_finalfinal_part2	len=22000	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	final_boost_ahdsr	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/new_content/char/badeline/booster_first_appear	len=750	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/badeline/booster_relocate_slow	len=3470	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/new_content/char/badeline/maddy_join_quick	len=923	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/char/granny/cane_tap_ending	len=1501	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/char/granny/dissipate	len=6306	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/char/madeline/bounce_boost	len=654	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/madeline/death_golden	len=6900	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/char/madeline/glider_drop	len=166	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/madeline/hiccup_ducking	len=98	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/madeline/hiccup_standing	len=262	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/madeline/screenentry_golden	len=1317	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/char/madeline/screenentry_gran	len=1935	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/char/madeline/screenentry_gran_landing	len=4487	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/char/madeline/screenentry_lowgrav	len=2235	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/char/madeline/screenentry_stubborn	len=2135	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/char/tutorial_ghost/appear	len=233	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/tutorial_ghost/dash_red_left	len=433	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/tutorial_ghost/dash_red_right	len=417	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/tutorial_ghost/disappear	len=210	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/tutorial_ghost/dreamblock_sequence	len=1051	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/tutorial_ghost/footstep	len=294	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/tutorial_ghost/grab	len=233	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/tutorial_ghost/handhold	len=250	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/tutorial_ghost/jump	len=100	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/tutorial_ghost/jump_super	len=567	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/char/tutorial_ghost/land	len=255	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/env/10_electricity	len=20000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/env/10_endscene	len=10000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/new_content/env/10_grannyclouds	len=10000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/new_content/env/10_rain	len=10000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/env/10_rushingvoid	len=10000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/new_content/env/10_space_underwater	len=25000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/new_content/env/10_voidspiral	len=25000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	strong_wind	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	wind_direction	min=-1	max=1	def=0	type=0	rawidx=1
+EVENT	event:/new_content/env/local/cafe_computer	len=2100	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/env/local/cafe_sign	len=9701	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/env/local/kevinpc	len=22000	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=400	params=1
+  PARAM	kevinpc_distance	min=0	max=600	def=0	type=1	rawidx=0
+EVENT	event:/new_content/env/local/tutorial_static_left	len=7384	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/env/local/tutorial_static_right	len=7384	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/bird_camera_pan_up	len=2802	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/bird_crashscene_leave	len=2135	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/bird_crashscene_recover	len=700	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/bird_crashscene_relocate	len=2635	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/bird_crashscene_start	len=8608	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/bird_crashscene_twitch_1	len=400	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/bird_crashscene_twitch_2	len=400	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/bird_crashscene_twitch_3	len=400	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/bird_flappyscene	len=6473	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/bird_flappyscene_entry	len=2900	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/bird_fly_uptonext	len=2936	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/bird_flyuproll	len=2602	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/bird_relocate	len=2685	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/bird_startle	len=733	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/bird_throw	len=1951	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/bird_wingflap	len=142	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/cafe_computer_off	len=600	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/cafe_computer_on	len=583	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/cafe_computer_on_old	len=10500	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/new_content/game/10_farewell/cafe_computer_startupsfx	len=5516	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/endscene_attachment_click	len=800	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/endscene_attachment_notify	len=762	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/endscene_dial_theo	len=2235	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/endscene_final_input	len=4588	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/endscene_photo_zoom	len=13213	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/fakeheart_bounce	len=1058	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/fakeheart_get	len=31674	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/new_content/game/10_farewell/fakeheart_pulse	len=1591	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/fusebox_hit_1	len=2334	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/fusebox_hit_2	len=4971	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/glider_emancipate	len=1468	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/glider_engage	len=1151	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/glider_land	len=669	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/glider_movement	len=6000	is3d=True	oneshot=False	isSnap=False	hasCue=False	minD=350	maxD=480	params=1
+  PARAM	glider_speed	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/new_content/game/10_farewell/glider_platform_dissipate	len=1685	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/glider_wallbounce_left	len=570	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/glider_wallbounce_right	len=548	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/glitch_long	len=1250	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/glitch_medium	len=500	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/glitch_short	len=200	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/heart_door	len=4169	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/key_unlock_1	len=5972	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/key_unlock_2	len=5972	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/key_unlock_3	len=5972	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/key_unlock_4	len=5972	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/key_unlock_5	len=5972	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/lightning_strike	len=9222	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/locked_door_appear_1	len=2869	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/locked_door_appear_2	len=2802	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/locked_door_appear_3	len=2792	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/locked_door_appear_4	len=2792	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/locked_door_appear_5	len=4514	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/pico8_flag	len=583	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/pinkdiamond_return	len=1185	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/pinkdiamond_touch	len=1650	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/ppt_cube_transition	len=1234	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/ppt_dissolve_transition	len=793	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/ppt_doubleclick	len=368	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/ppt_happy_wavedashing	len=3512	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/ppt_impossible	len=959	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/ppt_its_easy	len=776	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/ppt_mouseclick	len=353	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/ppt_spinning_transition	len=880	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/ppt_wavedash_whoosh	len=1051	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/puffer_boop	len=483	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/puffer_expand	len=550	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/puffer_reform	len=461	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/puffer_return	len=450	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/puffer_shrink	len=383	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/puffer_splode	len=1418	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=350	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/quake_onset	len=2552	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/quake_rockbreak	len=1434	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/game/10_farewell/strawberry_gold_detach	len=6740	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/game/10_farewell/zip_mover	len=3888	is3d=True	oneshot=True	isSnap=False	hasCue=False	minD=360	maxD=480	params=0
+EVENT	event:/new_content/music/lvl10/cassette_rooms	len=178000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=4
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	sixteenth_note	min=1	max=257	def=1	type=0	rawidx=1
+  PARAM	ahdsr_controller	min=0	max=1	def=0	type=0	rawidx=2
+  PARAM	progress	min=0	max=3	def=0	type=0	rawidx=3
+EVENT	event:/new_content/music/lvl10/cinematic/bird_crash_first	len=11731	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/new_content/music/lvl10/cinematic/bird_crash_second	len=15641	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/new_content/music/lvl10/cinematic/end	len=28909	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+EVENT	event:/new_content/music/lvl10/cinematic/end_intro	len=9092	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/new_content/music/lvl10/final_run	len=507326	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	toodamnfast	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	progress	min=0	max=3	def=0	type=0	rawidx=1
+EVENT	event:/new_content/music/lvl10/golden_room	len=30050	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/new_content/music/lvl10/granny_farewell	len=48731	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+EVENT	event:/new_content/music/lvl10/intermission_heartgroove	len=174000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	escape	min=0	max=1	def=0	type=0	rawidx=1
+  PARAM	bird_grab	min=0	max=1	def=0	type=0	rawidx=2
+EVENT	event:/new_content/music/lvl10/intermission_powerpoint	len=39000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/new_content/music/lvl10/part01	len=200000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	progress	min=0	max=3	def=0	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+EVENT	event:/new_content/music/lvl10/part02	len=100000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=3
+  PARAM	if_bubble	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	progress	min=0	max=3	def=0	type=0	rawidx=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=2
+EVENT	event:/new_content/music/lvl10/part03	len=250000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	in_space	min=0	max=2	def=0	type=0	rawidx=0
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=1
+EVENT	event:/new_content/music/lvl10/reconciliation	len=97021	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	fade	min=0	max=1	def=1	type=0	rawidx=0
+EVENT	event:/new_content/timeline_bubble_to_remembered	len=10000	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/ui/postcard_variants_in	len=6366	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/ui/postcard_variants_out	len=7900	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/ui/rename_entry_accept_locked	len=5238	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/new_content/ui/skip_all	len=950	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/state/cafe_computer_active	len=10000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=2
+  PARAM	quit	min=0	max=1	def=0	type=0	rawidx=0
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=1
+EVENT	event:/state/underwater	len=3000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	underwater	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/ui/game/chatoptions_appear	len=1433	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/chatoptions_roll_down	len=166	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/chatoptions_roll_up	len=166	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/chatoptions_select	len=1833	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/general_text_loop	len=200	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/ui/game/hotspot_main_in	len=166	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/hotspot_main_out	len=133	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/hotspot_note_in	len=183	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/hotspot_note_out	len=150	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/increment_dashcount	len=16	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/increment_strawberry	len=1266	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/lookout_off	len=425	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/lookout_on	len=350	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/memorial_dream_loop	len=2200	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/ui/game/memorial_dream_text_in	len=583	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/memorial_dream_text_loop	len=200	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/ui/game/memorial_dream_text_out	len=866	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/memorial_text_in	len=583	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/memorial_text_loop	len=200	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	end	min=0	max=1	def=0	type=0	rawidx=0
+EVENT	event:/ui/game/memorial_text_out	len=866	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/pause	len=1978	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/textadvance_madeline	len=66	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/textadvance_other	len=66	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/textbox_madeline_in	len=219	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/textbox_madeline_out	len=200	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/textbox_other_in	len=221	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/textbox_other_out	len=233	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/tutorial_note_flip_back	len=300	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/tutorial_note_flip_front	len=319	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/game/unpause	len=1658	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/assist_button_info	len=2250	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/assist_button_no	len=6033	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/assist_button_yes	len=3533	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/assist_info_whistle	len=60000	is3d=False	oneshot=False	isSnap=False	hasCue=False	minD=0	maxD=0	params=1
+  PARAM	assist_progress	min=0	max=6	def=0	type=0	rawidx=0
+EVENT	event:/ui/main/bside_intro_text	len=5666	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/button_back	len=2100	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/button_climb	len=2889	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/button_invalid	len=1166	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/button_lowkey	len=3633	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/button_select	len=2283	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/button_toggle_off	len=1333	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/button_toggle_on	len=1333	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/message_confirm	len=2100	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_ch1_in	len=4533	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_ch1_out	len=3850	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_ch2_in	len=4533	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_ch2_out	len=4050	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_ch3_in	len=4533	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_ch3_out	len=3760	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_ch4_in	len=5416	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_ch4_out	len=5500	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_ch5_in	len=4766	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_ch5_out	len=4933	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_ch6_in	len=5233	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_ch6_out	len=4583	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_csides_in	len=5600	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/postcard_csides_out	len=6350	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/rename_entry_accept	len=5770	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/rename_entry_backspace	len=150	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/rename_entry_char	len=1777	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/rename_entry_rollover	len=36	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/rename_entry_space	len=2865	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/rollover_down	len=23	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/rollover_up	len=23	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/savefile_begin	len=4233	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/savefile_delete	len=4666	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/savefile_rename_start	len=3051	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/savefile_rollover_down	len=250	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/savefile_rollover_first	len=250	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/savefile_rollover_up	len=250	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/title_firstinput	len=5050	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/whoosh_large_in	len=2100	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/whoosh_large_out	len=2100	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/whoosh_list_in	len=1983	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/whoosh_list_out	len=1900	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/whoosh_savefile_in	len=400	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/main/whoosh_savefile_out	len=516	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/postgame/crystal_heart	len=2050	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/postgame/death_appear	len=166	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/postgame/death_count	len=300	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/postgame/death_final	len=1483	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/postgame/goldberry_count	len=3966	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/postgame/strawberry_count	len=303	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/postgame/strawberry_total	len=2204	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/postgame/strawberry_total_all	len=4126	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/postgame/unlock_bside	len=4616	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/postgame/unlock_newchapter	len=2583	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/postgame/unlock_newchapter_icon	len=3169	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/chapter/back	len=2250	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/chapter/checkpoint_back	len=2300	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/chapter/checkpoint_photo_add	len=283	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/chapter/checkpoint_photo_remove	len=483	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/chapter/checkpoint_start	len=3150	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/chapter/level_select	len=2850	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/chapter/pane_contract	len=366	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/chapter/pane_expand	len=350	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/chapter/tab_roll_left	len=385	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/chapter/tab_roll_right	len=400	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/icon/assist_skip	len=5900	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/icon/flip_left	len=633	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/icon/flip_right	len=766	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/icon/roll_left	len=200	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/icon/roll_right	len=198	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/icon/select	len=2753	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/journal/back	len=1816	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/journal/heart_grab	len=178	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/journal/heart_release	len=346	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/journal/heart_roll	len=165	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/journal/heart_shift_down	len=132	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/journal/heart_shift_up	len=132	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/journal/page_cover_back	len=516	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/journal/page_cover_forward	len=600	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/journal/page_main_back	len=439	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/journal/page_main_forward	len=450	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/journal/select	len=1800	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/whoosh/1000ms_back	len=1266	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/whoosh/1000ms_forward	len=1266	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/whoosh/400ms_back	len=733	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/whoosh/400ms_forward	len=733	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/whoosh/600ms_back	len=766	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/whoosh/600ms_forward	len=766	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/whoosh/700ms_back	len=983	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/whoosh/700ms_forward	len=883	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/whoosh/900ms_back	len=1283	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	event:/ui/world_map/whoosh/900ms_forward	len=1266	is3d=False	oneshot=True	isSnap=False	hasCue=False	minD=0	maxD=0	params=0
+EVENT	f478a136-13df-4b80-946d-1081658ef79f	ERR=74
+EVENT	f91f7ff0-829d-40ad-9c44-0b28a9271a92	ERR=74
+EVENT	ff7ea185-305a-4f5b-b532-a7e38781532c	ERR=74
+EVENT	snapshot:/assist_game_speed/assist_speed_50	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/assist_game_speed/assist_speed_60	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/assist_game_speed/assist_speed_70	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/assist_game_speed/assist_speed_80	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/assist_game_speed/assist_speed_90	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/berry_cooperation/1000s_down	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/berry_cooperation/2000s_down	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/berry_cooperation/3000s_down	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/berry_cooperation/4000s_down	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/berry_cooperation/5000s_down	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/boss_pitch_sfx	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/char_granny_laughs_down	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/dialogue_in_progress	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/env_allamb_down	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/env_worldmap_down	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_00_prologue_amb_down	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_00_prologue_amb_off	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_00_verb	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_01_birdbros_finish	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_02_dreammemorial_fade	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_03_clutterswitch_moment	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_03_oshirofreakout	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_03_pico8room	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_04_gondolafeather_main	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_04_gondolafeather_verb	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_05_eyedeath	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_05_eyedistance	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_05_mus_pulse_controller	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_05_torch_arp	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_BIR_music_part01	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_BIR_music_part02	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_BIR_sfx	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_BIRd_wings_silenced	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_amb_voidspiral_active	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_cafe_computer_active	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_final_boost	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_glitch_active	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_golden_room_flavour	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_goldenroom_death_fix	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_granny_clouds_dialogue	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_in_space	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_inside_cafe	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_kevinpc_sendcontrol	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_10_kevinpc_verbtransition	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_gen_crystalheart	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_gen_dash_assist_active	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/game_gen_large_berry_get	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/mus_cassette_amb_down	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/mus_lvl1_verbtransition	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/music_all_mute	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/music_mains_mute	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/music_reflection_secret	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/music_secretrevealed	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/pause_menu	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/underwater	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/variant_speed/variant_speed_120	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/variant_speed/variant_speed_140	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0
+EVENT	snapshot:/variant_speed/variant_speed_160	len=0	is3d=False	oneshot=False	isSnap=True	hasCue=False	minD=0	maxD=0	params=0

@@ -1,0 +1,524 @@
+/* Port (PSP) Fase 1: process allocator replacing newlib dlmalloc.
+ *
+ * Why: newlib's allocator interleaved 80k+ tiny IL2C GC objects with large transient blocks
+ * (texture pages, map/level arrays), leaving several MB of free chunks trapped in the heap
+ * (mallinfo fordblks) plus per-object chunk headers. This allocator:
+ *   - small blocks (<=1016 B payload) in slabs by 16 B size class, each block carrying an
+ *     8-byte header (tag + slab granule). Slabs are sized so that header + blocks fill a
+ *     multiple of 256 B (usually ~4 KB), and are returned to the granule bitmap as soon as
+ *     they empty;
+ *   - large blocks / memalign from a 256 B granule bitmap (first-fit with a next-fit hint),
+ *     with a 16-byte header before the user pointer;
+ *   - heap comes from sbrk; malloc_trim() shrinks the program break back over trailing
+ *     free granules, so GC / scene transitions give RAM back to the OS.
+ * Single-threaded by design: audio/IO threads use static buffers and never call malloc.
+ */
+#include <stdint.h>
+#include <stddef.h>
+#include <stdio.h>
+#include <string.h>
+#include <errno.h>
+#include <malloc.h>
+#include <sys/reent.h>
+
+extern void *sbrk(intptr_t);
+
+#define MG_GRAN_SHIFT   8u                  /* 256 B granules */
+#define MG_GRAN_SIZE    256u
+#define MG_MAX_GRANS    (96u * 1024u * 1024u / MG_GRAN_SIZE)   /* 96 MB */
+#define MG_BMP_WORDS    (MG_MAX_GRANS / 32u)
+
+#define MG_TAG_SMALL    0x5A000000u
+#define MG_TAG_MAGIC    0xFF000000u
+#define MG_TAG_LARGE    0x4C000000u
+#define MG_FLAG_SHIFT16 0x00000100u
+#define MG_CLASSES      64u                 /* block sizes 16..1024 step 16 */
+#define MG_NO_GRAN      0xFFFFFFFFu
+
+typedef struct MgSlab {
+    uint32_t magic;
+    uint32_t cls;
+    uint32_t used;
+    uint32_t cap;
+    int32_t  freeHead;
+    uint32_t nextGran;  /* granule of next partial slab, MG_NO_GRAN = none */
+    uint32_t slabGran;  /* first granule of this slab */
+    uint32_t slabGrans; /* granules owned by this slab */
+} MgSlab; /* 32 bytes, block 0 starts right after it */
+
+#define MG_SLAB_MAGIC   0x534C4142u
+
+static uint8_t  *g_base;                    /* start of granule 0 (256-byte aligned) */
+static uint32_t  g_arenaGrans;              /* granules obtained from sbrk */
+static uint32_t  g_usedGrans;               /* granules currently in use */
+static uint32_t  g_bmp[MG_BMP_WORDS];
+static uint32_t  g_slabs[MG_CLASSES];       /* granule of first partial slab (MG_NO_GRAN = none) */
+static uint32_t  g_slabCount, g_largeGrans, g_largeCount, g_trimCalls, g_trimGrans;
+static uint32_t  g_hint;                    /* next-fit hint granule */
+static int       g_inited;
+
+static void mg_ensure_init(void)
+{
+    uint32_t i;
+    if (g_inited) return;
+    g_inited = 1;
+    for (i = 0; i < MG_CLASSES; i++) g_slabs[i] = MG_NO_GRAN;
+}
+
+static inline int bmp_get(uint32_t i) { return (int)((g_bmp[i >> 5] >> (i & 31u)) & 1u); }
+static inline void bmp_set(uint32_t i) { g_bmp[i >> 5] |= (1u << (i & 31u)); }
+static inline void bmp_clr(uint32_t i) { g_bmp[i >> 5] &= ~(1u << (i & 31u)); }
+
+void mgrt_alloc_report(void);
+void mgrt_alloc_report(void)
+{
+    extern void mgrt_plat_log(const char *text);
+    char b[224];
+    const uint32_t freeG = g_arenaGrans - g_usedGrans;
+    const double k = (double)MG_GRAN_SIZE / (1024.0 * 1024.0);
+    snprintf(b, sizeof(b), "MEM ALLOC arena=%.2fMB used=%.2fMB free=%.2fMB slabs=%u largeBlocks=%u largeGrans=%u trims=%u(%uMB)\n",
+             (double)g_arenaGrans * k, (double)g_usedGrans * k, (double)freeG * k,
+             (unsigned)g_slabCount, (unsigned)g_largeCount, (unsigned)g_largeGrans,
+             (unsigned)g_trimCalls, (unsigned)((uint64_t)g_trimGrans * MG_GRAN_SIZE / (1024u * 1024u)));
+    mgrt_plat_log(b);
+}
+
+/* Obtain granules from sbrk, keeping g_base 256-byte aligned. */
+static int mg_grow(uint32_t need)
+{
+    uintptr_t cur, aligned;
+    uint32_t chunk;
+    void *old;
+    if (need == 0) need = 1;
+    if (g_base == NULL) {
+        cur = (uintptr_t)sbrk(0);
+        if (cur == (uintptr_t)-1) return 0;
+        aligned = (cur + (MG_GRAN_SIZE - 1u)) & ~(uintptr_t)(MG_GRAN_SIZE - 1u);
+        if (aligned != cur) {
+            if (sbrk((intptr_t)(aligned - cur)) == (void *)-1) return 0;
+        }
+        g_base = (uint8_t *)aligned;
+    }
+    if (need > MG_MAX_GRANS || g_arenaGrans + need > MG_MAX_GRANS) return 0;
+    chunk = (need + 63u) & ~63u;            /* grow in 16 KB steps */
+    if (g_arenaGrans + chunk > MG_MAX_GRANS) chunk = need;
+    old = sbrk((intptr_t)((uintptr_t)chunk * MG_GRAN_SIZE));
+    if (old == (void *)-1) return 0;
+    if ((uint8_t *)old != g_base + (uintptr_t)g_arenaGrans * MG_GRAN_SIZE) {
+        /* Should never happen: newlib sbrk is linear and we are its only user. */
+        return 0;
+    }
+    g_arenaGrans += chunk;
+    return 1;
+}
+
+static int mg_find_run(uint32_t n)
+{
+    uint32_t start, i, run = 0, begin = 0;
+    if (n == 0 || n > g_arenaGrans) return -1;
+    /* first from hint to end, then from 0 to hint */
+    for (start = 0; start < 2; start++) {
+        uint32_t lo = start == 0 ? g_hint : 0u;
+        uint32_t hi = start == 0 ? g_arenaGrans : (g_hint < g_arenaGrans ? g_hint : g_arenaGrans);
+        run = 0;
+        for (i = lo; i < hi; i++) {
+            if (!bmp_get(i)) {
+                if (run == 0) begin = i;
+                if (++run == n) return (int)begin;
+            } else {
+                run = 0;
+            }
+        }
+    }
+    return -1;
+}
+
+static int mg_alloc_grans(uint32_t n)
+{
+    int run;
+    uint32_t i;
+    if (n == 0) return -1;
+    run = mg_find_run(n);
+    if (run < 0) {
+        if (!mg_grow(n)) return -1;
+        run = mg_find_run(n);
+        if (run < 0) return -1;
+    }
+    for (i = (uint32_t)run; i < (uint32_t)run + n; i++) bmp_set(i);
+    g_usedGrans += n;
+    g_hint = (uint32_t)run + n;
+    if (g_hint >= g_arenaGrans) g_hint = 0;
+    return run;
+}
+
+static void mg_free_grans(uint32_t start, uint32_t n)
+{
+    uint32_t i;
+    if (n == 0 || start >= g_arenaGrans) return;
+    if (start + n > g_arenaGrans) n = g_arenaGrans - start;
+    for (i = start; i < start + n; i++) {
+        if (bmp_get(i)) { bmp_clr(i); if (g_usedGrans) g_usedGrans--; }
+    }
+    if (start < g_hint || g_hint == 0) g_hint = start;
+}
+
+/* ---------- small slabs ---------- */
+static MgSlab *mg_slab_at(uint32_t gran) { return (MgSlab *)(g_base + (uintptr_t)gran * MG_GRAN_SIZE); }
+
+static void mg_slab_unlink(uint32_t cls, uint32_t gran)
+{
+    uint32_t cur = g_slabs[cls];
+    uint32_t prev = MG_NO_GRAN;
+    while (cur != MG_NO_GRAN) {
+        if (cur == gran) {
+            MgSlab *sl = mg_slab_at(cur);
+            if (prev == MG_NO_GRAN) g_slabs[cls] = sl->nextGran;
+            else mg_slab_at(prev)->nextGran = sl->nextGran;
+            sl->nextGran = MG_NO_GRAN;
+            return;
+        }
+        prev = cur;
+        cur = mg_slab_at(cur)->nextGran;
+    }
+}
+
+static uint32_t mg_slab_cap(uint32_t bs) { return (4096u - sizeof(MgSlab)) / bs; }
+
+static void *mg_small_alloc(uint32_t cls, int shift16)
+{
+    MgSlab *sl;
+    uint32_t bs = (cls + 1u) * 16u;
+    uint32_t blockSize, idx, gran, cap, grans, n;
+    uint8_t *blk;
+    int32_t next;
+    gran = g_slabs[cls];
+    if (gran == MG_NO_GRAN) {
+        int g;
+        cap = mg_slab_cap(bs);
+        grans = (sizeof(MgSlab) + cap * bs + MG_GRAN_SIZE - 1u) / MG_GRAN_SIZE;
+        g = mg_alloc_grans(grans);
+        if (g < 0) return NULL;
+        gran = (uint32_t)g;
+        sl = mg_slab_at(gran);
+        memset(sl, 0, sizeof(*sl));
+        sl->magic = MG_SLAB_MAGIC;
+        sl->cls = cls;
+        sl->slabGran = gran;
+        sl->slabGrans = grans;
+        sl->cap = cap;
+        sl->freeHead = 0;
+        /* link all blocks as free list (store next index at block start) */
+        for (n = 0; n < cap; n++) {
+            int32_t *p = (int32_t *)((uint8_t *)sl + sizeof(MgSlab) + n * bs);
+            *p = (n + 1u < cap) ? (int32_t)(n + 1u) : -1;
+        }
+        sl->nextGran = g_slabs[cls];
+        g_slabs[cls] = gran;
+        g_slabCount++;
+    }
+    sl = mg_slab_at(gran);
+    idx = (uint32_t)sl->freeHead;
+    blockSize = bs;
+    blk = (uint8_t *)sl + sizeof(MgSlab) + idx * blockSize;
+    next = *(int32_t *)blk;
+    sl->freeHead = next;
+    sl->used++;
+    if (sl->used >= sl->cap || sl->freeHead < 0) {
+        mg_slab_unlink(cls, gran);
+        sl->freeHead = -1;
+    }
+    {
+        /* header is always the 8 bytes right before the returned pointer */
+        uint32_t *h = (uint32_t *)(blk + (shift16 ? 8u : 0u));
+        h[0] = MG_TAG_SMALL | (uint32_t)cls | (shift16 ? MG_FLAG_SHIFT16 : 0u);
+        h[1] = gran;
+    }
+    return blk + (shift16 ? 16u : 8u);
+}
+
+static void mg_small_free(void *ptr, uint32_t tag, uint32_t slabGran)
+{
+    uint32_t cls = tag & 0xFFu;
+    int shift16 = (tag & MG_FLAG_SHIFT16) != 0;
+    MgSlab *sl;
+    uint8_t *blk = (uint8_t *)ptr - (shift16 ? 16u : 8u);
+    uint32_t bs, idx;
+    uint32_t *h;
+    if (cls >= MG_CLASSES || slabGran >= g_arenaGrans) return;
+    sl = mg_slab_at(slabGran);
+    if (sl->magic != MG_SLAB_MAGIC || sl->cls != cls) return;
+    bs = (cls + 1u) * 16u;
+    if (blk < (uint8_t *)sl + sizeof(MgSlab)) return;
+    idx = (uint32_t)((blk - ((uint8_t *)sl + sizeof(MgSlab))) / bs);
+    if (idx >= sl->cap) return;
+    h = (uint32_t *)blk;
+    h[0] = (uint32_t)sl->freeHead;
+    sl->freeHead = (int32_t)idx;
+    {
+        int wasFull = (sl->used >= sl->cap);
+        sl->used--;
+        if (sl->used == 0) {
+            uint32_t grans = sl->slabGrans;
+            mg_slab_unlink(cls, slabGran);
+            g_slabCount--;
+            mg_free_grans(slabGran, grans);
+        } else if (wasFull) {
+            sl->nextGran = g_slabs[cls];
+            g_slabs[cls] = slabGran;
+        }
+    }
+}
+
+/* ---------- large blocks ---------- */
+/* header 16 bytes before user pointer: [startGran][grans][tag=MG_TAG_LARGE][size] */
+static void *mg_large_alloc(size_t size, size_t align)
+{
+    uint32_t grans, start, headerOff;
+    uint8_t *base, *user;
+    int run;
+    if (align < 16u) align = 16u;
+    if (align <= 16u) {
+        grans = (uint32_t)((size + 16u + MG_GRAN_SIZE - 1u) / MG_GRAN_SIZE);
+        if (grans == 0) grans = 1;
+        run = mg_alloc_grans(grans);
+        if (run < 0) return NULL;
+        start = (uint32_t)run;
+        base = g_base + (uintptr_t)start * MG_GRAN_SIZE;
+        user = base + 16u;
+        headerOff = 0;
+    } else {
+        size_t extra = ((size_t)align + MG_GRAN_SIZE - 1u) / MG_GRAN_SIZE + 1u;
+        size_t total;
+        if (size > (size_t)0x7FFFF000u || extra > (size_t)0x7FFFF000u) return NULL;
+        total = size + extra * MG_GRAN_SIZE;
+        grans = (uint32_t)((total + MG_GRAN_SIZE - 1u) / MG_GRAN_SIZE);
+        run = mg_alloc_grans(grans);
+        if (run < 0) return NULL;
+        start = (uint32_t)run;
+        base = g_base + (uintptr_t)start * MG_GRAN_SIZE;
+        user = (uint8_t *)(((uintptr_t)base + 16u + (align - 1u)) & ~(uintptr_t)(align - 1u));
+        headerOff = (uint32_t)(user - base) - 16u;
+        /* hand back any granules past the user block? keep them (header stores whole run) */
+    }
+    {
+        uint32_t *h = (uint32_t *)(user - 16u);
+        h[0] = start;
+        h[1] = grans;
+        h[2] = MG_TAG_LARGE;
+        h[3] = (uint32_t)size;
+        (void)headerOff;
+    }
+    g_largeGrans += grans;
+    g_largeCount++;
+    return user;
+}
+
+static void mg_large_free(void *ptr)
+{
+    uint32_t *h = (uint32_t *)((uint8_t *)ptr - 16u);
+    uint32_t start = h[0], grans = h[1];
+    if (start >= g_arenaGrans || grans == 0) return;
+    if (start + grans > g_arenaGrans) return;
+    if (g_largeGrans >= grans) g_largeGrans -= grans;
+    if (g_largeCount) g_largeCount--;
+    mg_free_grans(start, grans);
+}
+
+static size_t mg_usable(void *ptr)
+{
+    uint32_t tag;
+    uint8_t *p = (uint8_t *)ptr;
+    if (ptr == NULL) return 0;
+    tag = ((uint32_t *)p)[-2];
+    if ((tag & MG_TAG_MAGIC) == MG_TAG_SMALL) {
+        uint32_t cls = tag & 0xFFu;
+        if (cls >= MG_CLASSES) return 0;
+        return (cls + 1u) * 16u - ((tag & MG_FLAG_SHIFT16) != 0 ? 16u : 8u);
+    }
+    if (tag == MG_TAG_LARGE) {
+        uint32_t *h = (uint32_t *)(p - 16u);
+        uint32_t start = h[0], grans = h[1];
+        size_t end = (size_t)grans * MG_GRAN_SIZE;
+        size_t off = (size_t)(p - (g_base + (uintptr_t)start * MG_GRAN_SIZE));
+        return end > off ? end - off : 0;
+    }
+    return 0;
+}
+
+/* ---------- public API ---------- */
+void *malloc(size_t size)
+{
+    mg_ensure_init();
+    if (size == 0) size = 1;
+    if (size <= 1016u) {
+        uint32_t cls = (uint32_t)((size + 8u + 15u) / 16u) - 1u;
+        if (cls >= MG_CLASSES) cls = MG_CLASSES - 1u;
+        return mg_small_alloc(cls, 0);
+    }
+    return mg_large_alloc(size, 16u);
+}
+
+void free(void *ptr)
+{
+    uint32_t tag;
+    mg_ensure_init();
+    if (ptr == NULL) return;
+    tag = ((uint32_t *)ptr)[-2];
+    if ((tag & MG_TAG_MAGIC) == MG_TAG_SMALL) {
+        mg_small_free(ptr, tag, ((uint32_t *)ptr)[-1]);
+    } else if (tag == MG_TAG_LARGE) {
+        mg_large_free(ptr);
+    }
+    /* unknown pointers are ignored (defensive) */
+}
+
+/* GCC recognizes malloc()+memset() inside a definition of calloc() as the calloc
+ * pattern and turns it into a call to calloc itself (infinite recursion -> boot hang in
+ * newlib's pthread_init). Call malloc through a volatile pointer so that cannot happen. */
+static void *(*volatile g_malloc_fn)(size_t) = malloc;
+void *calloc(size_t nmemb, size_t size)
+{
+    size_t total;
+    void *p;
+    if (nmemb != 0 && size > (size_t)-1 / nmemb) return NULL;
+    total = nmemb * size;
+    p = g_malloc_fn(total);
+    if (p != NULL) memset(p, 0, total);
+    return p;
+}
+
+void *realloc(void *ptr, size_t size)
+{
+    size_t cap;
+    void *np;
+    if (ptr == NULL) return malloc(size);
+    if (size == 0) { free(ptr); return NULL; }
+    cap = mg_usable(ptr);
+    if (cap > 0 && size <= cap) return ptr;
+    np = malloc(size);
+    if (np == NULL) return NULL;
+    if (cap > 0) memcpy(np, ptr, cap < size ? cap : size);
+    free(ptr);
+    return np;
+}
+
+void *memalign(size_t alignment, size_t size)
+{
+    mg_ensure_init();
+    if (size == 0) size = 1;
+    if (alignment <= 8u) return malloc(size);
+    if (alignment <= 16u) {
+        if (size + 16u <= 1024u) {
+            uint32_t cls = (uint32_t)((size + 16u + 15u) / 16u) - 1u;
+            if (cls < MG_CLASSES) return mg_small_alloc(cls, 1);
+        }
+        return mg_large_alloc(size, 16u);
+    }
+    return mg_large_alloc(size, alignment);
+}
+
+void *aligned_alloc(size_t alignment, size_t size)
+{
+    return memalign(alignment, size);
+}
+
+void *valloc(size_t size)
+{
+    mg_ensure_init();
+    return mg_large_alloc(size, MG_GRAN_SIZE);
+}
+
+void *pvalloc(size_t size)
+{
+    size_t rounded = (size + MG_GRAN_SIZE - 1u) & ~(size_t)(MG_GRAN_SIZE - 1u);
+    mg_ensure_init();
+    return mg_large_alloc(rounded, MG_GRAN_SIZE);
+}
+
+void *reallocarray(void *ptr, size_t nmemb, size_t size)
+{
+    if (nmemb != 0 && size > (size_t)-1 / nmemb) {
+        errno = 12; /* ENOMEM */
+        return NULL;
+    }
+    return realloc(ptr, nmemb * size);
+}
+
+void *reallocf(void *ptr, size_t size)
+{
+    void *np = realloc(ptr, size);
+    if (np == NULL && size != 0) free(ptr);
+    return np;
+}
+
+size_t malloc_usable_size(void *ptr)
+{
+    return mg_usable(ptr);
+}
+
+int malloc_trim(size_t pad)
+{
+    uint32_t i, top = 0, keep;
+    g_trimCalls++;
+    if (g_arenaGrans == 0) return 0;
+    for (i = g_arenaGrans; i > 0; i--) {
+        if (bmp_get(i - 1u)) { top = i; break; }
+    }
+    keep = (uint32_t)((pad + MG_GRAN_SIZE - 1u) / MG_GRAN_SIZE);
+    if (top + keep >= g_arenaGrans) return 0;
+    {
+        uint32_t newGrans = top + keep;
+        uint32_t shrink = g_arenaGrans - newGrans;
+        if (sbrk(-(intptr_t)((uintptr_t)shrink * MG_GRAN_SIZE)) == (void *)-1) return 0;
+        g_arenaGrans = newGrans;
+        g_trimGrans += shrink;
+        if (g_hint >= g_arenaGrans) g_hint = 0;
+    }
+    return 1;
+}
+
+struct mallinfo mallinfo(void)
+{
+    struct mallinfo mi;
+    uint32_t i, top = 0;
+    memset(&mi, 0, sizeof(mi));
+    for (i = g_arenaGrans; i > 0; i--) {
+        if (bmp_get(i - 1u)) { top = i; break; }
+    }
+    mi.arena = (size_t)g_arenaGrans * MG_GRAN_SIZE;
+    mi.uordblks = (size_t)g_usedGrans * MG_GRAN_SIZE;
+    mi.fordblks = mi.arena - mi.uordblks;
+    mi.keepcost = (size_t)(g_arenaGrans - top) * MG_GRAN_SIZE;
+    return mi;
+}
+
+int mallopt(int param, int value)
+{
+    (void)param; (void)value;
+    return 1;
+}
+
+void malloc_stats(void)
+{
+    mgrt_alloc_report();
+}
+
+void __malloc_update_mallinfo(void)
+{
+    /* not used */
+}
+
+/* ---------- newlib reentrant entry points ---------- */
+void *_malloc_r(struct _reent *r, size_t size) { (void)r; return malloc(size); }
+void _free_r(struct _reent *r, void *ptr) { (void)r; free(ptr); }
+void *_realloc_r(struct _reent *r, void *ptr, size_t size) { (void)r; return realloc(ptr, size); }
+void *_calloc_r(struct _reent *r, size_t n, size_t size) { (void)r; return calloc(n, size); }
+void *_memalign_r(struct _reent *r, size_t align, size_t size) { (void)r; return memalign(align, size); }
+void *_valloc_r(struct _reent *r, size_t size) { (void)r; return valloc(size); }
+void *_pvalloc_r(struct _reent *r, size_t size) { (void)r; return pvalloc(size); }
+void *_reallocf_r(struct _reent *r, void *ptr, size_t size) { (void)r; return reallocf(ptr, size); }
+size_t _malloc_usable_size_r(struct _reent *r, void *ptr) { (void)r; return malloc_usable_size(ptr); }
+int _malloc_trim_r(struct _reent *r, size_t pad) { (void)r; return malloc_trim(pad); }
+struct mallinfo _mallinfo_r(struct _reent *r) { (void)r; return mallinfo(); }
+int _mallopt_r(struct _reent *r, int param, int value) { (void)r; return mallopt(param, value); }
+void _malloc_stats_r(struct _reent *r) { (void)r; mgrt_alloc_report(); }

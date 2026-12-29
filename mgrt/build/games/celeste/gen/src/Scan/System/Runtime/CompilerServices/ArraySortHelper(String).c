@@ -1,0 +1,1052 @@
+﻿// [15-2] This is Scan native code translated by IL2C, do not edit.
+
+#include <Scan.h>
+#include <Scan_internal.h>
+
+#include <System.Private.CoreLib.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-1] Type: System.Runtime.CompilerServices.ArraySortHelper(String)
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-2] File scope prototypes:
+
+//////////////////////////////////////////////////////////////////////////////////
+// [2-2] Static fields: System.Runtime.CompilerServices.ArraySortHelper(String)
+
+extern int32_t* System_Runtime_CompilerServices_ArraySortHelper_String__IntrosortSizeThreshold_HANDLER__(void);
+/* private const */ #define System_Runtime_CompilerServices_ArraySortHelper_String__IntrosortSizeThreshold_REF__ (System_Runtime_CompilerServices_ArraySortHelper_String__IntrosortSizeThreshold_HANDLER__())
+
+//////////////////////////////////////////////////////////////////////////////////
+// [2-3] Methods: System.Runtime.CompilerServices.ArraySortHelper(String)
+
+extern /* private static sealed */ int32_t System_Runtime_CompilerServices_ArraySortHelper_String__Log2__System_UInt32(uint32_t value);
+extern /* private static sealed */ void System_Runtime_CompilerServices_ArraySortHelper_String__IntroSort__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String_(il2c_arraytype(System_String)* keys, int32_t lo, int32_t length, int32_t depthLimit, System_Comparison_String_* comparer);
+extern /* private static sealed */ void System_Runtime_CompilerServices_ArraySortHelper_String__SwapIfGreater__System_Array__System_String_System_Comparison_String__System_Int32_System_Int32(il2c_arraytype(System_String)* keys, System_Comparison_String_* comparer, int32_t i, int32_t j);
+extern /* private static sealed */ void System_Runtime_CompilerServices_ArraySortHelper_String__InsertionSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String_(il2c_arraytype(System_String)* keys, int32_t lo, int32_t length, System_Comparison_String_* comparer);
+extern /* private static sealed */ void System_Runtime_CompilerServices_ArraySortHelper_String__HeapSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String_(il2c_arraytype(System_String)* keys, int32_t lo, int32_t n, System_Comparison_String_* comparer);
+extern /* private static sealed */ int32_t System_Runtime_CompilerServices_ArraySortHelper_String__PickPivotAndPartition__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String_(il2c_arraytype(System_String)* keys, int32_t lo, int32_t length, System_Comparison_String_* comparer);
+extern /* private static sealed */ void System_Runtime_CompilerServices_ArraySortHelper_String__DownHeap__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String_(il2c_arraytype(System_String)* keys, int32_t lo, int32_t i, int32_t n, System_Comparison_String_* comparer);
+extern /* private static sealed */ void System_Runtime_CompilerServices_ArraySortHelper_String__Swap__System_Array__System_String_System_Int32_System_Int32(il2c_arraytype(System_String)* a, int32_t i, int32_t j);
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-3] Static field handlers:
+
+static IL2C_TYPE_INITIALIZER_INFORMATION System_Runtime_CompilerServices_ArraySortHelper_String__TYPE_INITIALIZER_INFORMATION__ = { 0, 0 };
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-4] Static fields:
+
+static int32_t System_Runtime_CompilerServices_ArraySortHelper_String__IntrosortSizeThreshold = 0;
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-5] Type initializer handler:
+
+static void System_Runtime_CompilerServices_ArraySortHelper_String___TryIntialize__(void)
+{
+    il2c_try_intialize_type__(&System_Runtime_CompilerServices_ArraySortHelper_String__TYPE_INITIALIZER_INFORMATION__, NULL, NULL);
+}
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-6] Static field access handlers:
+
+int32_t* System_Runtime_CompilerServices_ArraySortHelper_String__IntrosortSizeThreshold_HANDLER__(void)
+{
+    if (!il2c_is_type_initialized__(&System_Runtime_CompilerServices_ArraySortHelper_String__TYPE_INITIALIZER_INFORMATION__))
+    {
+        System_Runtime_CompilerServices_ArraySortHelper_String___TryIntialize__();
+    }
+    return &System_Runtime_CompilerServices_ArraySortHelper_String__IntrosortSizeThreshold;
+}
+
+//////////////////////////////////////////////////////////////////////////////////
+// [9-7] Type: System.Runtime.CompilerServices.ArraySortHelper(String)
+
+///////////////////////////////////////
+// [3] System.Runtime.CompilerServices.ArraySortHelper(String).Sort(System.Array<System.String>,System.Int32,System.Int32,System.Collections.Generic.IComparer(String))
+
+//-------------------
+// [3-7] Declare execution frame:
+
+typedef struct System_Runtime_CompilerServices_ArraySortHelper_String__Sort__System_Array__System_String_System_Int32_System_Int32_System_Collections_Generic_IComparer_String__EXECUTION_FRAME_DECL
+{
+    const IL2C_EXECUTION_FRAME* pNext__;
+    const uint16_t objRefCount__;
+    const uint16_t valueCount__;
+    //-------------------- objref
+    System_Collections_Generic_IComparer_String_* local0__;
+    System_Collections_Generic_IComparer_String_* stack0_0__;
+    System_Collections_Generic_Comparer_String_* stack0_1__;
+    il2c_arraytype(System_String)* stack0_2__;
+    System_Collections_Generic_IComparer_String_* stack3_0__;
+    System_Comparison_String_* stack3_1__;
+    System_Collections_Generic_IComparer_String_* stack4_0__;
+} System_Runtime_CompilerServices_ArraySortHelper_String__Sort__System_Array__System_String_System_Int32_System_Int32_System_Collections_Generic_IComparer_String__EXECUTION_FRAME__;
+
+//-------------------
+// [3-2] Function body:
+
+void System_Runtime_CompilerServices_ArraySortHelper_String__Sort__System_Array__System_String_System_Int32_System_Int32_System_Collections_Generic_IComparer_String_(il2c_arraytype(System_String)* keys, int32_t index, int32_t length, System_Collections_Generic_IComparer_String_* comparer)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    int32_t stack1_0__;
+    int32_t stack2_0__;
+    intptr_t stack4_1__;
+
+    //-------------------
+    // [3-5] Setup execution frame:
+
+    System_Runtime_CompilerServices_ArraySortHelper_String__Sort__System_Array__System_String_System_Int32_System_Int32_System_Collections_Generic_IComparer_String__EXECUTION_FRAME__ frame__ =
+        { NULL, 7 };
+    il2c_link_execution_frame(&frame__);
+
+    //-------------------
+    // [3-6] IL body:
+
+    frame__.stack0_0__ = comparer;
+    frame__.local0__ = frame__.stack0_0__;
+    frame__.stack0_0__ = frame__.local0__;
+    if (frame__.stack0_0__ != NULL) goto IL_000b;
+    frame__.stack0_1__ = System_Collections_Generic_Comparer_String__get_Default();
+    frame__.local0__ = il2c_cast_to_interface(System_Collections_Generic_IComparer_String_, System_Collections_Generic_Comparer_String_, frame__.stack0_1__);
+IL_000b:
+    frame__.stack0_2__ = keys;
+    stack1_0__ = index;
+    stack2_0__ = length;
+    frame__.stack3_0__ = frame__.local0__;
+    frame__.stack4_0__ = frame__.stack3_0__;
+    stack4_1__ = (intptr_t)frame__.stack4_0__->vptr0__->Compare__System_String_System_String;
+    frame__.stack3_1__ = il2c_new_delegate(System_Comparison_String_, il2c_adjusted_reference(frame__.stack3_0__), stack4_1__);
+    System_Runtime_CompilerServices_ArraySortHelper_String__IntrospectiveSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String_(frame__.stack0_2__, stack1_0__, stack2_0__, frame__.stack3_1__);
+    il2c_return_unlink(&frame__);
+}
+
+///////////////////////////////////////
+// [3] System.Runtime.CompilerServices.ArraySortHelper(String).IntrospectiveSort(System.Array<System.String>,System.Int32,System.Int32,System.Comparison(String))
+
+//-------------------
+// [3-7] Declare execution frame:
+
+typedef struct System_Runtime_CompilerServices_ArraySortHelper_String__IntrospectiveSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME_DECL
+{
+    const IL2C_EXECUTION_FRAME* pNext__;
+    const uint16_t objRefCount__;
+    const uint16_t valueCount__;
+    //-------------------- objref
+    il2c_arraytype(System_String)* stack0_1__;
+    System_Comparison_String_* stack4_1__;
+} System_Runtime_CompilerServices_ArraySortHelper_String__IntrospectiveSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME__;
+
+//-------------------
+// [3-2] Function body:
+
+void System_Runtime_CompilerServices_ArraySortHelper_String__IntrospectiveSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String_(il2c_arraytype(System_String)* keys, int32_t index, int32_t length, System_Comparison_String_* comparer)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    int32_t stack0_0__;
+    int32_t stack1_0__;
+    int32_t stack2_0__;
+    int32_t stack3_0__;
+    int32_t stack4_0__;
+    int32_t stack5_0__;
+
+    //-------------------
+    // [3-5] Setup execution frame:
+
+    System_Runtime_CompilerServices_ArraySortHelper_String__IntrospectiveSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME__ frame__ =
+        { NULL, 2 };
+    il2c_link_execution_frame(&frame__);
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = length;
+    stack1_0__ = 1;
+    if (stack0_0__ <= stack1_0__) goto IL_0017;
+    frame__.stack0_1__ = keys;
+    stack1_0__ = index;
+    stack2_0__ = length;
+    stack3_0__ = 2;
+    stack4_0__ = length;
+    stack4_0__ = System_Runtime_CompilerServices_ArraySortHelper_String__Log2__System_UInt32((uint32_t)stack4_0__);
+    stack5_0__ = 1;
+    stack4_0__ = stack4_0__ + stack5_0__;
+    stack3_0__ = stack3_0__ * stack4_0__;
+    frame__.stack4_1__ = comparer;
+    System_Runtime_CompilerServices_ArraySortHelper_String__IntroSort__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String_(frame__.stack0_1__, stack1_0__, stack2_0__, stack3_0__, frame__.stack4_1__);
+IL_0017:
+    il2c_return_unlink(&frame__);
+}
+
+///////////////////////////////////////
+// [3] System.Runtime.CompilerServices.ArraySortHelper(String).Log2(System.UInt32)
+
+//-------------------
+// [3-2] Function body:
+
+int32_t System_Runtime_CompilerServices_ArraySortHelper_String__Log2__System_UInt32(uint32_t value)
+{
+    //-------------------
+    // [3-3] Local variables (!objref):
+
+    int32_t local0__ = 0;
+    uint32_t local1__ = 0U;
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    uint32_t stack0_0__;
+    int32_t stack0_1__;
+    int32_t stack1_0__;
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = value;
+    local1__ = stack0_0__;
+    stack0_1__ = 0;
+    local0__ = stack0_1__;
+    goto IL_000a;
+IL_0006:
+    stack0_1__ = local0__;
+    stack1_0__ = 1;
+    stack0_1__ = stack0_1__ + stack1_0__;
+    local0__ = stack0_1__;
+IL_000a:
+    stack0_0__ = local1__;
+    stack1_0__ = 1;
+    stack0_1__ = (int32_t)((uint32_t)stack0_0__ >> (int32_t)stack1_0__);
+    stack1_0__ = stack0_1__;
+    local1__ = (uint32_t)stack1_0__;
+    if (stack0_1__ != 0) goto IL_0006;
+    stack0_1__ = local0__;
+    il2c_return_with_value(stack0_1__);
+}
+
+///////////////////////////////////////
+// [3] System.Runtime.CompilerServices.ArraySortHelper(String).IntroSort(System.Array<System.String>,System.Int32,System.Int32,System.Int32,System.Comparison(String))
+
+//-------------------
+// [3-7] Declare execution frame:
+
+typedef struct System_Runtime_CompilerServices_ArraySortHelper_String__IntroSort__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME_DECL
+{
+    const IL2C_EXECUTION_FRAME* pNext__;
+    const uint16_t objRefCount__;
+    const uint16_t valueCount__;
+    //-------------------- objref
+    il2c_arraytype(System_String)* stack0_1__;
+    System_Comparison_String_* stack1_1__;
+    System_Comparison_String_* stack3_1__;
+    System_Comparison_String_* stack4_1__;
+} System_Runtime_CompilerServices_ArraySortHelper_String__IntroSort__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME__;
+
+//-------------------
+// [3-2] Function body:
+
+void System_Runtime_CompilerServices_ArraySortHelper_String__IntroSort__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String_(il2c_arraytype(System_String)* keys, int32_t lo, int32_t length, int32_t depthLimit, System_Comparison_String_* comparer)
+{
+    //-------------------
+    // [3-3] Local variables (!objref):
+
+    int32_t local0__ = 0;
+    int32_t local1__ = 0;
+    int32_t local2__ = 0;
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    int32_t stack0_0__;
+    int32_t stack1_0__;
+    int32_t stack2_0__;
+    int32_t stack3_0__;
+    int32_t stack4_0__;
+
+    //-------------------
+    // [3-5] Setup execution frame:
+
+    System_Runtime_CompilerServices_ArraySortHelper_String__IntroSort__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME__ frame__ =
+        { NULL, 4 };
+    il2c_link_execution_frame(&frame__);
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = depthLimit;
+    local2__ = stack0_0__;
+    stack0_0__ = length;
+    local0__ = stack0_0__;
+    goto IL_0087;
+IL_0009:
+    stack0_0__ = local0__;
+    stack1_0__ = 16;
+    if (stack0_0__ > stack1_0__) goto IL_0055;
+    stack0_0__ = local0__;
+    stack1_0__ = 2;
+    if (stack0_0__ != stack1_0__) goto IL_001f;
+    frame__.stack0_1__ = keys;
+    frame__.stack1_1__ = comparer;
+    stack2_0__ = lo;
+    stack3_0__ = lo;
+    stack4_0__ = 1;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    System_Runtime_CompilerServices_ArraySortHelper_String__SwapIfGreater__System_Array__System_String_System_Comparison_String__System_Int32_System_Int32(frame__.stack0_1__, frame__.stack1_1__, stack2_0__, stack3_0__);
+    il2c_return_unlink(&frame__);
+IL_001f:
+    stack0_0__ = local0__;
+    stack1_0__ = 3;
+    if (stack0_0__ != stack1_0__) goto IL_004a;
+    frame__.stack0_1__ = keys;
+    frame__.stack1_1__ = comparer;
+    stack2_0__ = lo;
+    stack3_0__ = lo;
+    stack4_0__ = 1;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    System_Runtime_CompilerServices_ArraySortHelper_String__SwapIfGreater__System_Array__System_String_System_Comparison_String__System_Int32_System_Int32(frame__.stack0_1__, frame__.stack1_1__, stack2_0__, stack3_0__);
+    frame__.stack0_1__ = keys;
+    frame__.stack1_1__ = comparer;
+    stack2_0__ = lo;
+    stack3_0__ = lo;
+    stack4_0__ = 2;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    System_Runtime_CompilerServices_ArraySortHelper_String__SwapIfGreater__System_Array__System_String_System_Comparison_String__System_Int32_System_Int32(frame__.stack0_1__, frame__.stack1_1__, stack2_0__, stack3_0__);
+    frame__.stack0_1__ = keys;
+    frame__.stack1_1__ = comparer;
+    stack2_0__ = lo;
+    stack3_0__ = 1;
+    stack2_0__ = stack2_0__ + stack3_0__;
+    stack3_0__ = lo;
+    stack4_0__ = 2;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    System_Runtime_CompilerServices_ArraySortHelper_String__SwapIfGreater__System_Array__System_String_System_Comparison_String__System_Int32_System_Int32(frame__.stack0_1__, frame__.stack1_1__, stack2_0__, stack3_0__);
+    il2c_return_unlink(&frame__);
+IL_004a:
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local0__;
+    frame__.stack3_1__ = comparer;
+    System_Runtime_CompilerServices_ArraySortHelper_String__InsertionSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String_(frame__.stack0_1__, stack1_0__, stack2_0__, frame__.stack3_1__);
+    il2c_return_unlink(&frame__);
+IL_0055:
+    stack0_0__ = local2__;
+    if (stack0_0__ != 0) goto IL_0063;
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local0__;
+    frame__.stack3_1__ = comparer;
+    System_Runtime_CompilerServices_ArraySortHelper_String__HeapSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String_(frame__.stack0_1__, stack1_0__, stack2_0__, frame__.stack3_1__);
+    il2c_return_unlink(&frame__);
+IL_0063:
+    stack0_0__ = local2__;
+    stack1_0__ = 1;
+    stack0_0__ = stack0_0__ - stack1_0__;
+    local2__ = stack0_0__;
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local0__;
+    frame__.stack3_1__ = comparer;
+    stack0_0__ = System_Runtime_CompilerServices_ArraySortHelper_String__PickPivotAndPartition__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String_(frame__.stack0_1__, stack1_0__, stack2_0__, frame__.stack3_1__);
+    local1__ = stack0_0__;
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local1__;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    stack2_0__ = 1;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    stack2_0__ = local0__;
+    stack3_0__ = local1__;
+    stack4_0__ = 1;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    stack2_0__ = stack2_0__ - stack3_0__;
+    stack3_0__ = local2__;
+    frame__.stack4_1__ = comparer;
+    System_Runtime_CompilerServices_ArraySortHelper_String__IntroSort__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String_(frame__.stack0_1__, stack1_0__, stack2_0__, stack3_0__, frame__.stack4_1__);
+    stack0_0__ = local1__;
+    local0__ = stack0_0__;
+IL_0087:
+    stack0_0__ = local0__;
+    stack1_0__ = 1;
+    if (stack0_0__ > stack1_0__) goto IL_0009;
+    il2c_return_unlink(&frame__);
+}
+
+///////////////////////////////////////
+// [3] System.Runtime.CompilerServices.ArraySortHelper(String).SwapIfGreater(System.Array<System.String>,System.Comparison(String),System.Int32,System.Int32)
+
+//-------------------
+// [3-7] Declare execution frame:
+
+typedef struct System_Runtime_CompilerServices_ArraySortHelper_String__SwapIfGreater__System_Array__System_String_System_Comparison_String__System_Int32_System_Int32_EXECUTION_FRAME_DECL
+{
+    const IL2C_EXECUTION_FRAME* pNext__;
+    const uint16_t objRefCount__;
+    const uint16_t valueCount__;
+    //-------------------- objref
+    System_String* local0__;
+    System_Comparison_String_* stack0_0__;
+    il2c_arraytype(System_String)* stack0_2__;
+    System_String* stack0_3__;
+    il2c_arraytype(System_String)* stack1_0__;
+    System_String* stack1_1__;
+    il2c_arraytype(System_String)* stack2_1__;
+    System_String* stack2_2__;
+} System_Runtime_CompilerServices_ArraySortHelper_String__SwapIfGreater__System_Array__System_String_System_Comparison_String__System_Int32_System_Int32_EXECUTION_FRAME__;
+
+//-------------------
+// [3-2] Function body:
+
+void System_Runtime_CompilerServices_ArraySortHelper_String__SwapIfGreater__System_Array__System_String_System_Comparison_String__System_Int32_System_Int32(il2c_arraytype(System_String)* keys, System_Comparison_String_* comparer, int32_t i, int32_t j)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    int32_t stack0_1__;
+    int32_t stack1_2__;
+    int32_t stack2_0__;
+    int32_t stack3_0__;
+
+    //-------------------
+    // [3-5] Setup execution frame:
+
+    System_Runtime_CompilerServices_ArraySortHelper_String__SwapIfGreater__System_Array__System_String_System_Comparison_String__System_Int32_System_Int32_EXECUTION_FRAME__ frame__ =
+        { NULL, 8 };
+    il2c_link_execution_frame(&frame__);
+
+    //-------------------
+    // [3-6] IL body:
+
+    frame__.stack0_0__ = comparer;
+    frame__.stack1_0__ = keys;
+    stack2_0__ = i;
+    frame__.stack1_1__ = il2c_array_item(frame__.stack1_0__, System_String*, stack2_0__);
+    frame__.stack2_1__ = keys;
+    stack3_0__ = j;
+    frame__.stack2_2__ = il2c_array_item(frame__.stack2_1__, System_String*, stack3_0__);
+    stack0_1__ = System_Comparison_String__Invoke__System_String_System_String(frame__.stack0_0__, frame__.stack1_1__, frame__.stack2_2__);
+    stack1_2__ = 0;
+    if (stack0_1__ <= stack1_2__) goto IL_0035;
+    frame__.stack0_2__ = keys;
+    stack1_2__ = i;
+    frame__.stack0_3__ = il2c_array_item(frame__.stack0_2__, System_String*, stack1_2__);
+    frame__.local0__ = frame__.stack0_3__;
+    frame__.stack0_2__ = keys;
+    stack1_2__ = i;
+    frame__.stack2_1__ = keys;
+    stack3_0__ = j;
+    frame__.stack2_2__ = il2c_array_item(frame__.stack2_1__, System_String*, stack3_0__);
+    il2c_array_item(frame__.stack0_2__, System_String*, stack1_2__) = frame__.stack2_2__;
+    frame__.stack0_2__ = keys;
+    stack1_2__ = j;
+    frame__.stack2_2__ = frame__.local0__;
+    il2c_array_item(frame__.stack0_2__, System_String*, stack1_2__) = frame__.stack2_2__;
+IL_0035:
+    il2c_return_unlink(&frame__);
+}
+
+///////////////////////////////////////
+// [3] System.Runtime.CompilerServices.ArraySortHelper(String).InsertionSort(System.Array<System.String>,System.Int32,System.Int32,System.Comparison(String))
+
+//-------------------
+// [3-7] Declare execution frame:
+
+typedef struct System_Runtime_CompilerServices_ArraySortHelper_String__InsertionSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME_DECL
+{
+    const IL2C_EXECUTION_FRAME* pNext__;
+    const uint16_t objRefCount__;
+    const uint16_t valueCount__;
+    //-------------------- objref
+    System_String* local1__;
+    il2c_arraytype(System_String)* stack0_1__;
+    System_String* stack0_2__;
+    System_Comparison_String_* stack0_3__;
+    System_String* stack1_1__;
+    il2c_arraytype(System_String)* stack2_1__;
+    System_String* stack2_2__;
+} System_Runtime_CompilerServices_ArraySortHelper_String__InsertionSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME__;
+
+//-------------------
+// [3-2] Function body:
+
+void System_Runtime_CompilerServices_ArraySortHelper_String__InsertionSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String_(il2c_arraytype(System_String)* keys, int32_t lo, int32_t length, System_Comparison_String_* comparer)
+{
+    //-------------------
+    // [3-3] Local variables (!objref):
+
+    int32_t local0__ = 0;
+    int32_t local2__ = 0;
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    int32_t stack0_0__;
+    int32_t stack1_0__;
+    int32_t stack2_0__;
+    int32_t stack3_0__;
+    int32_t stack4_0__;
+
+    //-------------------
+    // [3-5] Setup execution frame:
+
+    System_Runtime_CompilerServices_ArraySortHelper_String__InsertionSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME__ frame__ =
+        { NULL, 7 };
+    il2c_link_execution_frame(&frame__);
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = 0;
+    local0__ = stack0_0__;
+    goto IL_0053;
+IL_0004:
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local0__;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    stack2_0__ = 1;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    frame__.stack0_2__ = il2c_array_item(frame__.stack0_1__, System_String*, stack1_0__);
+    frame__.local1__ = frame__.stack0_2__;
+    stack0_0__ = local0__;
+    local2__ = stack0_0__;
+    goto IL_002c;
+IL_0014:
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local2__;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    stack2_0__ = 1;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    frame__.stack2_1__ = keys;
+    stack3_0__ = lo;
+    stack4_0__ = local2__;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    frame__.stack2_2__ = il2c_array_item(frame__.stack2_1__, System_String*, stack3_0__);
+    il2c_array_item(frame__.stack0_1__, System_String*, stack1_0__) = frame__.stack2_2__;
+    stack0_0__ = local2__;
+    stack1_0__ = 1;
+    stack0_0__ = stack0_0__ - stack1_0__;
+    local2__ = stack0_0__;
+IL_002c:
+    stack0_0__ = local2__;
+    stack1_0__ = 0;
+    if (stack0_0__ < stack1_0__) goto IL_0043;
+    frame__.stack0_3__ = comparer;
+    frame__.stack1_1__ = frame__.local1__;
+    frame__.stack2_1__ = keys;
+    stack3_0__ = lo;
+    stack4_0__ = local2__;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    frame__.stack2_2__ = il2c_array_item(frame__.stack2_1__, System_String*, stack3_0__);
+    stack0_0__ = System_Comparison_String__Invoke__System_String_System_String(frame__.stack0_3__, frame__.stack1_1__, frame__.stack2_2__);
+    stack1_0__ = 0;
+    if (stack0_0__ < stack1_0__) goto IL_0014;
+IL_0043:
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local2__;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    stack2_0__ = 1;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    frame__.stack2_2__ = frame__.local1__;
+    il2c_array_item(frame__.stack0_1__, System_String*, stack1_0__) = frame__.stack2_2__;
+    stack0_0__ = local0__;
+    stack1_0__ = 1;
+    stack0_0__ = stack0_0__ + stack1_0__;
+    local0__ = stack0_0__;
+IL_0053:
+    stack0_0__ = local0__;
+    stack1_0__ = length;
+    stack2_0__ = 1;
+    stack1_0__ = stack1_0__ - stack2_0__;
+    if (stack0_0__ < stack1_0__) goto IL_0004;
+    il2c_return_unlink(&frame__);
+}
+
+///////////////////////////////////////
+// [3] System.Runtime.CompilerServices.ArraySortHelper(String).HeapSort(System.Array<System.String>,System.Int32,System.Int32,System.Comparison(String))
+
+//-------------------
+// [3-7] Declare execution frame:
+
+typedef struct System_Runtime_CompilerServices_ArraySortHelper_String__HeapSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME_DECL
+{
+    const IL2C_EXECUTION_FRAME* pNext__;
+    const uint16_t objRefCount__;
+    const uint16_t valueCount__;
+    //-------------------- objref
+    il2c_arraytype(System_String)* stack0_1__;
+    System_Comparison_String_* stack4_0__;
+} System_Runtime_CompilerServices_ArraySortHelper_String__HeapSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME__;
+
+//-------------------
+// [3-2] Function body:
+
+void System_Runtime_CompilerServices_ArraySortHelper_String__HeapSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String_(il2c_arraytype(System_String)* keys, int32_t lo, int32_t n, System_Comparison_String_* comparer)
+{
+    //-------------------
+    // [3-3] Local variables (!objref):
+
+    int32_t local0__ = 0;
+    int32_t local1__ = 0;
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    int32_t stack0_0__;
+    int32_t stack1_0__;
+    int32_t stack2_0__;
+    int32_t stack3_0__;
+    int32_t stack4_1__;
+
+    //-------------------
+    // [3-5] Setup execution frame:
+
+    System_Runtime_CompilerServices_ArraySortHelper_String__HeapSort__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME__ frame__ =
+        { NULL, 2 };
+    il2c_link_execution_frame(&frame__);
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = n;
+    stack1_0__ = 1;
+    stack0_0__ = (int32_t)((int32_t)stack0_0__ >> (int32_t)stack1_0__);
+    local0__ = stack0_0__;
+    goto IL_0014;
+IL_0006:
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local0__;
+    stack3_0__ = n;
+    frame__.stack4_0__ = comparer;
+    System_Runtime_CompilerServices_ArraySortHelper_String__DownHeap__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String_(frame__.stack0_1__, stack1_0__, stack2_0__, stack3_0__, frame__.stack4_0__);
+    stack0_0__ = local0__;
+    stack1_0__ = 1;
+    stack0_0__ = stack0_0__ - stack1_0__;
+    local0__ = stack0_0__;
+IL_0014:
+    stack0_0__ = local0__;
+    stack1_0__ = 1;
+    if (stack0_0__ >= stack1_0__) goto IL_0006;
+    stack0_0__ = n;
+    local1__ = stack0_0__;
+    goto IL_0038;
+IL_001c:
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = lo;
+    stack3_0__ = local1__;
+    stack2_0__ = stack2_0__ + stack3_0__;
+    stack3_0__ = 1;
+    stack2_0__ = stack2_0__ - stack3_0__;
+    System_Runtime_CompilerServices_ArraySortHelper_String__Swap__System_Array__System_String_System_Int32_System_Int32(frame__.stack0_1__, stack1_0__, stack2_0__);
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = 1;
+    stack3_0__ = local1__;
+    stack4_1__ = 1;
+    stack3_0__ = stack3_0__ - stack4_1__;
+    frame__.stack4_0__ = comparer;
+    System_Runtime_CompilerServices_ArraySortHelper_String__DownHeap__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String_(frame__.stack0_1__, stack1_0__, stack2_0__, stack3_0__, frame__.stack4_0__);
+    stack0_0__ = local1__;
+    stack1_0__ = 1;
+    stack0_0__ = stack0_0__ - stack1_0__;
+    local1__ = stack0_0__;
+IL_0038:
+    stack0_0__ = local1__;
+    stack1_0__ = 1;
+    if (stack0_0__ > stack1_0__) goto IL_001c;
+    il2c_return_unlink(&frame__);
+}
+
+///////////////////////////////////////
+// [3] System.Runtime.CompilerServices.ArraySortHelper(String).PickPivotAndPartition(System.Array<System.String>,System.Int32,System.Int32,System.Comparison(String))
+
+//-------------------
+// [3-7] Declare execution frame:
+
+typedef struct System_Runtime_CompilerServices_ArraySortHelper_String__PickPivotAndPartition__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME_DECL
+{
+    const IL2C_EXECUTION_FRAME* pNext__;
+    const uint16_t objRefCount__;
+    const uint16_t valueCount__;
+    //-------------------- objref
+    System_String* local2__;
+    il2c_arraytype(System_String)* stack0_1__;
+    System_String* stack0_2__;
+    System_Comparison_String_* stack0_3__;
+    System_Comparison_String_* stack1_1__;
+    il2c_arraytype(System_String)* stack1_2__;
+    System_String* stack1_3__;
+    System_String* stack2_1__;
+    il2c_arraytype(System_String)* stack2_2__;
+} System_Runtime_CompilerServices_ArraySortHelper_String__PickPivotAndPartition__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME__;
+
+//-------------------
+// [3-2] Function body:
+
+int32_t System_Runtime_CompilerServices_ArraySortHelper_String__PickPivotAndPartition__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String_(il2c_arraytype(System_String)* keys, int32_t lo, int32_t length, System_Comparison_String_* comparer)
+{
+    //-------------------
+    // [3-3] Local variables (!objref):
+
+    int32_t local0__ = 0;
+    int32_t local1__ = 0;
+    int32_t local3__ = 0;
+    int32_t local4__ = 0;
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    int32_t stack0_0__;
+    int32_t stack1_0__;
+    int32_t stack2_0__;
+    int32_t stack3_0__;
+    int32_t stack4_0__;
+    int32_t stack5_0__;
+
+    //-------------------
+    // [3-5] Setup execution frame:
+
+    System_Runtime_CompilerServices_ArraySortHelper_String__PickPivotAndPartition__System_Array__System_String_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME__ frame__ =
+        { NULL, 9 };
+    il2c_link_execution_frame(&frame__);
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = length;
+    stack1_0__ = 1;
+    stack0_0__ = stack0_0__ - stack1_0__;
+    local0__ = stack0_0__;
+    stack0_0__ = local0__;
+    stack1_0__ = 1;
+    stack0_0__ = (int32_t)((int32_t)stack0_0__ >> (int32_t)stack1_0__);
+    local1__ = stack0_0__;
+    frame__.stack0_1__ = keys;
+    frame__.stack1_1__ = comparer;
+    stack2_0__ = lo;
+    stack3_0__ = lo;
+    stack4_0__ = local1__;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    System_Runtime_CompilerServices_ArraySortHelper_String__SwapIfGreater__System_Array__System_String_System_Comparison_String__System_Int32_System_Int32(frame__.stack0_1__, frame__.stack1_1__, stack2_0__, stack3_0__);
+    frame__.stack0_1__ = keys;
+    frame__.stack1_1__ = comparer;
+    stack2_0__ = lo;
+    stack3_0__ = lo;
+    stack4_0__ = local0__;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    System_Runtime_CompilerServices_ArraySortHelper_String__SwapIfGreater__System_Array__System_String_System_Comparison_String__System_Int32_System_Int32(frame__.stack0_1__, frame__.stack1_1__, stack2_0__, stack3_0__);
+    frame__.stack0_1__ = keys;
+    frame__.stack1_1__ = comparer;
+    stack2_0__ = lo;
+    stack3_0__ = local1__;
+    stack2_0__ = stack2_0__ + stack3_0__;
+    stack3_0__ = lo;
+    stack4_0__ = local0__;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    System_Runtime_CompilerServices_ArraySortHelper_String__SwapIfGreater__System_Array__System_String_System_Comparison_String__System_Int32_System_Int32(frame__.stack0_1__, frame__.stack1_1__, stack2_0__, stack3_0__);
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local1__;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    frame__.stack0_2__ = il2c_array_item(frame__.stack0_1__, System_String*, stack1_0__);
+    frame__.local2__ = frame__.stack0_2__;
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local1__;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    stack2_0__ = lo;
+    stack3_0__ = local0__;
+    stack2_0__ = stack2_0__ + stack3_0__;
+    stack3_0__ = 1;
+    stack2_0__ = stack2_0__ - stack3_0__;
+    System_Runtime_CompilerServices_ArraySortHelper_String__Swap__System_Array__System_String_System_Int32_System_Int32(frame__.stack0_1__, stack1_0__, stack2_0__);
+    stack0_0__ = 0;
+    local3__ = stack0_0__;
+    stack0_0__ = local0__;
+    stack1_0__ = 1;
+    stack0_0__ = stack0_0__ - stack1_0__;
+    local4__ = stack0_0__;
+    goto IL_008e;
+IL_004c:
+    frame__.stack0_3__ = comparer;
+    frame__.stack1_2__ = keys;
+    stack2_0__ = lo;
+    stack3_0__ = local3__;
+    stack4_0__ = 1;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    stack4_0__ = stack3_0__;
+    local3__ = stack4_0__;
+    stack2_0__ = stack2_0__ + stack3_0__;
+    frame__.stack1_3__ = il2c_array_item(frame__.stack1_2__, System_String*, stack2_0__);
+    frame__.stack2_1__ = frame__.local2__;
+    stack0_0__ = System_Comparison_String__Invoke__System_String_System_String(frame__.stack0_3__, frame__.stack1_3__, frame__.stack2_1__);
+    stack1_0__ = 0;
+    if (stack0_0__ < stack1_0__) goto IL_004c;
+IL_0063:
+    frame__.stack0_3__ = comparer;
+    frame__.stack1_3__ = frame__.local2__;
+    frame__.stack2_2__ = keys;
+    stack3_0__ = lo;
+    stack4_0__ = local4__;
+    stack5_0__ = 1;
+    stack4_0__ = stack4_0__ - stack5_0__;
+    stack5_0__ = stack4_0__;
+    local4__ = stack5_0__;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    frame__.stack2_1__ = il2c_array_item(frame__.stack2_2__, System_String*, stack3_0__);
+    stack0_0__ = System_Comparison_String__Invoke__System_String_System_String(frame__.stack0_3__, frame__.stack1_3__, frame__.stack2_1__);
+    stack1_0__ = 0;
+    if (stack0_0__ < stack1_0__) goto IL_0063;
+    stack0_0__ = local3__;
+    stack1_0__ = local4__;
+    if (stack0_0__ >= stack1_0__) goto IL_0093;
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local3__;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    stack2_0__ = lo;
+    stack3_0__ = local4__;
+    stack2_0__ = stack2_0__ + stack3_0__;
+    System_Runtime_CompilerServices_ArraySortHelper_String__Swap__System_Array__System_String_System_Int32_System_Int32(frame__.stack0_1__, stack1_0__, stack2_0__);
+IL_008e:
+    stack0_0__ = local3__;
+    stack1_0__ = local4__;
+    if (stack0_0__ < stack1_0__) goto IL_004c;
+IL_0093:
+    stack0_0__ = local3__;
+    stack1_0__ = local0__;
+    stack2_0__ = 1;
+    stack1_0__ = stack1_0__ - stack2_0__;
+    if (stack0_0__ == stack1_0__) goto IL_00a7;
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local3__;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    stack2_0__ = lo;
+    stack3_0__ = local0__;
+    stack2_0__ = stack2_0__ + stack3_0__;
+    stack3_0__ = 1;
+    stack2_0__ = stack2_0__ - stack3_0__;
+    System_Runtime_CompilerServices_ArraySortHelper_String__Swap__System_Array__System_String_System_Int32_System_Int32(frame__.stack0_1__, stack1_0__, stack2_0__);
+IL_00a7:
+    stack0_0__ = local3__;
+    il2c_return_unlink_with_value(&frame__, stack0_0__);
+}
+
+///////////////////////////////////////
+// [3] System.Runtime.CompilerServices.ArraySortHelper(String).DownHeap(System.Array<System.String>,System.Int32,System.Int32,System.Int32,System.Comparison(String))
+
+//-------------------
+// [3-7] Declare execution frame:
+
+typedef struct System_Runtime_CompilerServices_ArraySortHelper_String__DownHeap__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME_DECL
+{
+    const IL2C_EXECUTION_FRAME* pNext__;
+    const uint16_t objRefCount__;
+    const uint16_t valueCount__;
+    //-------------------- objref
+    System_String* local0__;
+    il2c_arraytype(System_String)* stack0_1__;
+    System_String* stack0_2__;
+    System_Comparison_String_* stack0_3__;
+    il2c_arraytype(System_String)* stack1_1__;
+    System_String* stack1_2__;
+    System_String* stack2_1__;
+    il2c_arraytype(System_String)* stack2_2__;
+} System_Runtime_CompilerServices_ArraySortHelper_String__DownHeap__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME__;
+
+//-------------------
+// [3-2] Function body:
+
+void System_Runtime_CompilerServices_ArraySortHelper_String__DownHeap__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String_(il2c_arraytype(System_String)* keys, int32_t lo, int32_t i, int32_t n, System_Comparison_String_* comparer)
+{
+    //-------------------
+    // [3-3] Local variables (!objref):
+
+    int32_t local1__ = 0;
+    int32_t local2__ = 0;
+
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    int32_t stack0_0__;
+    int32_t stack1_0__;
+    int32_t stack2_0__;
+    int32_t stack3_0__;
+    int32_t stack4_0__;
+
+    //-------------------
+    // [3-5] Setup execution frame:
+
+    System_Runtime_CompilerServices_ArraySortHelper_String__DownHeap__System_Array__System_String_System_Int32_System_Int32_System_Int32_System_Comparison_String__EXECUTION_FRAME__ frame__ =
+        { NULL, 8 };
+    il2c_link_execution_frame(&frame__);
+
+    //-------------------
+    // [3-6] IL body:
+
+    stack0_0__ = i;
+    local2__ = stack0_0__;
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local2__;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    stack2_0__ = 1;
+    stack1_0__ = stack1_0__ - stack2_0__;
+    frame__.stack0_2__ = il2c_array_item(frame__.stack0_1__, System_String*, stack1_0__);
+    frame__.local0__ = frame__.stack0_2__;
+    goto IL_0068;
+IL_0010:
+    stack0_0__ = 2;
+    stack1_0__ = local2__;
+    stack0_0__ = stack0_0__ * stack1_0__;
+    local1__ = stack0_0__;
+    stack0_0__ = local1__;
+    stack1_0__ = n;
+    if (stack0_0__ >= stack1_0__) goto IL_003a;
+    frame__.stack0_3__ = comparer;
+    frame__.stack1_1__ = keys;
+    stack2_0__ = lo;
+    stack3_0__ = local1__;
+    stack2_0__ = stack2_0__ + stack3_0__;
+    stack3_0__ = 1;
+    stack2_0__ = stack2_0__ - stack3_0__;
+    frame__.stack1_2__ = il2c_array_item(frame__.stack1_1__, System_String*, stack2_0__);
+    frame__.stack2_2__ = keys;
+    stack3_0__ = lo;
+    stack4_0__ = local1__;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    frame__.stack2_1__ = il2c_array_item(frame__.stack2_2__, System_String*, stack3_0__);
+    stack0_0__ = System_Comparison_String__Invoke__System_String_System_String(frame__.stack0_3__, frame__.stack1_2__, frame__.stack2_1__);
+    stack1_0__ = 0;
+    if (stack0_0__ >= stack1_0__) goto IL_003a;
+    stack0_0__ = local1__;
+    stack1_0__ = 1;
+    stack0_0__ = stack0_0__ + stack1_0__;
+    local1__ = stack0_0__;
+IL_003a:
+    frame__.stack0_3__ = comparer;
+    frame__.stack1_2__ = frame__.local0__;
+    frame__.stack2_2__ = keys;
+    stack3_0__ = lo;
+    stack4_0__ = local1__;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    stack4_0__ = 1;
+    stack3_0__ = stack3_0__ - stack4_0__;
+    frame__.stack2_1__ = il2c_array_item(frame__.stack2_2__, System_String*, stack3_0__);
+    stack0_0__ = System_Comparison_String__Invoke__System_String_System_String(frame__.stack0_3__, frame__.stack1_2__, frame__.stack2_1__);
+    stack1_0__ = 0;
+    if (stack0_0__ >= stack1_0__) goto IL_006e;
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local2__;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    stack2_0__ = 1;
+    stack1_0__ = stack1_0__ - stack2_0__;
+    frame__.stack2_2__ = keys;
+    stack3_0__ = lo;
+    stack4_0__ = local1__;
+    stack3_0__ = stack3_0__ + stack4_0__;
+    stack4_0__ = 1;
+    stack3_0__ = stack3_0__ - stack4_0__;
+    frame__.stack2_1__ = il2c_array_item(frame__.stack2_2__, System_String*, stack3_0__);
+    il2c_array_item(frame__.stack0_1__, System_String*, stack1_0__) = frame__.stack2_1__;
+    stack0_0__ = local1__;
+    local2__ = stack0_0__;
+IL_0068:
+    stack0_0__ = local2__;
+    stack1_0__ = n;
+    stack2_0__ = 1;
+    stack1_0__ = (int32_t)((int32_t)stack1_0__ >> (int32_t)stack2_0__);
+    if (stack0_0__ <= stack1_0__) goto IL_0010;
+IL_006e:
+    frame__.stack0_1__ = keys;
+    stack1_0__ = lo;
+    stack2_0__ = local2__;
+    stack1_0__ = stack1_0__ + stack2_0__;
+    stack2_0__ = 1;
+    stack1_0__ = stack1_0__ - stack2_0__;
+    frame__.stack2_1__ = frame__.local0__;
+    il2c_array_item(frame__.stack0_1__, System_String*, stack1_0__) = frame__.stack2_1__;
+    il2c_return_unlink(&frame__);
+}
+
+///////////////////////////////////////
+// [3] System.Runtime.CompilerServices.ArraySortHelper(String).Swap(System.Array<System.String>,System.Int32,System.Int32)
+
+//-------------------
+// [3-7] Declare execution frame:
+
+typedef struct System_Runtime_CompilerServices_ArraySortHelper_String__Swap__System_Array__System_String_System_Int32_System_Int32_EXECUTION_FRAME_DECL
+{
+    const IL2C_EXECUTION_FRAME* pNext__;
+    const uint16_t objRefCount__;
+    const uint16_t valueCount__;
+    //-------------------- objref
+    System_String* local0__;
+    il2c_arraytype(System_String)* stack0_0__;
+    System_String* stack0_1__;
+    il2c_arraytype(System_String)* stack2_0__;
+    System_String* stack2_1__;
+} System_Runtime_CompilerServices_ArraySortHelper_String__Swap__System_Array__System_String_System_Int32_System_Int32_EXECUTION_FRAME__;
+
+//-------------------
+// [3-2] Function body:
+
+void System_Runtime_CompilerServices_ArraySortHelper_String__Swap__System_Array__System_String_System_Int32_System_Int32(il2c_arraytype(System_String)* a, int32_t i, int32_t j)
+{
+    //-------------------
+    // [3-4] Evaluation stacks (!objref):
+
+    int32_t stack1_0__;
+    int32_t stack3_0__;
+
+    //-------------------
+    // [3-5] Setup execution frame:
+
+    System_Runtime_CompilerServices_ArraySortHelper_String__Swap__System_Array__System_String_System_Int32_System_Int32_EXECUTION_FRAME__ frame__ =
+        { NULL, 5 };
+    il2c_link_execution_frame(&frame__);
+
+    //-------------------
+    // [3-6] IL body:
+
+    frame__.stack0_0__ = a;
+    stack1_0__ = i;
+    frame__.stack0_1__ = il2c_array_item(frame__.stack0_0__, System_String*, stack1_0__);
+    frame__.local0__ = frame__.stack0_1__;
+    frame__.stack0_0__ = a;
+    stack1_0__ = i;
+    frame__.stack2_0__ = a;
+    stack3_0__ = j;
+    frame__.stack2_1__ = il2c_array_item(frame__.stack2_0__, System_String*, stack3_0__);
+    il2c_array_item(frame__.stack0_0__, System_String*, stack1_0__) = frame__.stack2_1__;
+    frame__.stack0_0__ = a;
+    stack1_0__ = j;
+    frame__.stack2_1__ = frame__.local0__;
+    il2c_array_item(frame__.stack0_0__, System_String*, stack1_0__) = frame__.stack2_1__;
+    il2c_return_unlink(&frame__);
+}
+
+//////////////////////
+// [7] Runtime helpers:
+
+// [7-10-1] VTable (Not defined, same as System.Object)
+
+// [7-8] Runtime type information
+IL2C_RUNTIME_TYPE_BEGIN(System_Runtime_CompilerServices_ArraySortHelper_String_, "System.Runtime.CompilerServices.ArraySortHelper(String)", IL2C_TYPE_REFERENCE, sizeof(System_Runtime_CompilerServices_ArraySortHelper_String_), System_Object, 0, 0)
+IL2C_RUNTIME_TYPE_END();
+
+#ifdef __cplusplus
+}
+#endif

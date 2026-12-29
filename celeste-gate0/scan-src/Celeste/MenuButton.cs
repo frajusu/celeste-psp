@@ -1,0 +1,212 @@
+using System;
+using Microsoft.Xna.Framework;
+using Monocle;
+
+namespace Celeste;
+
+[Tracked(true)]
+public abstract class MenuButton : Entity
+{
+	public Vector2 TargetPosition;
+
+	public Vector2 TweenFrom;
+
+	public MenuButton LeftButton;
+
+	public MenuButton RightButton;
+
+	public MenuButton UpButton;
+
+	public MenuButton DownButton;
+
+	public Action OnConfirm;
+
+	private bool canAcceptInput;
+
+	private Oui oui;
+
+	private bool selected;
+
+	private Tween tween;
+
+	public Color SelectionColor
+	{
+		get
+		{
+			//IL_0032: Unknown result type (might be due to invalid IL or missing references)
+			//IL_002c: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0026: Unknown result type (might be due to invalid IL or missing references)
+			if (selected)
+			{
+				if (!Settings.Instance.DisableFlashes && !base.Scene.BetweenInterval(0.1f))
+				{
+					return TextMenu.HighlightColorB;
+				}
+				return TextMenu.HighlightColorA;
+			}
+			return Color.White;
+		}
+	}
+
+	public bool Selected
+	{
+		get
+		{
+			return selected;
+		}
+		set
+		{
+			if (base.Scene == null)
+			{
+				throw new Exception("Cannot set Selected while MenuButton is not in a Scene.");
+			}
+			if (!selected && value)
+			{
+				MenuButton selection = GetSelection(base.Scene);
+				if (selection != null)
+				{
+					selection.Selected = false;
+				}
+				selected = true;
+				canAcceptInput = false;
+				OnSelect();
+			}
+			else if (selected && !value)
+			{
+				selected = false;
+				OnDeselect();
+			}
+		}
+	}
+
+	public abstract float ButtonHeight { get; }
+
+	public static MenuButton GetSelection(Scene scene)
+	{
+		foreach (MenuButton entity in scene.Tracker.GetEntities<MenuButton>())
+		{
+			if (entity.Selected)
+			{
+				return entity;
+			}
+		}
+		return null;
+	}
+
+	public static void ClearSelection(Scene scene)
+	{
+		MenuButton selection = GetSelection(scene);
+		if (selection != null)
+		{
+			selection.Selected = false;
+		}
+	}
+
+	public MenuButton(Oui oui, Vector2 targetPosition, Vector2 tweenFrom, Action onConfirm)
+		: base(tweenFrom)
+	{
+		//IL_0001: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0008: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0009: Unknown result type (might be due to invalid IL or missing references)
+		//IL_000f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0010: Unknown result type (might be due to invalid IL or missing references)
+		TargetPosition = targetPosition;
+		TweenFrom = tweenFrom;
+		OnConfirm = onConfirm;
+		this.oui = oui;
+	}
+
+	public override void Update()
+	{
+		base.Update();
+		if (!canAcceptInput)
+		{
+			canAcceptInput = true;
+		}
+		else if (oui.Selected && oui.Focused && selected)
+		{
+			if (Input.MenuConfirm.Pressed)
+			{
+				Confirm();
+			}
+			else if (Input.MenuLeft.Pressed && LeftButton != null)
+			{
+				Audio.Play("event:/ui/main/rollover_up");
+				LeftButton.Selected = true;
+			}
+			else if (Input.MenuRight.Pressed && RightButton != null)
+			{
+				Audio.Play("event:/ui/main/rollover_down");
+				RightButton.Selected = true;
+			}
+			else if (Input.MenuUp.Pressed && UpButton != null)
+			{
+				Audio.Play("event:/ui/main/rollover_up");
+				UpButton.Selected = true;
+			}
+			else if (Input.MenuDown.Pressed && DownButton != null)
+			{
+				Audio.Play("event:/ui/main/rollover_down");
+				DownButton.Selected = true;
+			}
+		}
+	}
+
+	public void TweenIn(float time)
+	{
+		//IL_0030: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0035: Unknown result type (might be due to invalid IL or missing references)
+		if (tween != null && tween.Entity == this)
+		{
+			tween.RemoveSelf();
+		}
+		Vector2 from = Position;
+		Add(tween = Tween.Create(Tween.TweenMode.Oneshot, Ease.CubeOut, time, start: true));
+		tween.OnUpdate = delegate(Tween t)
+		{
+			//IL_0007: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0012: Unknown result type (might be due to invalid IL or missing references)
+			//IL_001d: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0022: Unknown result type (might be due to invalid IL or missing references)
+			Position = Vector2.Lerp(from, TargetPosition, t.Eased);
+		};
+	}
+
+	public void TweenOut(float time)
+	{
+		//IL_0030: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0035: Unknown result type (might be due to invalid IL or missing references)
+		if (tween != null && tween.Entity == this)
+		{
+			tween.RemoveSelf();
+		}
+		Vector2 from = Position;
+		Add(tween = Tween.Create(Tween.TweenMode.Oneshot, Ease.CubeIn, time, start: true));
+		tween.OnUpdate = delegate(Tween t)
+		{
+			//IL_0007: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0012: Unknown result type (might be due to invalid IL or missing references)
+			//IL_001d: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0022: Unknown result type (might be due to invalid IL or missing references)
+			Position = Vector2.Lerp(from, TweenFrom, t.Eased);
+		};
+	}
+
+	public virtual void OnSelect()
+	{
+	}
+
+	public virtual void OnDeselect()
+	{
+	}
+
+	public virtual void Confirm()
+	{
+		OnConfirm();
+	}
+
+	public virtual void StartSelected()
+	{
+		selected = true;
+	}
+}

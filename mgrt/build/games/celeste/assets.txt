@@ -1,0 +1,2 @@
+* # asset name computed in System.Void Monocle.VirtualTexture::Reload()
+Monocle\MonocleDefault
