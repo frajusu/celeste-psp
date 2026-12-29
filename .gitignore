@@ -21,6 +21,8 @@ celeste-gate0/tools/audio/samples.tsv
 celeste-gate0/tools/audio/audio.pak
 celeste-gate0/tools/audio/AudioPackBuilder.exe
 celeste-gate0/tools/audio/out/
+celeste-gate0/tools/audio/bin_unix/
+celeste-gate0/tools/audio/obj/
 celeste-gate0/tools/audio/fevdump/bin/
 celeste-gate0/tools/audio/fevdump/obj/
 celeste-gate0/tools/audio/FModBankParser/**/bin/

@@ -25,6 +25,32 @@ purchased copy of Celeste (Steam). The scripts in `celeste-gate0/tools/` bake yo
 - **pspdev** on `PATH` (or set `PSPDEV` to its folder), tested with `psp-gcc` 15.2.
 - **bash** - MSYS2 or Git Bash on Windows.
 
+## Platform support (Windows / macOS / Linux)
+
+- **Windows:** use `prepare_assets.py` and `prepare_audio.py` as described in the guide. The
+  original Windows audio scripts (`prepare_audio.py`, `audio/AudioPackBuilder.cs`) are unchanged.
+- **macOS / Linux - `content.xpk`:** `prepare_assets.py` works with Python 3 (`numpy`, `Pillow`)
+  and the .NET 8 SDK; pass your Celeste folder with `--celeste-dir`. On macOS that is usually
+  `~/Library/Application Support/Steam/steamapps/common/Celeste` (if your copy is a `Celeste.app`
+  bundle, point `--celeste-dir` to the folder containing `Content/` or let the scripts detect it).
+  `xnapipe` is .NET; on Apple Silicon build/run it with an x64 .NET 8 SDK under Rosetta or use a
+  compatible arm64 setup.
+- **macOS / Linux - `audio.pak`:** use the separate cross-platform script
+  `celeste-gate0/tools/prepare_audio_unix.py`:
+
+  ```bash
+  python celeste-gate0/tools/prepare_audio_unix.py --celeste-dir "/path/to/Celeste"
+  # optional: --fmod-lib /path/to/libfmod.dylib (or libfmod.so) / export FMOD_LIB=...
+  ```
+
+  It builds `audio/AudioPackBuilderUnix.csproj` with `dotnet` (.NET 8) and loads the game's
+  native FMOD library (`libfmod.dylib` on macOS, `libfmod.so` on Linux) at runtime; it auto-detects
+  the library under your Celeste folder, or you can set `FMOD_LIB`. The architecture of the FMOD
+  library must match the `dotnet` process (e.g. x64 Celeste + x64 .NET under Rosetta on Apple
+  Silicon).
+- **EBOOT:** the release ships a prebuilt `EBOOT.PBP`; `build.sh` is portable bash and should work
+  with a pspdev installation for Linux/macOS.
+
 ## Step-by-step guide
 
 ### 1. Get the code and the EBOOT
@@ -91,6 +117,10 @@ python celeste-gate0/tools/prepare_audio.py
 This parses Celeste's FMOD banks (`Content/FMOD/Desktop`), compiles the event database
 (`audio/events.bin` + `samples.tsv`), compiles `AudioPackBuilder.cs` with `csc.exe`, converts the
 samples to IMA-ADPCM and writes **`dist/data/audio.pak`** (~970 MB, takes about 3 minutes).
+
+On **macOS / Linux** use `celeste-gate0/tools/prepare_audio_unix.py` instead (see
+[Platform support](#platform-support-windows--macos--linux)); it produces the same
+`dist/data/audio.pak`.
 
 If your Celeste is installed elsewhere, set `CELESTE_DIR` before running, for example:
 
