@@ -221,7 +221,7 @@ def install_dotnet(auto):
     else:
         url = "https://dot.net/v1/dotnet-install.sh"
         script = Path(tempfile.gettempdir()) / "celeste-dotnet-install.sh"
-    print("Descargando instalador de .NET 8: %s" % url)
+    print("Downloading the .NET 8 installer: %s" % url)
     try:
         urllib.request.urlretrieve(url, str(script))
     except Exception as e:
@@ -244,7 +244,7 @@ def install_dotnet(auto):
         return None
     exe = install_dir / ("dotnet.exe" if sys.platform == "win32" else "dotnet")
     if exe.is_file() and dotnet_has_8(exe):
-        print("SDK .NET 8 instalado en: %s" % install_dir)
+        print(".NET 8 SDK installed at: %s" % install_dir)
         return exe
     alt = install_dir / "dotnet"
     if alt.is_file() and dotnet_has_8(alt):
@@ -274,7 +274,7 @@ def ensure_eboot(auto):
     try:
         DIST.mkdir(parents=True, exist_ok=True)
         tmp = p.with_suffix(".part")
-        print("Descargando %s ..." % EBOOT_URL)
+        print("Downloading %s ..." % EBOOT_URL)
         req = urllib.request.Request(EBOOT_URL, headers={"User-Agent": "celeste-psp-setup"})
         with urllib.request.urlopen(req, timeout=120) as r, open(str(tmp), "wb") as f:
             shutil.copyfileobj(r, f)
@@ -305,14 +305,14 @@ def main():
     args = ap.parse_args()
     auto = not args.check
 
-    hr("Celeste PSP - configuracion automatica")
+    hr("Celeste PSP - automatic setup")
     print("System: %s (%s), Python %s" % (platform.system(), platform.machine(), platform.python_version()))
     if sys.version_info < (3, 8):
         raise SystemExit("Python 3.8 or newer is required.")
     if not (TOOLS / "prepare_assets.py").is_file():
         raise SystemExit("Cannot find celeste-gate0/tools; run this script from the repository folder.")
 
-    hr("1/5  Instalacion de Celeste")
+    hr("1/5  Celeste installation")
     celeste = ask_celeste_dir(args.celeste_dir)
     content = find_content(celeste)
     print("Celeste: %s" % celeste)
