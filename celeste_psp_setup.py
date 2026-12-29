@@ -132,20 +132,20 @@ def ask_celeste_dir(cli_dir):
     found = detect_celeste()
     if found:
         print("Celeste detectado en: %s" % found)
-        if ask_yes_no("¿Usar esta instalación de Celeste?", True):
+        if ask_yes_no("Use this Celeste installation?", True):
             return found
     else:
-        print("No detecté automáticamente Steam + Celeste.")
+        print("Steam + Celeste was not detected automatically.")
     while True:
-        prompt = "Ruta de la carpeta de Celeste (Enter para cancelar): "
+        prompt = "Path to the Celeste folder (Enter to cancel): "
         raw = input(prompt).strip().strip('"').strip("'")
         if not raw:
-            raise SystemExit("Cancelado: hace falta la carpeta de Celeste (la que contiene Content/FMOD/Desktop).")
+            raise SystemExit("Cancelled: the Celeste folder is required (the one containing Content/FMOD/Desktop).")
         d = Path(raw).expanduser()
         if find_content(d):
             return d.resolve()
-        print("No encontré Content/FMOD/Desktop dentro de: %s" % d)
-        print("Probá con la carpeta que contiene la carpeta Content (o Celeste.app).")
+        print("Could not find Content/FMOD/Desktop inside: %s" % d)
+        print("Try the folder that contains the Content folder (or Celeste.app).")
 
 
 def _python_packages_ok():
@@ -156,10 +156,10 @@ def _python_packages_ok():
 def check_python_packages(auto):
     if _python_packages_ok():
         return True
-    print("Faltan paquetes de Python (numpy y/o Pillow).")
+    print("Missing Python packages (numpy and/or Pillow).")
     if not auto:
         return False
-    if not ask_yes_no("¿Instalar numpy y Pillow ahora con pip?", True):
+    if not ask_yes_no("Install numpy and Pillow now with pip?", True):
         return False
     cmd = [sys.executable, "-m", "pip", "install", "--disable-pip-version-check", "numpy", "Pillow"]
     try:
@@ -169,14 +169,14 @@ def check_python_packages(auto):
             run([sys.executable, "-m", "ensurepip", "--upgrade"])
             run(cmd)
         except subprocess.CalledProcessError:
-            print("pip falló; pruebo con --user ...")
+            print("pip failed; trying --user ...")
             try:
                 run(cmd + ["--user"])
             except subprocess.CalledProcessError:
-                print("No se pudo instalar con pip. En Linux probá instalar python3-pip / python3-numpy / python3-pil, o ejecutá: python3 -m pip install --user numpy Pillow")
+                print("Could not install with pip. On Linux try installing python3-pip / python3-numpy / python3-pil, or run: python3 -m pip install --user numpy Pillow")
                 return False
     if not _python_packages_ok():
-        print("Los paquetes se instalaron pero este Python no los ve; probá reiniciar la terminal o revisar pip.")
+        print("The packages were installed but this Python cannot see them; try restarting the terminal or check pip.")
         return False
     return True
 
@@ -209,10 +209,10 @@ def dotnet_has_8(exe):
 
 
 def install_dotnet(auto):
-    print("No encontré el SDK de .NET 8.")
+    print("Could not find the .NET 8 SDK.")
     if not auto:
         return None
-    if not ask_yes_no("¿Descargar e instalar .NET 8 SDK localmente (sin permisos de admin, ~200 MB)?", True):
+    if not ask_yes_no("Download and install the .NET 8 SDK locally (no admin rights, ~200 MB)?", True):
         return None
     install_dir = Path.home() / ".dotnet"
     if sys.platform == "win32":
@@ -225,7 +225,7 @@ def install_dotnet(auto):
     try:
         urllib.request.urlretrieve(url, str(script))
     except Exception as e:
-        print("No se pudo descargar el instalador de .NET: %s" % e)
+        print("Could not download the .NET installer: %s" % e)
         return None
     try:
         if sys.platform == "win32":
@@ -239,8 +239,8 @@ def install_dotnet(auto):
                 cmd += ["--architecture", "x64"]
         run(cmd)
     except Exception as e:
-        print("La instalación automática de .NET falló: %s" % e)
-        print("Instalalo a mano desde https://dotnet.microsoft.com/download/dotnet/8.0 y volvé a ejecutar este script.")
+        print("Automatic .NET installation failed: %s" % e)
+        print("Install it manually from https://dotnet.microsoft.com/download/dotnet/8.0 and run this script again.")
         return None
     exe = install_dir / ("dotnet.exe" if sys.platform == "win32" else "dotnet")
     if exe.is_file() and dotnet_has_8(exe):
@@ -249,7 +249,7 @@ def install_dotnet(auto):
     alt = install_dir / "dotnet"
     if alt.is_file() and dotnet_has_8(alt):
         return alt
-    print("No pude verificar el SDK .NET 8 recién instalado.")
+    print("Could not verify the freshly installed .NET 8 SDK.")
     return None
 
 
@@ -259,7 +259,7 @@ def ensure_dotnet(auto):
         print("SDK .NET 8 encontrado: %s" % exe)
         return exe
     if exe:
-        print("Encontré dotnet en %s pero no es SDK 8.x." % exe)
+        print("Found dotnet at %s but it is not SDK 8.x." % exe)
     return install_dotnet(auto)
 
 
@@ -268,7 +268,7 @@ def ensure_eboot(auto):
     if p.is_file() and p.stat().st_size > 1000000:
         print("EBOOT.PBP ya existe en dist/.")
         return p
-    print("EBOOT.PBP no está en dist/; se descarga desde el release %s." % EBOOT_VERSION)
+    print("EBOOT.PBP is not in dist/; downloading it from release %s." % EBOOT_VERSION)
     if not auto:
         return None
     try:
@@ -285,15 +285,15 @@ def ensure_eboot(auto):
         print("EBOOT.PBP descargado (%d bytes)." % p.stat().st_size)
         return p
     except Exception as e:
-        print("No se pudo descargar el EBOOT automáticamente: %s" % e)
-        print("Descargalo a mano desde https://github.com/frajusu/celeste-psp/releases/tag/%s y guardalo como dist/EBOOT.PBP." % EBOOT_VERSION)
+        print("Could not download the EBOOT automatically: %s" % e)
+        print("Download it manually from https://github.com/frajusu/celeste-psp/releases/tag/%s and save it as dist/EBOOT.PBP." % EBOOT_VERSION)
         return None
 
 
 def maybe_skip_existing(path, label):
     if path.is_file() and path.stat().st_size > 100000:
         print("%s ya existe (%d MB)." % (label, path.stat().st_size // (1024 * 1024)))
-        if not ask_yes_no("¿Regenerarlo?", False):
+        if not ask_yes_no("Regenerate it?", False):
             return True  # skip
     return False  # run
 
@@ -306,11 +306,11 @@ def main():
     auto = not args.check
 
     hr("Celeste PSP - configuracion automatica")
-    print("Sistema: %s (%s), Python %s" % (platform.system(), platform.machine(), platform.python_version()))
+    print("System: %s (%s), Python %s" % (platform.system(), platform.machine(), platform.python_version()))
     if sys.version_info < (3, 8):
-        raise SystemExit("Hace falta Python 3.8 o mas nuevo.")
+        raise SystemExit("Python 3.8 or newer is required.")
     if not (TOOLS / "prepare_assets.py").is_file():
-        raise SystemExit("No encuentro celeste-gate0/tools; ejecuta este script desde la carpeta del repo.")
+        raise SystemExit("Cannot find celeste-gate0/tools; run this script from the repository folder.")
 
     hr("1/5  Instalacion de Celeste")
     celeste = ask_celeste_dir(args.celeste_dir)
@@ -321,25 +321,25 @@ def main():
     hr("2/5  Python (numpy / Pillow)")
     pkgs_ok = check_python_packages(auto)
     if not pkgs_ok and auto:
-        print("Aviso: faltan paquetes de Python; prepare_assets.py puede fallar.")
+        print("Warning: Python packages are missing; prepare_assets.py may fail.")
 
     hr("3/5  .NET 8 SDK")
     dotnet = ensure_dotnet(auto)
     if dotnet is None and auto:
-        print("Aviso: sin .NET 8 SDK no se puede generar content.xpk (prepare_assets.py fallara).")
+        print("Warning: without the .NET 8 SDK content.xpk cannot be generated (prepare_assets.py will fail).")
 
     hr("4/5  EBOOT.PBP")
     eboot = ensure_eboot(auto)
 
     if args.check:
-        print("\n--check: no se instalo ni genero nada.")
+        print("\n--check: nothing was installed or generated.")
         return 0
 
     if dotnet is None:
-        print("Falta .NET 8 SDK: instalalo y volve a ejecutar el script.")
+        print("Missing .NET 8 SDK: install it and run the script again.")
         return 1
     if not pkgs_ok:
-        print("Faltan numpy/Pillow: instalalos y volve a ejecutar el script.")
+        print("Missing numpy/Pillow: install them and run the script again.")
         return 1
 
     env = os.environ.copy()
@@ -352,7 +352,7 @@ def main():
     if not maybe_skip_existing(out_content, "dist/data/content.xpk"):
         run([sys.executable, str(TOOLS / "prepare_assets.py"), "--celeste-dir", str(celeste)], env=env, cwd=HERE)
         if not out_content.is_file():
-            print("ERROR: no se genero dist/data/content.xpk")
+            print("ERROR: dist/data/content.xpk was not generated.")
             return 1
         print("OK: %s (%d MB)" % (out_content, out_content.stat().st_size // (1024 * 1024)))
 
@@ -380,24 +380,24 @@ def main():
                 print("FMOD: %s" % fmod)
         run(cmd, env=env, cwd=HERE)
         if not out_audio.is_file():
-            print("ERROR: no se genero dist/data/audio.pak")
+            print("ERROR: dist/data/audio.pak was not generated.")
             return 1
         print("OK: %s (%d MB)" % (out_audio, out_audio.stat().st_size // (1024 * 1024)))
 
-    hr("Listo! Copia estos archivos a la Memory Stick de la PSP")
+    hr("Done! Copy these files to the PSP Memory Stick")
     if eboot is None:
-        print("  (Falta EBOOT.PBP: descargalo del release %s y ponelo en dist/EBOOT.PBP)" % EBOOT_VERSION)
+        print("  (Missing EBOOT.PBP: download it from release %s and put it in dist/EBOOT.PBP)" % EBOOT_VERSION)
     else:
         print("  %s" % (DIST / "EBOOT.PBP"))
     print("  %s" % out_content)
     print("  %s" % out_audio)
     print("""
-En la Memory Stick deben quedar asi:
+On the Memory Stick they should look like this:
   PSP/GAME/CELESTE/EBOOT.PBP
   PSP/GAME/CELESTE/data/content.xpk
   PSP/GAME/CELESTE/data/audio.pak
 
-En la PSP, desde Opciones podes apagar Fondo (BG) y Animaciones para mejor rendimiento.
+On the PSP, you can turn off Fondo (BG) and Animaciones in Opciones for better performance.
 """)
     return 0
 
@@ -406,10 +406,10 @@ if __name__ == "__main__":
     try:
         sys.exit(main())
     except KeyboardInterrupt:
-        print("\nCancelado.")
+        print("\nCancelled.")
         sys.exit(130)
     except subprocess.CalledProcessError as e:
-        print("\nFallo un comando (codigo %s). Lee el mensaje de arriba; si necesitas ayuda, copialo tal cual." % e.returncode)
+        print("\nA command failed (exit code %s). Read the message above; if you need help, copy it as-is." % e.returncode)
         sys.exit(1)
     except Exception as e:
         print("\nERROR: %s" % e)
