@@ -6,9 +6,10 @@ Steps:
   3. compile audio/AudioPackBuilder.cs with the .NET Framework csc.exe
   4. run AudioPackBuilder <tools/audio> <repo>/dist/data/audio.pak  (needs Celeste's fmod.dll + banks)
 
-Env: CELESTE_DIR (default Steam path), CELESTE_CONTENT (default <CELESTE_DIR>/Content)
+Usage: python prepare_audio.py [--celeste-dir DIR]
+Env:   CELESTE_DIR (default Steam path), CELESTE_CONTENT (default <CELESTE_DIR>/Content)
 """
-import os, shutil, subprocess, sys
+import argparse, os, shutil, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 AUDIO = os.path.join(HERE, "audio")
@@ -27,7 +28,10 @@ def find_csc():
     raise SystemExit("csc.exe (.NET Framework 4.x) not found")
 
 def main():
-    celeste = os.path.abspath(os.environ.get("CELESTE_DIR", DEFAULT_CELESTE))
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--celeste-dir", default=os.environ.get("CELESTE_DIR", DEFAULT_CELESTE))
+    args = ap.parse_args()
+    celeste = os.path.abspath(args.celeste_dir)
     content = os.environ.get("CELESTE_CONTENT", os.path.join(celeste, "Content"))
     if not os.path.isdir(content):
         raise SystemExit("Celeste Content folder not found: %s" % content)
