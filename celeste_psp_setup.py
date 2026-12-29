@@ -9,7 +9,7 @@ It guides you through everything needed to play on a PSP:
   1. finds your purchased Celeste (Steam) installation,
   2. installs the Python packages (`numpy`, `Pillow`) if missing,
   3. installs the .NET 8 SDK if missing (local user install, no admin needed),
-  4. downloads the prebuilt EBOOT.PBP from release v1.0 if dist/EBOOT.PBP is missing,
+  4. downloads the prebuilt EBOOT.PBP from release v1.1 if dist/EBOOT.PBP is missing,
   5. runs the existing asset scripts:
        - Windows:     prepare_assets.py + prepare_audio.py
        - macOS/Linux: prepare_assets.py + prepare_audio_unix.py
@@ -30,7 +30,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 TOOLS = HERE / "celeste-gate0" / "tools"
 DIST = HERE / "dist"
-EBOOT_VERSION = "v1.0"
+EBOOT_VERSION = "v1.1"
 EBOOT_URL = "https://github.com/frajusu/celeste-psp/releases/download/%s/EBOOT.PBP" % EBOOT_VERSION
 
 

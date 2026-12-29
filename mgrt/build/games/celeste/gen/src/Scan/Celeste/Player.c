@@ -8490,7 +8490,7 @@ void Celeste_Player_UpdateChaserStates(Celeste_Player* this__)
         items = (Celeste_Player_ChaserState*)il2c_array_item0ptr__(list->_items);
     }
     count = list->_size;
-    if (count - this__->chaserFirst > 320) {
+    if (count - this__->chaserFirst > 320 || count > 384) {
         int remain;
         drop = count - 300;
         remain = count - drop;

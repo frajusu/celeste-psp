@@ -2293,7 +2293,7 @@ public class Player : Actor
 		// Port (PSP) RAM: hard cap (300 entries keep >4 s at 60 fps) and shrink the backing
 		// array if it ever grew large, e.g. while the clock was paused or reset.
 		count = ChaserStates.Count;
-		if (count - chaserFirst > 320)
+		if (count - chaserFirst > 320 || count > 384)
 		{
 			int drop = count - 300;
 			ChaserStates.RemoveRange(0, drop);
