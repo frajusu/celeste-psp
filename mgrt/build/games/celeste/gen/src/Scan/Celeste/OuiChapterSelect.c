@@ -2667,9 +2667,10 @@ void Celeste_OuiChapterSelect__EaseOut_d__19___m__Finally1(Celeste_OuiChapterSel
     //-------------------
     // [3-6] IL body:
 
-    frame__.stack0_0__ = this__;
-    stack1_0__ = -1;
-    frame__.stack0_0__->__1__state = stack1_0__;
+    /* Port (PSP v1.3): do NOT reset __1__state here.  IL2C runs this finally
+     * when a yield inside the foreach leaves its try block; resetting the state to
+     * -1 made the iterator finish after the first yield (only the first chapter
+     * icon was shown in OuiChapterSelect.Enter; EaseOut also stopped early). */
     frame__.stack0_0__ = this__;
     stack0_1__ = &frame__.stack0_0__->__7__wrap2;
     System_Collections_Generic_List_OuiChapterSelectIcon__Enumerator_Dispose(stack0_1__);
@@ -3370,9 +3371,10 @@ void Celeste_OuiChapterSelect__Enter_d__17___m__Finally1(Celeste_OuiChapterSelec
     //-------------------
     // [3-6] IL body:
 
-    frame__.stack0_0__ = this__;
-    stack1_0__ = -1;
-    frame__.stack0_0__->__1__state = stack1_0__;
+    /* Port (PSP v1.3): do NOT reset __1__state here.  IL2C runs this finally
+     * when a yield inside the foreach leaves its try block; resetting the state to
+     * -1 made the iterator finish after the first yield (only the first chapter
+     * icon was shown in OuiChapterSelect.Enter; EaseOut also stopped early). */
     frame__.stack0_0__ = this__;
     stack0_1__ = &frame__.stack0_0__->__7__wrap2;
     System_Collections_Generic_List_OuiChapterSelectIcon__Enumerator_Dispose(stack0_1__);

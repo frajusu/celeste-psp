@@ -369,6 +369,10 @@ static const struct { uint32_t psp; uint32_t xna; } g_buttons[] = {
     { PSP_CTRL_UP, 1 }, { PSP_CTRL_DOWN, 2 }, { PSP_CTRL_LEFT, 4 }, { PSP_CTRL_RIGHT, 8 },
     { PSP_CTRL_START, 16 }, { PSP_CTRL_SELECT, 32 }, { PSP_CTRL_LTRIGGER, 256 }, { PSP_CTRL_RTRIGGER, 512 },
     { PSP_CTRL_CROSS, 4096 }, { PSP_CTRL_CIRCLE, 8192 }, { PSP_CTRL_SQUARE, 16384 }, { PSP_CTRL_TRIANGLE, 32768 },
+    /* Port (PSP v1.3): expose L/R also as the Xbox-style triggers (LT/RT).  Journal
+     * (Input.MenuJournal) is bound to LeftTrigger, so L opens the journal in the menus
+     * (and still works as Grab in gameplay, where Grab accepts shoulders and triggers). */
+    { PSP_CTRL_LTRIGGER, 8388608 }, { PSP_CTRL_RTRIGGER, 4194304 },
 };
 
 static float stick(unsigned char v)
@@ -388,9 +392,13 @@ void mgrt_plat_pad_state(int index, MgrtPadState *out)
         out->has |= g_buttons[i].xna;
         if (pad.Buttons & g_buttons[i].psp) out->buttons |= g_buttons[i].xna;
     }
-    out->has |= MGRT_HAS_LEFT_X | MGRT_HAS_LEFT_Y;
+    out->has |= MGRT_HAS_LEFT_X | MGRT_HAS_LEFT_Y | MGRT_HAS_LEFT_TRIGGER | MGRT_HAS_RIGHT_TRIGGER;
     out->left_x = stick(pad.Lx);
     out->left_y = -stick(pad.Ly);   /* XNA: up is positive */
+    /* Digital L/R shoulders also drive the analog trigger axes (0..1) that XNA's
+     * GamePadTriggers / LeftTriggerCheck use. */
+    out->left_trigger = (pad.Buttons & PSP_CTRL_LTRIGGER) ? 1.0f : 0.0f;
+    out->right_trigger = (pad.Buttons & PSP_CTRL_RTRIGGER) ? 1.0f : 0.0f;
 }
 
 bool mgrt_plat_pad_vibrate(int index, float left, float right)

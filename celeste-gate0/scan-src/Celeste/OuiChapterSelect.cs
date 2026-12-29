@@ -101,8 +101,12 @@ public class OuiChapterSelect : Oui
 			unselected = (ouiChapterSelectIcon = icons[area]);
 			ouiChapterSelectIcon.Unselect();
 		}
-		foreach (OuiChapterSelectIcon icon in icons)
+		// Port (PSP v1.3): indexed loop instead of foreach.  IL2C's try/finally around
+		// foreach+yield cleared the iterator state on the first yield, so only the first
+		// chapter icon was ever shown.
+		for (int i = 0; i < icons.Count; i++)
 		{
+			OuiChapterSelectIcon icon = icons[i];
 			if (icon.Area <= SaveData.Instance.UnlockedAreas && icon != unselected)
 			{
 				icon.Position = icon.HiddenPosition;
@@ -160,8 +164,9 @@ public class OuiChapterSelect : Oui
 			selected = (ouiChapterSelectIcon = icons[area]);
 			ouiChapterSelectIcon.Select();
 		}
-		foreach (OuiChapterSelectIcon icon in icons)
+		for (int i = 0; i < icons.Count; i++)
 		{
+			OuiChapterSelectIcon icon = icons[i];
 			if (selected != icon)
 			{
 				icon.Hide();

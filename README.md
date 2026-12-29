@@ -13,7 +13,7 @@ purchased copy of Celeste (Steam). The setup script bakes your copy into
 - **Python 3.8+** installed on your PC.
 - Your own purchased copy of **Celeste** installed with Steam.
 - Internet connection (the script downloads missing Python packages, the .NET 8 SDK if needed,
-  and the prebuilt `EBOOT.PBP` from the v1.2 release).
+  and the prebuilt `EBOOT.PBP` from the v1.3 release).
 - Windows, macOS or Linux.
 
 You do **not** need to install `numpy`, `Pillow`, the .NET SDK, or download the EBOOT by hand:
@@ -41,7 +41,7 @@ The script will ask you a few simple questions and do everything else:
 - finds your Celeste installation automatically (or asks you for its folder),
 - installs `numpy` and `Pillow` with `pip` if they are missing,
 - installs the **.NET 8 SDK** locally (`~/.dotnet`) if it is missing,
-- downloads the prebuilt `EBOOT.PBP` from release `v1.2` into `dist/EBOOT.PBP`,
+- downloads the prebuilt `EBOOT.PBP` from release `v1.3` into `dist/EBOOT.PBP`,
 - generates `dist/data/content.xpk` and `dist/data/audio.pak` from your Celeste copy.
 
 It may take several minutes (the audio conversion is the slowest part). When it finishes it prints
