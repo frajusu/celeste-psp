@@ -22,7 +22,7 @@ def run(cmd, env=None):
     subprocess.check_call(cmd, env=env)
 
 def find_csc():
-    for fw in ("Framework64", "Framework"):
+    for fw in ("Framework", "Framework64"):
         p = os.path.join(os.environ.get("WINDIR", r"C:\Windows"), r"Microsoft.NET", fw, r"v4.0.30319\csc.exe")
         if os.path.exists(p): return p
     raise SystemExit("csc.exe (.NET Framework 4.x) not found")
@@ -41,7 +41,7 @@ def main():
     run([sys.executable, os.path.join(HERE, "audio_parse.py")], env=env)
     run([sys.executable, os.path.join(AUDIO, "compile_events.py")], env=env)
     exe = os.path.join(AUDIO, "AudioPackBuilder.exe")
-    run([find_csc(), "/nologo", "/optimize+", "/unsafe", "/out:" + exe, os.path.join(AUDIO, "AudioPackBuilder.cs")], env=env)
+    run([find_csc(), "/nologo", "/optimize+", "/platform:x86", "/unsafe", "/out:" + exe, os.path.join(AUDIO, "AudioPackBuilder.cs")], env=env)
     outdir = os.path.join(REPO, "dist", "data")
     os.makedirs(outdir, exist_ok=True)
     out = os.path.join(outdir, "audio.pak")

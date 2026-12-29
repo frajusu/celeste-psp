@@ -148,36 +148,37 @@ def ask_celeste_dir(cli_dir):
         print("Probá con la carpeta que contiene la carpeta Content (o Celeste.app).")
 
 
+def _python_packages_ok():
+    r = subprocess.run([sys.executable, "-c", "import numpy, PIL"], capture_output=True, text=True)
+    return r.returncode == 0
+
+
 def check_python_packages(auto):
-    missing = []
-    for mod in ("numpy", "PIL"):
-        try:
-            __import__(mod)
-        except ImportError:
-            missing.append("numpy" if mod == "numpy" else "Pillow")
-    if not missing:
+    if _python_packages_ok():
         return True
-    print("Faltan paquetes de Python: %s" % ", ".join(missing))
+    print("Faltan paquetes de Python (numpy y/o Pillow).")
     if not auto:
         return False
-    if not ask_yes_no("¿Instalar %s ahora con pip?" % ", ".join(missing), True):
+    if not ask_yes_no("¿Instalar numpy y Pillow ahora con pip?", True):
         return False
-    cmd = [sys.executable, "-m", "pip", "install", "--disable-pip-version-check"] + missing
+    cmd = [sys.executable, "-m", "pip", "install", "--disable-pip-version-check", "numpy", "Pillow"]
     try:
         run(cmd)
     except subprocess.CalledProcessError:
-        print("pip falló; pruebo con --user ...")
-        run(cmd + ["--user"])
-    # verify in a fresh interpreter (current process may have cached imports, but missing ones were not imported)
-    ok = True
-    for mod in ("numpy", "PIL"):
         try:
-            __import__(mod)
-        except ImportError:
-            ok = False
-    if not ok:
+            run([sys.executable, "-m", "ensurepip", "--upgrade"])
+            run(cmd)
+        except subprocess.CalledProcessError:
+            print("pip falló; pruebo con --user ...")
+            try:
+                run(cmd + ["--user"])
+            except subprocess.CalledProcessError:
+                print("No se pudo instalar con pip. En Linux probá instalar python3-pip / python3-numpy / python3-pil, o ejecutá: python3 -m pip install --user numpy Pillow")
+                return False
+    if not _python_packages_ok():
         print("Los paquetes se instalaron pero este Python no los ve; probá reiniciar la terminal o revisar pip.")
-    return ok
+        return False
+    return True
 
 
 def dotnet_path():
