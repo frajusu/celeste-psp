@@ -145,25 +145,16 @@ or on Windows PowerShell:
 Connect the PSP by USB and copy the files to the memory stick. Create the folder if needed:
 
 ```
-ms0:/PSP/GAME/CELESTE/
+PSP/GAME/CELESTE/
     EBOOT.PBP
     data/
         content.xpk
         audio.pak
 ```
 
-On Windows (for example with drive `F:`) that is:
-
-```
-F:\PSP\GAME\CELESTE\EBOOT.PBP
-F:\PSP\GAME\CELESTE\data\content.xpk
-F:\PSP\GAME\CELESTE\data\audio.pak
-```
-
 - Do not rename `content.xpk` or `audio.pak`.
 - If you already have a `save.bin` or other files in that folder, leave them alone.
-- If the folder is `F:\PSP\GAME\CELESTE\` with an existing `data/` folder, copy the new
-  `content.xpk` and `audio.pak` into that `data/` folder.
+- If `PSP/GAME/CELESTE/data/` already exists, copy the new `content.xpk` and `audio.pak` into it.
 
 ### 7. Run and configure options
 
@@ -180,7 +171,7 @@ F:\PSP\GAME\CELESTE\data\audio.pak
 - **`content.xpk not found` / black screen:** check that `data/content.xpk` and
   `data/audio.pak` are inside the `data` folder next to `EBOOT.PBP` (exact names, lowercase).
 - **Game returns to XMB on launch:** make sure the PSP has custom firmware/HEN able to run
-  homebrew, and that `EBOOT.PBP` is under `ms0:/PSP/GAME/CELESTE/`.
+  homebrew, and that `EBOOT.PBP` is under `PSP/GAME/CELESTE/`.
 - **No sound:** `audio.pak` is missing or is an old version; rerun `prepare_audio.py` and copy
   the new file.
 - **`prepare_assets.py`: "Celeste Content folder not found":** pass the right `--celeste-dir`
