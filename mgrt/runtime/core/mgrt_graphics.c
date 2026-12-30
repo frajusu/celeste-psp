@@ -21,6 +21,12 @@
 
 #define MGRT_MAX_TEXTURES 512
 
+#if defined(MGRT_PSP_LOWRAM)
+/* Port (PSP) RAM: stream a texture asset (header at base_off, 16 bytes) straight from the
+ * package into the platform texture, without a temporary full-asset heap block. */
+extern uint32_t mgrt_gfx_texture_load_pkg(int32_t asset, uint32_t base_off, const MgrtTextureAsset *texture) __attribute__((weak));
+#endif
+
 typedef struct {
     bool     used;
     uint32_t plat;       /* platform handle */
@@ -70,6 +76,11 @@ static MgrtTex g_tex[MGRT_MAX_TEXTURES];
  * rooms/menus do not re-read them from the Memory Stick. */
 #define MGRT_PAGE_POOL 256
 #define MGRT_PAGE_HARD 384
+#elif defined(MGRT_PSP_LOWRAM)
+/* PSP-1000 build: 96 pages (~1.4 MB) is above the gameplay working set (~64-70 pages)
+ * and leaves more main RAM for flat textures/GC in heavy rooms. */
+#define MGRT_PAGE_POOL 96
+#define MGRT_PAGE_HARD 384
 #else
 #define MGRT_PAGE_POOL 128
 #define MGRT_PAGE_HARD 384
@@ -82,6 +93,8 @@ static MgrtTex g_tex[MGRT_MAX_TEXTURES];
  * LRU pool (128) as the real cache and only trim clearly stale pages above 112. */
 #if defined(MGRT_PSP_64MB)
 #define MGRT_PAGE_TRIM_LOW 224
+#elif defined(MGRT_PSP_LOWRAM)
+#define MGRT_PAGE_TRIM_LOW 80
 #else
 #define MGRT_PAGE_TRIM_LOW 112
 #endif
@@ -368,6 +381,35 @@ static int32_t register_texture(const MgrtTextureAsset *t, void *owned)
     return i;
 }
 
+#if defined(MGRT_PSP_LOWRAM)
+/* Same as register_texture, but the platform streams the pixels from the package asset. */
+static int32_t register_texture_pkg(const MgrtTextureAsset *t, int32_t asset, uint32_t base_off)
+{
+    uint32_t plat;
+    int32_t  i;
+
+    for (i = 0; i < MGRT_MAX_TEXTURES && g_tex[i].used; i++) {}
+    if (i == MGRT_MAX_TEXTURES) {
+        mgrt_plat_log("mgrt: more than 256 textures\n");
+        return -1;
+    }
+    if (mgrt_gfx_texture_load_pkg == NULL) return -1;
+    plat = mgrt_gfx_texture_load_pkg(asset, base_off, t);
+    if (plat == MGRT_NONE32) return -1;
+    memset(&g_tex[i], 0, sizeof(g_tex[i]));
+    g_tex[i].asset = -1;
+    g_tex[i].used = true;
+    g_tex[i].plat = plat;
+    g_tex[i].block = NULL;
+    g_tex[i].us = (float)t->content_width / (float)t->stored_width;
+    g_tex[i].vs = (float)t->content_height / (float)t->stored_height;
+    g_tex[i].width = t->width;
+    g_tex[i].height = t->height;
+    return i;
+}
+
+#endif
+
 /* A paged texture: only the header and the page table now; pages come with their first draw. */
 static int32_t load_paged(int32_t asset, const MgrtTextureAsset *head)
 {
@@ -444,6 +486,39 @@ static int32_t paged_page(MgrtTex *t, int col, int row)
         }
         t0 = g_mgrt_profile ? mgrt_plat_time_us() : 0;
         {
+#if defined(MGRT_PSP_LOWRAM)
+            const uint64_t dg0 = mgrt_plat_time_us();
+            uint32_t       nbytes;
+            MgrtTextureAsset pa;
+            block = NULL;
+            if (mgrt_gfx_texture_load_pkg != NULL) {
+                if (!mgrt_package_read_into_range(t->asset, t->page_offset[k], &pa, sizeof(pa))) return -1;
+            } else {
+                block = mgrt_package_read_range(t->asset, t->page_offset[k], t->page_size[k]);
+                if (block == NULL) return -1;
+                memcpy(&pa, block, sizeof(pa));
+            }
+            {
+                const uint32_t pw2 = pa.stored_width, ph2 = pa.stored_height;
+                char lb[176];
+                switch (pa.format) {
+                case MGRT_TEX_T4_GU: nbytes = (pw2 * ph2) / 2u + 16u * 4u; break;
+                case MGRT_TEX_T8_GU: nbytes = pw2 * ph2 + 256u * 4u; break;
+                case MGRT_TEX_RGBA8: nbytes = pw2 * ph2 * 4u; break;
+                default:             nbytes = pw2 * ph2 * 2u; break;
+                }
+#if defined(MGRT_MEM_REPORT)
+                snprintf(lb, sizeof(lb), "mgrt: PAGELOAD tex=%d k=%d fmt=%u sw=%u sh=%u cw=%u ch=%u w=%u h=%u rows=%u nb=%u\n",
+                         (int)(t - g_tex), (int)k, (unsigned)pa.format, (unsigned)pw2, (unsigned)ph2,
+                         (unsigned)pa.content_width, (unsigned)pa.content_height,
+                         (unsigned)pa.width, (unsigned)pa.height, (unsigned)pa.stored_rows, (unsigned)nbytes);
+                mgrt_plat_log(lb);
+#endif
+            }
+            if (mgrt_gfx_texture_load_pkg != NULL) handle = register_texture_pkg(&pa, t->asset, t->page_offset[k]);
+            else handle = register_texture((const MgrtTextureAsset *)block, NULL);
+            free(block);
+#else
             const uint64_t dg0 = mgrt_plat_time_us();
             uint32_t       nbytes;
             block = mgrt_package_read_range(t->asset, t->page_offset[k], t->page_size[k]);
@@ -468,6 +543,7 @@ static int32_t paged_page(MgrtTex *t, int col, int row)
             }
             handle = register_texture((const MgrtTextureAsset *)block, NULL);
             free(block);
+#endif
             if (handle >= 0) {
                 g_tex[handle].page_bytes = nbytes;
                 g_pv_bytes += nbytes;
@@ -489,6 +565,25 @@ static int32_t paged_page(MgrtTex *t, int col, int row)
         g_pv_loaded++;
         return handle;
     }
+#if defined(MGRT_PSP_LOWRAM)
+    t0 = g_mgrt_profile ? mgrt_plat_time_us() : 0;
+    {
+        const uint64_t dg0 = mgrt_plat_time_us();
+        block = NULL;
+        if (mgrt_gfx_texture_load_pkg != NULL) {
+            MgrtTextureAsset pa;
+            if (!mgrt_package_read_into_range(t->asset, t->page_offset[k], &pa, sizeof(pa))) return -1;
+            handle = register_texture_pkg(&pa, t->asset, t->page_offset[k]);
+        } else {
+            block = mgrt_package_read_range(t->asset, t->page_offset[k], t->page_size[k]);
+            if (block == NULL) return -1;
+            handle = register_texture((const MgrtTextureAsset *)block, NULL);
+            free(block);
+        }
+        mgrt_page_loads++;
+        mgrt_page_us += mgrt_plat_time_us() - dg0;
+    }
+#else
     t0 = g_mgrt_profile ? mgrt_plat_time_us() : 0;
     {
         const uint64_t dg0 = mgrt_plat_time_us();
@@ -499,6 +594,7 @@ static int32_t paged_page(MgrtTex *t, int col, int row)
         mgrt_page_loads++;
         mgrt_page_us += mgrt_plat_time_us() - dg0;
     }
+#endif
     if (g_mgrt_profile) mgrt_profile_add(MGRT_PROF_X2, mgrt_plat_time_us() - t0);   /* x2: pages loaded */
     if (handle < 0) {
         mgrt_plat_log("mgrt: no memory for a texture page\n");
@@ -576,6 +672,70 @@ int32_t mgrt_texture_create_paged_raw(int32_t width, int32_t height, const wchar
 }
 
 /* Loads a texture asset. Returns the handle the framework keeps in Texture2D, or -1. */
+#if defined(MGRT_PSP_LOWRAM)
+int32_t mgrt_texture_load(int32_t asset, int32_t *width, int32_t *height)
+{
+    uint32_t size;
+    void    *block;
+    int32_t  handle;
+
+    if (mgrt_package_type(asset) != MGRT_ASSET_TEXTURE) return -1;
+    if (mgrt_package_size(asset) >= 24) {
+        uint8_t phead[24];
+        if (mgrt_package_read_into_range(asset, 0, phead, 24) && (phead[13] & MGRT_TEX_FLAG_PAGED) != 0) {
+            handle = load_paged(asset, (const MgrtTextureAsset *)phead);
+            if (handle < 0) return -1;
+            *width = g_tex[handle].width;
+            *height = g_tex[handle].height;
+            {
+                char lb[224];
+                const char *nm = mgrt_package_name(asset);
+                snprintf(lb, sizeof(lb), "mgrt: TEX paged %s %dx%d grid=%ux%u\n",
+                         nm != NULL ? nm : "?", (int)g_tex[handle].width, (int)g_tex[handle].height,
+                         (unsigned)g_tex[handle].cols, (unsigned)g_tex[handle].rows);
+                mgrt_plat_log(lb);
+            }
+            return handle;
+        }
+    }
+    if (mgrt_gfx_texture_load_pkg != NULL && mgrt_package_size(asset) >= (uint32_t)sizeof(MgrtTextureAsset)) {
+        MgrtTextureAsset ta;
+        if (!mgrt_package_read_into_range(asset, 0, &ta, sizeof(ta))) return -1;
+        uint32_t kb = (uint32_t)ta.stored_width * (uint32_t)ta.stored_height * (ta.format == MGRT_TEX_RGBA8 ? 4u : 2u) / 1024u;
+        char lb[224];
+        const char *nm = mgrt_package_name(asset);
+        handle = register_texture_pkg(&ta, asset, 0);
+        snprintf(lb, sizeof(lb), "mgrt: TEX flat %s %dx%d %uKB\n",
+                 nm != NULL ? nm : "?", (int)ta.stored_width, (int)ta.stored_height, (unsigned)kb);
+        mgrt_plat_log(lb);
+        if (handle < 0) return -1;
+        g_tex[handle].asset = asset;   /* for GetData */
+        *width = g_tex[handle].width;
+        *height = g_tex[handle].height;
+        return handle;
+    }
+    block = mgrt_package_read(asset, &size);
+    if (block == NULL) return -1;
+    {
+        const MgrtTextureAsset *ta = (const MgrtTextureAsset *)block;
+        uint32_t kb = (uint32_t)ta->stored_width * (uint32_t)ta->stored_height * (ta->format == MGRT_TEX_RGBA8 ? 4u : 2u) / 1024u;
+        char lb[224];
+        const char *nm = mgrt_package_name(asset);
+        /* The platform has copied the pixels; the asset is not needed any more. */
+        handle = register_texture(ta, NULL);
+        snprintf(lb, sizeof(lb), "mgrt: TEX flat %s %dx%d %uKB\n",
+                 nm != NULL ? nm : "?", (int)ta->stored_width, (int)ta->stored_height, (unsigned)kb);
+        mgrt_plat_log(lb);
+    }
+    free(block);
+    if (handle < 0) return -1;
+    g_tex[handle].asset = asset;   /* for GetData */
+    *width = g_tex[handle].width;
+    *height = g_tex[handle].height;
+    return handle;
+}
+
+#else
 int32_t mgrt_texture_load(int32_t asset, int32_t *width, int32_t *height)
 {
     uint32_t size;
@@ -623,6 +783,8 @@ int32_t mgrt_texture_load(int32_t asset, int32_t *width, int32_t *height)
     *height = g_tex[handle].height;
     return handle;
 }
+
+#endif
 
 void mgrt_texture_size(int32_t handle, int32_t *width, int32_t *height)
 {
@@ -931,6 +1093,210 @@ static void vtx_flush(uint8_t *dst, int32_t dstW, int32_t bx, int32_t by, int32_
 /* Creates a texture from a raw ".data" virtual texture asset `name` (logical size w x h from
  * its header, stored downscaled to max_side like the game's decoder does). Returns the core
  * texture handle and the logical size, or -1 when the asset is missing or not a .data. */
+#if defined(MGRT_PSP_LOWRAM)
+int32_t mgrt_texture_create_vtex(const wchar_t *name, int32_t max_side, int32_t *out_w, int32_t *out_h)
+{
+    char       vname[512];
+    size_t     vn;
+    int32_t    asset, idx;
+    uint8_t    hdr[9];
+    int32_t    w, h, flag, scale = 1, shift = 0, dstW, dstH, vmax = max_side > 0 ? max_side : 512;
+    int32_t    curBX = -1, curBY = -1, accR = 0, accG = 0, accB = 0, accA = 0, accN = 0;
+    int32_t    px = 0, py = 0;
+    uint32_t   total, num6 = 0;
+    uint8_t   *dst;
+    VtxReader *r;
+
+    /* Baked companion (bake_vtx.py): "<path>.vt" is the same atlas already decoded, downscaled
+     * and quantised to 16 bits in the GU's order (formats 5..7): only upload it. */
+    mgrt_core_utf8(name, vname, sizeof(vname));
+    vn = strlen(vname);
+    {
+        int32_t vcap = vmax;
+        if (strstr(vname, "Atlases/Portraits/") != NULL && strstr(vname, "/textbox/") == NULL) vcap = 128;
+        vmax = vcap;
+    }
+    if (vn > 5 && strcmp(vname + vn - 5, ".data") == 0) {
+        int32_t baked;
+        memcpy(vname + vn - 5, ".vt", 4);
+        baked = raw_find_utf8(vname);
+        if (baked >= 0) {
+            const uint32_t bsize = mgrt_package_size(baked);
+            if (mgrt_gfx_texture_load_pkg != NULL && bsize >= (uint32_t)sizeof(MgrtTextureAsset)) {
+                MgrtTextureAsset t;
+                if (mgrt_package_read_into_range(baked, 0, &t, sizeof(t))) {
+                    const uint32_t sw = t.stored_width, sh = t.stored_height;
+                    uint32_t       need;
+                    if (t.format == MGRT_TEX_T4_GU) need = (sw * sh) / 2u + 16u * 4u;
+                    else if (t.format == MGRT_TEX_T8_GU) need = sw * sh + 256u * 4u;
+                    else need = sw * sh * 2u;
+                    if (((t.format >= MGRT_TEX_RGB565_GU && t.format <= MGRT_TEX_ARGB4444_GU) ||
+                         t.format == MGRT_TEX_T4_GU || t.format == MGRT_TEX_T8_GU) &&
+                        sw >= 8 && sh >= 8 && sw <= (uint32_t)vmax && sh <= (uint32_t)vmax &&
+                        (sw & (sw - 1u)) == 0 && (sh & (sh - 1u)) == 0 &&
+                        t.content_width >= 1 && t.content_width <= sw &&
+                        t.content_height >= 1 && t.content_height <= sh &&
+                        t.width > 0 && t.height > 0 &&
+                        (t.stored_rows == 0 || t.stored_rows == sh) &&
+                        bsize >= (uint32_t)sizeof(MgrtTextureAsset) + need) {
+                        const int32_t  bw = t.width, bh = t.height;
+                        const uint64_t tb = mgrt_plat_time_us();
+                        const int32_t  handle = register_texture_pkg(&t, baked, 0);
+                        const uint64_t dt = mgrt_plat_time_us() - tb;
+                        if (handle >= 0) {
+                            if (dt >= 30000) {
+                                char msg[640];
+                                snprintf(msg, sizeof(msg), "mgrt: VTX %s baked tot=%lums %dx%d\n",
+                                         vname, (unsigned long)(dt / 1000u), (int)bw, (int)bh);
+                                mgrt_plat_log(msg);
+                            }
+                            if (out_w != NULL) *out_w = bw;
+                            if (out_h != NULL) *out_h = bh;
+                            return handle;
+                        }
+                        return -1;
+                    }
+                }
+            } else {
+            void    *bblock = mgrt_package_read(baked, NULL);
+            if (bblock != NULL && bsize >= sizeof(MgrtTextureAsset)) {
+                const MgrtTextureAsset *t = (const MgrtTextureAsset *)bblock;
+                const uint32_t sw = t->stored_width, sh = t->stored_height;
+                uint32_t       need;
+                if (t->format == MGRT_TEX_T4_GU) need = (sw * sh) / 2u + 16u * 4u;
+                else if (t->format == MGRT_TEX_T8_GU) need = sw * sh + 256u * 4u;
+                else need = sw * sh * 2u;
+                if (((t->format >= MGRT_TEX_RGB565_GU && t->format <= MGRT_TEX_ARGB4444_GU) ||
+                     t->format == MGRT_TEX_T4_GU || t->format == MGRT_TEX_T8_GU) &&
+                    sw >= 8 && sh >= 8 && sw <= (uint32_t)vmax && sh <= (uint32_t)vmax &&
+                    (sw & (sw - 1u)) == 0 && (sh & (sh - 1u)) == 0 &&
+                    t->content_width >= 1 && t->content_width <= sw &&
+                    t->content_height >= 1 && t->content_height <= sh &&
+                    t->width > 0 && t->height > 0 &&
+                    (t->stored_rows == 0 || t->stored_rows == sh) &&
+                    bsize >= (uint32_t)sizeof(MgrtTextureAsset) + need) {
+                    const int32_t  bw = t->width, bh = t->height;
+                    const uint64_t tb = mgrt_plat_time_us();
+                    const int32_t  handle = register_texture(t, NULL);
+                    const uint64_t dt = mgrt_plat_time_us() - tb;
+                    free(bblock);
+                    if (handle >= 0) {
+                        if (dt >= 30000) {
+                            char msg[640];
+                            snprintf(msg, sizeof(msg), "mgrt: VTX %s baked tot=%lums %dx%d\n",
+                                     vname, (unsigned long)(dt / 1000u), (int)bw, (int)bh);
+                            mgrt_plat_log(msg);
+                        }
+                        if (out_w != NULL) *out_w = bw;
+                        if (out_h != NULL) *out_h = bh;
+                        return handle;
+                    }
+                    return -1;
+                }
+            }
+            free(bblock);
+            }
+        }
+    }
+
+    asset = mgrt_content_raw_find(name);
+    if (asset < 0 || !mgrt_package_read_into_range(asset, 0, hdr, 9)) return -1;
+    memcpy(&w, hdr, 4);
+    memcpy(&h, hdr + 4, 4);
+    flag = hdr[8] == 1;
+    if (w <= 0 || h <= 0 || w > 8192 || h > 8192) return -1;
+    while (w / scale > vmax || h / scale > vmax) {
+        scale <<= 1;
+        shift++;
+    }
+    dstW = (w + scale - 1) / scale;
+    dstH = (h + scale - 1) / scale;
+    if (dstW < 1) dstW = 1;
+    if (dstH < 1) dstH = 1;
+    for (idx = 0; idx < MGRT_MAX_TEXTURES && g_tex[idx].used; idx++) {}
+    if (idx == MGRT_MAX_TEXTURES) return -1;
+    memset(&g_tex[idx], 0, sizeof(g_tex[idx]));
+    g_tex[idx].used = true;
+    g_tex[idx].asset = -1;
+    g_tex[idx].plat = MGRT_NONE32;
+    g_tex[idx].width = w;
+    g_tex[idx].height = h;
+    g_tex[idx].cw = dstW;
+    g_tex[idx].ch = dstH;
+    g_tex[idx].rgba = (uint8_t *)calloc((size_t)dstW * (size_t)dstH, 4);
+    r = (VtxReader *)malloc(sizeof(VtxReader));
+    if (g_tex[idx].rgba == NULL || r == NULL) {
+        free(g_tex[idx].rgba);
+        free(r);
+        g_tex[idx].used = false;
+        return -1;
+    }
+    r->asset = asset;
+    r->pos = 9;
+    r->total = mgrt_package_size(asset);
+    r->off = r->len = 0;
+    dst = g_tex[idx].rgba;
+    total = (uint32_t)w * (uint32_t)h;
+
+    while (num6 < total) {
+        int32_t rl = vtx_byte(r), br, bg, bb, ba;
+        if (rl <= 0) break;
+        if (flag) {
+            ba = vtx_byte(r);
+            if (ba < 0) break;
+            if (ba > 0) {
+                bb = vtx_byte(r); bg = vtx_byte(r); br = vtx_byte(r);
+                if (bb < 0 || bg < 0 || br < 0) break;
+            } else {
+                br = bg = bb = 0;
+            }
+        } else {
+            bb = vtx_byte(r); bg = vtx_byte(r); br = vtx_byte(r);
+            if (bb < 0 || bg < 0 || br < 0) break;
+            ba = 255;
+        }
+        if (scale == 1) {
+            uint32_t last = num6 + (uint32_t)rl, col, k;
+            uint32_t *d32 = (uint32_t *)(void *)dst;
+            if (last > total) last = total;
+            col = (uint32_t)br | ((uint32_t)bg << 8) | ((uint32_t)bb << 16) | ((uint32_t)ba << 24);
+            for (k = num6; k < last; k++) d32[k] = col;
+            num6 = last;
+        } else {
+            int32_t rem = rl;
+            while (rem > 0 && num6 < total) {
+                int32_t bx = px >> shift, by = py >> shift, endx, t;
+                if (bx != curBX || by != curBY) {
+                    vtx_flush(dst, dstW, curBX, curBY, accR, accG, accB, accA, accN);
+                    curBX = bx; curBY = by;
+                    accR = accG = accB = accA = accN = 0;
+                }
+                endx = (bx + 1) << shift;
+                if (endx > w) endx = w;
+                t = endx - px;
+                if (t > rem) t = rem;
+                if ((uint32_t)t > total - num6) t = (int32_t)(total - num6);
+                accR += br * t; accG += bg * t; accB += bb * t; accA += ba * t; accN += t;
+                px += t; num6 += (uint32_t)t; rem -= t;
+                if (px >= w) { px = 0; py++; }
+            }
+        }
+    }
+    if (scale > 1) vtx_flush(dst, dstW, curBX, curBY, accR, accG, accB, accA, accN);
+    free(r);
+
+    if (!upload_created(&g_tex[idx])) {
+        free(g_tex[idx].rgba);
+        g_tex[idx].rgba = NULL;
+        g_tex[idx].used = false;
+        return -1;
+    }
+    if (out_w != NULL) *out_w = w;
+    if (out_h != NULL) *out_h = h;
+    return idx;
+}
+
+#else
 int32_t mgrt_texture_create_vtex(const wchar_t *name, int32_t max_side, int32_t *out_w, int32_t *out_h)
 {
     char       vname[512];
@@ -1095,6 +1461,8 @@ int32_t mgrt_texture_create_vtex(const wchar_t *name, int32_t max_side, int32_t 
     if (out_h != NULL) *out_h = h;
     return idx;
 }
+
+#endif
 
 /* Frees the CPU copy of a created texture (no more SetData/GetData on it): the platform's
  * pixels stay. Celeste's VirtualTexture loads each texture once (PSP memory). */
@@ -1668,6 +2036,45 @@ void mgrt_gfx_sprite_cache_reset(void)
     g_sc_fills = 0;
     g_sc_reset_frame = g_sc_frame;
 }
+#if defined(MGRT_PSP_LOWRAM)
+/* Port (PSP) RAM: true when the 512 KB glyph/sprite caches must not be allocated (main heap
+ * tight); used by both the core sprite cache and the platform glyph cache. */
+int mgrt_gfx_cache_memory_tight(void)
+{
+    int heap;
+    if (mgrt_core_heap_end == NULL) return 0;
+    heap = mgrt_core_heap_end();
+    if (heap < 0x08800000) return 0;
+#if defined(MGRT_PSP_64MB)
+    {
+        extern uint32_t mgrt_64mb_heap_cap(void);
+        return (uint32_t)(heap - 0x08800000) + 1024u * 1024u > mgrt_64mb_heap_cap();
+    }
+#else
+    return (uint32_t)(heap - 0x08800000) > 20500u * 1024u;
+#endif
+}
+#endif
+#if defined(MGRT_PSP_LOWRAM)
+static int32_t mgrt_sc_ensure_tex(int slot)
+{
+    int32_t plat;
+    int i;
+    if (g_sc_tex[slot] >= 0) return g_sc_tex[slot];
+    if (mgrt_gfx_sprite_cache_create == NULL) return -1;
+    if (mgrt_gfx_cache_memory_tight()) return -1;
+    plat = mgrt_gfx_sprite_cache_create(slot);
+    if (plat < 0) return -1;
+    for (i = 0; i < MGRT_MAX_TEXTURES; i++) if (!g_tex[i].used) break;
+    if (i >= MGRT_MAX_TEXTURES) { if (mgrt_gfx_sprite_cache_destroy != NULL) mgrt_gfx_sprite_cache_destroy(); return -1; }
+    memset(&g_tex[i], 0, sizeof(g_tex[i]));
+    g_tex[i].used = true; g_tex[i].plat = (uint32_t)plat; g_tex[i].asset = -1;
+    g_tex[i].us = 1.0f; g_tex[i].vs = 1.0f; g_tex[i].width = MGRT_SC_W; g_tex[i].height = MGRT_SC_H;
+    g_sc_tex[slot] = i;
+    return i;
+}
+
+#else
 static int32_t mgrt_sc_ensure_tex(int slot)
 {
     int32_t plat, heap;
@@ -1698,6 +2105,8 @@ static int32_t mgrt_sc_ensure_tex(int slot)
     g_sc_tex[slot] = i;
     return i;
 }
+
+#endif
 static int mgrt_sc_alloc_box(int bw, int bh, int *slot, int *ox, int *oy)
 {
     if (bw > MGRT_SC_W || bh > MGRT_SC_H) return 0;

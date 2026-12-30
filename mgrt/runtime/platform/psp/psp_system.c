@@ -310,8 +310,18 @@ void mgrt_core_trim_memory(void)
 {
     extern void mgrt_gfx_evict_raw_pages(uint32_t max_age_ms);
     extern void mgrt_gfx_sprite_cache_reset(void) __attribute__((weak));
+#if defined(MGRT_PSP_LOWRAM)
+    extern void mgrt_gfx_glyph_cache_destroy(void) __attribute__((weak));
+    extern int mgrt_gfx_cache_memory_tight(void) __attribute__((weak));
+#endif
     mgrt_gfx_evict_raw_pages(100u);
     if (mgrt_gfx_sprite_cache_reset != NULL) mgrt_gfx_sprite_cache_reset();
+#if defined(MGRT_PSP_LOWRAM)
+    /* Port (PSP) RAM: free the 512 KB glyph cache when the heap is tight so the level's
+     * textures can reuse that block (text falls back to the paged glyph path). */
+    if (mgrt_gfx_cache_memory_tight != NULL && mgrt_gfx_cache_memory_tight() &&
+        mgrt_gfx_glyph_cache_destroy != NULL) mgrt_gfx_glyph_cache_destroy();
+#endif
     malloc_trim(0);
 }
 /* Port (PSP) RAM: deep cleanup at major scene transitions (level end / overworld):
@@ -322,6 +332,9 @@ void mgrt_core_flush_memory(void)
 {
     extern void mgrt_gfx_evict_raw_pages(uint32_t max_age_ms);
     extern void mgrt_gfx_sprite_cache_reset(void) __attribute__((weak));
+#if defined(MGRT_PSP_LOWRAM)
+    extern void mgrt_gfx_glyph_cache_destroy(void) __attribute__((weak));
+#endif
     extern void mgrt_tiles_free_all(void);
     extern int32_t System_Environment_get_TickCount(void);
     extern int32_t* Monocle_VirtualTexture_nowMs_HANDLER__(void);
@@ -334,6 +347,9 @@ void mgrt_core_flush_memory(void)
     mgrt_tiles_free_all();
     mgrt_gfx_evict_raw_pages(0u);
     if (mgrt_gfx_sprite_cache_reset != NULL) mgrt_gfx_sprite_cache_reset();
+#if defined(MGRT_PSP_LOWRAM)
+    if (mgrt_gfx_glyph_cache_destroy != NULL) mgrt_gfx_glyph_cache_destroy();
+#endif
     System_GC_Collect();
     malloc_trim(0);
 }

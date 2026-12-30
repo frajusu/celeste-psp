@@ -75,8 +75,10 @@ while IFS= read -r f; do SRCS+=("$f"); done < <(find third_party/sh4zam/source/s
 objname() { echo "$OBJDIR/$(echo "$1" | sed 's|/|__|g').o"; }
 
 # Build one PRX variant. $1=name $2=object dir $3=extra CFLAGS for both compile and link.
-# Variant psp1000 is the original PSP-1000 build; psp2000 compiles with -DMGRT_PSP_64MB=1
-# (MEMSIZE=1, 64 MB user RAM, GC range/budget, page pool and sprite cache tuned for it).
+# Variant psp1000 compiles with -DMGRT_PSP_LOWRAM=1 (PSP-1000-only RAM optimizations: streaming
+# texture/page loads, glyph cache trim, page pool 96/80, slab chunks of 32 slots).
+# Variant psp2000 compiles with -DMGRT_PSP_64MB=1 (MEMSIZE=1, 64 MB user RAM, GC range/budget,
+# page pool 256/224 and sprite cache tuned for it); that variant is unchanged from v1.5.
 BUILT_PRX=""
 build_variant() {
   local name="$1" objdir="$2" extraflag="$3"
@@ -120,15 +122,14 @@ build_variant() {
 }
 
 OBJDIR="$OUTDIR/obj"
-build_variant psp1000 "$OBJDIR" "" || exit 1
+build_variant psp1000 "$OBJDIR" "-DMGRT_PSP_LOWRAM=1" || exit 1
 PRX1000="$BUILT_PRX"
 build_variant psp2000 "$OUTDIR/obj64" "-DMGRT_PSP_64MB=1" || exit 1
 PRX2000="$BUILT_PRX"
 
 # Two EBOOT variants, both MEMSIZE=1 (64 MB user RAM mode):
-#  - PSP-1000: original build, unchanged from v1.4 (psp2000-only changes are behind
-#    MGRT_PSP_64MB, so this EBOOT stays byte-identical).
-#  - PSP-2000/3000/Street: MGRT_PSP_64MB=1 build that actually uses the 64 MB.
+#  - PSP-1000: MGRT_PSP_LOWRAM=1 build with the PSP-1000 RAM optimizations (v1.6).
+#  - PSP-2000/3000/Street: MGRT_PSP_64MB=1 build (uses the full 64 MB); unchanged from v1.5.
 mksfoex -d MEMSIZE=1 'Celeste' "$OUTDIR/PARAM-PSP1000.SFO" || exit 1
 pack-pbp "$OUTDIR/EBOOT-PSP1000.PBP" "$OUTDIR/PARAM-PSP1000.SFO" "$ART/ICON0.PNG" NULL NULL "$ART/PIC1.PNG" NULL "$PRX1000" NULL || exit 1
 mksfoex -d MEMSIZE=1 'Celeste' "$OUTDIR/PARAM-PSP2000-3000.SFO" || exit 1

@@ -86,22 +86,35 @@ static uintptr_t mgrt_gc_max_trigger(void)
  * per-object overhead and much less external fragmentation / ford); larger objects still
  * use malloc. Free slots are reused within their size class. */
 #define MGRT_SLAB_NCLASS 21
+#if defined(MGRT_PSP_LOWRAM)
+#define MGRT_SLAB_MAX_CHUNKS 4096
+#else
 #define MGRT_SLAB_MAX_CHUNKS 2048
+#endif
 typedef struct { uint8_t *base; uint32_t bytes; uint16_t slots; uint16_t used; uint8_t cls; uint8_t dead; uint8_t pad[2]; } MgrtSlabChunk;
 
 /* Finer size classes (4 B steps up to 64, then ~25-50%) cut slot-rounding waste to a few
- * bytes/object. 64 slots per chunk: small chunks keep per-class phase slack low (empty
- * chunks go back to newlib). Chunk lookup on free uses a base-address-sorted index. */
+ * bytes/object. 64 slots per chunk (32 in the PSP-1000 LOWRAM build): small chunks keep
+ * per-class phase slack low (empty chunks go back to newlib). Chunk lookup on free uses a
+ * base-address-sorted index. */
 /* Port (PSP) hardware fix: every slot size is a multiple of 8 bytes. The earlier 4-byte
  * steps (20/28/36/44/52/60) left some GC objects only 4-byte aligned, which faults on
  * real MIPS hardware (PPSSPP tolerates it) on 64-bit/double field accesses. */
 static const uint16_t g_slab_sizes[MGRT_SLAB_NCLASS] = {
     16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 112, 128, 160, 192, 224, 256, 320, 384, 448, 512
 };
+#if defined(MGRT_PSP_LOWRAM)
+/* PSP-1000: smaller chunks reduce per-class phase slack in heavy rooms. */
+static const uint32_t g_slab_chunk_bytes[MGRT_SLAB_NCLASS] = {
+    512, 768, 1024, 1280, 1536, 1792, 2048, 2304, 2560, 2816, 3072, 3584, 4096,
+    5120, 6144, 7168, 8192, 10240, 12288, 14336, 16384
+};
+#else
 static const uint32_t g_slab_chunk_bytes[MGRT_SLAB_NCLASS] = {
     1024, 1536, 2048, 2560, 3072, 3584, 4096, 4608, 5120, 5632, 6144, 7168, 8192,
     10240, 12288, 14336, 16384, 20480, 24576, 28672, 32768
 };
+#endif
 static void *g_slab_free[MGRT_SLAB_NCLASS];
 static MgrtSlabChunk g_slab_chunks[MGRT_SLAB_MAX_CHUNKS];
 static uint16_t g_slab_sorted[MGRT_SLAB_MAX_CHUNKS];

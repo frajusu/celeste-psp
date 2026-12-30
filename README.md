@@ -13,7 +13,7 @@ purchased copy of Celeste (Steam). The setup script bakes your copy into
 - **Python 3.8+** installed on your PC.
 - Your own purchased copy of **Celeste** installed with Steam.
 - Internet connection (the script downloads missing Python packages, the .NET 8 SDK if needed,
-  and the prebuilt `EBOOT.PBP` for your PSP model from the v1.5 release).
+  and the prebuilt `EBOOT.PBP` for your PSP model from the v1.6 release).
 - Windows, macOS or Linux.
 
 You do **not** need to install `numpy`, `Pillow`, the .NET SDK, or download the EBOOT by hand:
@@ -42,16 +42,24 @@ The script will ask you a few simple questions and do everything else:
 - installs `numpy` and `Pillow` with `pip` if they are missing,
 - installs the **.NET 8 SDK** locally (`~/.dotnet`) if it is missing,
 - lets you choose your PSP model (**PSP-1000** or **PSP-2000 / PSP-3000 / PSP Street**) and
-  downloads the matching `EBOOT.PBP` from release `v1.5` into `dist/EBOOT.PBP`,
+  downloads the matching `EBOOT.PBP` from release `v1.6` into `dist/EBOOT.PBP`,
 - generates `dist/data/content.xpk` and `dist/data/audio.pak` from your Celeste copy.
 
 Two EBOOT builds are published with each release: `EBOOT-PSP1000.PBP` (PSP-1000) and
 `EBOOT-PSP2000-3000.PBP` (PSP-2000/3000/Street). Both request the 64 MB user memory mode
-(`MEMSIZE=1`), but the PSP-1000 build keeps the original PSP-1000 memory/GC limits and is
-byte-identical to v1.4. The PSP-2000/3000 build (`MGRT_PSP_64MB`) actually uses the 64 MB:
-GC pointer validation covers the whole 64 MB range, the GC heap budget grows from 21 MB to
-~52 MB (4 MB reserve), the sprite cache stays enabled, and the streamed texture page cache
-is doubled (256 pages). Use the build that matches your PSP model.
+(`MEMSIZE=1`), but each variant is tuned for its console:
+
+- **PSP-1000** (`MGRT_PSP_LOWRAM`, new in v1.6): PSP-1000 memory optimizations. Textures and
+  streamed atlas pages are loaded directly from `content.xpk` without temporary 512 KB heap
+  blocks; the 512 KB glyph cache is freed/disabled when the heap is tight; the streamed page
+  cache is 96 pages (trim 80); GC slab chunks use 32 slots. This fixes the out-of-memory exit
+  when entering heavy levels on PSP-1000.
+- **PSP-2000/3000/Street** (`MGRT_PSP_64MB`, unchanged from v1.5): actually uses the 64 MB:
+  GC pointer validation covers the whole 64 MB range, the GC heap budget grows from 21 MB to
+  ~52 MB (4 MB reserve), the sprite cache stays enabled, and the streamed texture page cache
+  is increased to 256 pages (trim 224). Keep using this build for 2000/3000/Street.
+
+Use the build that matches your PSP model.
 
 It may take several minutes (the audio conversion is the slowest part). When it finishes it prints
 the three files you need to copy. If a file already exists it asks whether to regenerate it.
@@ -80,6 +88,12 @@ performance for a real PSP-1000:
 - **Fondo (BG):** `On` shows backgrounds/particles/decals; `Off` hides them (big FPS gain).
 - **Animaciones:** `On` plays decorative animations; `Off` freezes non-player animations
   (dream blocks, tiles, floating debris, lamps, etc.). The player stays animated.
+
+**Important for PSP-1000:** in some heavy levels you **must** turn off **Fondo (BG)** or
+**Animaciones** (depending on the level) to avoid running out of texture memory: if backgrounds
+or animated layers are all enabled, textures can turn black in those rooms. Turning one of the
+two options off keeps the level playable; you can re-enable it later in a lighter level. The
+PSP-2000/3000 build does not need this workaround.
 
 ## Platform notes
 

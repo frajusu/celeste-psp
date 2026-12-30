@@ -27,6 +27,7 @@
 #include <vram.h>
 
 #include "../../core/mgrt_core.h"
+#include "../../core/mgrt_package.h"
 #include "../../core/mgrt_platform.h"
 #include "psp_gfx.h"
 
@@ -1169,6 +1170,118 @@ static bool upload(const MgrtTextureAsset *a, Texture *t)
     return true;
 }
 
+#if defined(MGRT_PSP_LOWRAM)
+/* Port (PSP) RAM: same as upload(), but streams the pixels from the package asset at
+ * base_off + sizeof(MgrtTextureAsset) in 8-row chunks, avoiding a temporary full-size heap
+ * block (large flat/.vt textures and streamed atlas pages). */
+static bool upload_pkg(int32_t asset, uint32_t base_off, const MgrtTextureAsset *a, Texture *t)
+{
+    const int      format = psm_of(a->format);
+    const uint32_t w = a->stored_width, h = a->stored_height;
+    const uint32_t row_bytes = psm_bytes((uint8_t)format, w, 1u);
+    const uint32_t entries = format == GU_PSM_T4 ? 16u : format == GU_PSM_T8 ? 256u : 0u;
+    uint32_t       data_off = base_off + (uint32_t)sizeof(MgrtTextureAsset);
+    void          *pixels, *clut = NULL;
+    uint8_t        clut_blocks = 0;
+    uint32_t       size;
+    bool           in_vram = false;
+    int            swz, swapfmt;
+    uint8_t       *dst;
+    uint32_t       wb, hb, by, bx;
+
+    if (format < 0 || row_bytes > 2048u) return false;
+    size = psm_bytes((uint8_t)format, w, h);
+    if (entries) {
+        clut = memalign(16, entries * 4u);
+        if (clut == NULL) return false;
+        if (!mgrt_package_read_into_range(asset, data_off, clut, entries * 4u)) { free(clut); return false; }
+        sceKernelDcacheWritebackRange(clut, entries * 4u);
+        data_off += entries * 4u;
+        clut_blocks = (uint8_t)(entries / 8u);
+    }
+    pixels = NULL;
+    if (mgrt_gfx_vram_bytes - g_vram_target_bytes + size <= MGRT_TEX_VRAM_BUDGET) {
+        pixels = vramalloc(size);
+        if (pixels != NULL) in_vram = true;
+    }
+    if (pixels == NULL) {
+        pixels = memalign(16, size);
+        if (pixels == NULL) { free(clut); return false; }
+    }
+    swz = (row_bytes >= 16u && (row_bytes & 15u) == 0u && h >= 8u && (h & 7u) == 0u);
+    swapfmt = (a->format == MGRT_TEX_RGB565 || a->format == MGRT_TEX_ARGB1555 || a->format == MGRT_TEX_ARGB4444) ? (int)a->format : 0;
+    dst = in_vram ? (uint8_t *)((uintptr_t)pixels | 0x40000000u) : (uint8_t *)pixels;
+    wb = row_bytes / 16u;
+    hb = h / 8u;
+    if (swz) {
+        static uint8_t sbuf[8u * 2048u];
+        for (by = 0; by < hb; by++) {
+            if (!mgrt_package_read_into_range(asset, data_off + by * 8u * row_bytes, sbuf, 8u * row_bytes)) goto fail;
+            for (bx = 0; bx < wb; bx++) {
+                uint8_t *out = dst + ((size_t)by * wb + bx) * 128u;
+                int j, k;
+                for (j = 0; j < 8; j++) {
+                    const uint8_t *r = sbuf + (size_t)j * row_bytes + (size_t)bx * 16u;
+                    if (swapfmt) {
+                        const uint16_t *rs = (const uint16_t *)r;
+                        uint16_t *rd = (uint16_t *)(out + (size_t)j * 16u);
+                        for (k = 0; k < 8; k++) rd[k] = swz_swap_word(rs[k], swapfmt);
+                    } else {
+                        memcpy(out + (size_t)j * 16u, r, 16u);
+                    }
+                }
+            }
+        }
+    } else {
+        for (by = 0; by < h; by++) {
+            uint8_t *row = dst + (size_t)by * row_bytes;
+            if (!mgrt_package_read_into_range(asset, data_off + by * row_bytes, row, row_bytes)) goto fail;
+            if (swapfmt) swap_red_blue((uint16_t *)row, row_bytes / 2u, swapfmt);
+        }
+    }
+    if (!in_vram) sceKernelDcacheWritebackRange(pixels, size);
+    t->pixels = pixels;
+    t->in_vram = in_vram;
+    t->psm = (uint8_t)format;
+    t->clut = clut;
+    t->clut_blocks = clut_blocks;
+    t->swizzled = swz != 0;
+    t->stamp = next_tex_stamp();
+    return true;
+fail:
+    if (in_vram) vfree(pixels); else free(pixels);
+    free(clut);
+    return false;
+}
+
+uint32_t mgrt_gfx_texture_load_pkg(int32_t asset, uint32_t base_off, const MgrtTextureAsset *texture)
+{
+    uint32_t i;
+    if (!usable(texture)) return MGRT_NONE32;
+    for (i = 0; i < MAX_TEXTURES; i++) {
+        Texture *t = &g_textures[i];
+        if (t->pixels != NULL) continue;
+        if (!upload_pkg(asset, base_off, texture, t)) {
+            mgrt_plat_log("mgrt: no memory for a texture\n");
+            return MGRT_NONE32;
+        }
+        t->width = texture->stored_width;
+        t->height = texture->stored_height;
+        t->target = false;
+        t->bytes = psm_bytes(t->psm, t->width, t->height) + (t->psm == GU_PSM_T4 ? 64u : t->psm == GU_PSM_T8 ? 1024u : 0u);
+        if (t->in_vram) mgrt_gfx_vram_bytes += t->bytes;
+        else mgrt_gfx_main_tex_bytes += t->bytes;
+        mgrt_gfx_tex_count++;
+        g_fq_seen[i] = 0;
+        g_state_invalidate();
+        return i;
+    }
+    mgrt_plat_log("mgrt: more than 256 textures\n");
+    return MGRT_NONE32;
+}
+
+#endif
+
 uint32_t mgrt_gfx_texture_load(const MgrtTextureAsset *texture)
 {
     uint32_t i;
@@ -1296,8 +1409,16 @@ static void glyph_cache_frame(void)
 }
 static int glyph_cache_create(void)
 {
+#if defined(MGRT_PSP_LOWRAM)
+    extern int mgrt_gfx_cache_memory_tight(void);
+#endif
     int i; Texture *t; void *px;
     if (g_gc_tex >= 0) return 1;
+#if defined(MGRT_PSP_LOWRAM)
+    /* Port (PSP) RAM: 512 KB cache only when the main heap is not tight (menus/Overworld);
+     * in gameplay rooms text falls back to the normal paged glyph draw. */
+    if (mgrt_gfx_cache_memory_tight()) return 0;
+#endif
     for (i = 0; i < MAX_TEXTURES; i++) if (g_textures[i].pixels == NULL) break;
     if (i == MAX_TEXTURES) return 0;
     px = memalign(16, (size_t)GC_W * GC_H * 2u);
@@ -1319,6 +1440,27 @@ static int glyph_cache_create(void)
     g_state_invalidate();
     return 1;
 }
+#if defined(MGRT_PSP_LOWRAM)
+/* Port (PSP) RAM: free the 512 KB glyph cache on scene transitions / when the heap is tight;
+ * PixelFontSize notices the new generation and falls back to the paged glyph path. */
+void mgrt_gfx_glyph_cache_destroy(void)
+{
+    int h = g_gc_tex;
+    if (h >= 0 && h < MAX_TEXTURES) {
+        Texture *t = &g_textures[h];
+        if (t->pixels != NULL) {
+            retire_tex(t->pixels, t->in_vram, t->clut);
+            if (t->in_vram) mgrt_gfx_vram_bytes -= t->bytes; else mgrt_gfx_main_tex_bytes -= t->bytes;
+            if (t->bytes != 0) mgrt_gfx_tex_count--;
+            memset(t, 0, sizeof(*t));
+        }
+    }
+    g_gc_tex = -1;
+    g_gc_pixels = NULL;
+    glyph_cache_reset();
+    g_state_invalidate();
+}
+#endif
 static inline uint8_t gc_src_byte(const Texture *s, int x, int y, uint32_t rowbytes)
 {
     const uint32_t rb_off = (s->psm == GU_PSM_T8) ? (uint32_t)x : (uint32_t)(x >> 1);
