@@ -65,15 +65,26 @@ static MgrtTex g_tex[MGRT_MAX_TEXTURES];
  * thrashing (title + main menu + file select + journal). */
 /* Port (PSP): pool cap 144 -> 112 pages (18 -> 14 MB) with the same 96-page trim low; HARD keeps
  * the old worst case for a single batch that touches more than the pool. */
+#if defined(MGRT_PSP_64MB)
+/* PSP-2000/3000 build (64 MB user RAM): keep more streamed atlas pages cached so
+ * rooms/menus do not re-read them from the Memory Stick. */
+#define MGRT_PAGE_POOL 256
+#define MGRT_PAGE_HARD 384
+#else
 #define MGRT_PAGE_POOL 128
 #define MGRT_PAGE_HARD 384
+#endif
 /* Proactive trim (Port PSP): pages that have not been drawn for a while are evicted while
  * more than MGRT_PAGE_TRIM_LOW pages are loaded, so the menus / Overworld after a level do
  * not keep the level's pages forever. Pages still being drawn are never old enough. */
 /* Port (PSP) IO: the trim low floor was 64 pages, right at the gameplay working set (~64-70
  * pages), so pages were evicted and re-read from the Memory Stick every few seconds. Keep the
  * LRU pool (128) as the real cache and only trim clearly stale pages above 112. */
+#if defined(MGRT_PSP_64MB)
+#define MGRT_PAGE_TRIM_LOW 224
+#else
 #define MGRT_PAGE_TRIM_LOW 112
+#endif
 #define MGRT_PAGE_TRIM_AGE_MS 15000u
 #define MGRT_PAGE_TRIM_EVERY_MS 2000u
 static uint32_t g_pv_gen = 1;     /* incremented after each batch is drawn */
@@ -1665,10 +1676,18 @@ static int32_t mgrt_sc_ensure_tex(int slot)
     if (mgrt_gfx_sprite_cache_create == NULL) return -1;
     /* Port (PSP) RAM: do not take 512 KB for the sprite cache when the main heap is tight
      * (gameplay rooms); sprites fall back to the normal paged draw. */
+#if defined(MGRT_PSP_64MB)
+    if (mgrt_core_heap_end != NULL) {
+        extern uint32_t mgrt_64mb_heap_cap(void);
+        heap = mgrt_core_heap_end();
+        if (heap >= 0x08800000 && (uint32_t)(heap - 0x08800000) + 1024u * 1024u > mgrt_64mb_heap_cap()) return -1;
+    }
+#else
     if (mgrt_core_heap_end != NULL) {
         heap = mgrt_core_heap_end();
         if (heap >= 0x08800000 && (uint32_t)(heap - 0x08800000) > 20500u * 1024u) return -1;
     }
+#endif
     plat = mgrt_gfx_sprite_cache_create(slot);
     if (plat < 0) return -1;
     for (i = 0; i < MGRT_MAX_TEXTURES; i++) if (!g_tex[i].used) break;

@@ -13,7 +13,7 @@ purchased copy of Celeste (Steam). The setup script bakes your copy into
 - **Python 3.8+** installed on your PC.
 - Your own purchased copy of **Celeste** installed with Steam.
 - Internet connection (the script downloads missing Python packages, the .NET 8 SDK if needed,
-  and the prebuilt `EBOOT.PBP` for your PSP model from the v1.4 release).
+  and the prebuilt `EBOOT.PBP` for your PSP model from the v1.5 release).
 - Windows, macOS or Linux.
 
 You do **not** need to install `numpy`, `Pillow`, the .NET SDK, or download the EBOOT by hand:
@@ -42,13 +42,16 @@ The script will ask you a few simple questions and do everything else:
 - installs `numpy` and `Pillow` with `pip` if they are missing,
 - installs the **.NET 8 SDK** locally (`~/.dotnet`) if it is missing,
 - lets you choose your PSP model (**PSP-1000** or **PSP-2000 / PSP-3000 / PSP Street**) and
-  downloads the matching `EBOOT.PBP` from release `v1.4` into `dist/EBOOT.PBP`,
+  downloads the matching `EBOOT.PBP` from release `v1.5` into `dist/EBOOT.PBP`,
 - generates `dist/data/content.xpk` and `dist/data/audio.pak` from your Celeste copy.
 
 Two EBOOT builds are published with each release: `EBOOT-PSP1000.PBP` (PSP-1000) and
-`EBOOT-PSP2000-3000.PBP` (PSP-2000/3000/Street). They use identical game code; the
-PSP-2000/3000 build runs in 32 MB memory mode so the PSP-1000-tuned memory/GC limits do not
-hurt performance on 64 MB consoles. Use the build that matches your PSP model.
+`EBOOT-PSP2000-3000.PBP` (PSP-2000/3000/Street). Both request the 64 MB user memory mode
+(`MEMSIZE=1`), but the PSP-1000 build keeps the original PSP-1000 memory/GC limits and is
+byte-identical to v1.4. The PSP-2000/3000 build (`MGRT_PSP_64MB`) actually uses the 64 MB:
+GC pointer validation covers the whole 64 MB range, the GC heap budget grows from 21 MB to
+~52 MB (4 MB reserve), the sprite cache stays enabled, and the streamed texture page cache
+is doubled (256 pages). Use the build that matches your PSP model.
 
 It may take several minutes (the audio conversion is the slowest part). When it finishes it prints
 the three files you need to copy. If a file already exists it asks whether to regenerate it.

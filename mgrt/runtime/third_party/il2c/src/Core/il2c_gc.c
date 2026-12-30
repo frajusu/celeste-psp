@@ -12,6 +12,13 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+#if defined(MGRT_PSP_64MB)
+/* PSP-2000/3000 with MEMSIZE=1: user RAM extends to 0x0c000000 (56 MB). */
+#define MGRT_PSP_USER_RAM_END 0x0c000000u
+#else
+#define MGRT_PSP_USER_RAM_END 0x0a000000u
+#endif
+
 ///////////////////////////////////////////////////////////////////////////////////////////////////////
 
 extern IL2C_TLS_INDEX g_TlsIndex__;
@@ -40,9 +47,9 @@ static const char *gc_type_name(IL2C_RUNTIME_TYPE type)
 {
     uintptr_t t = (uintptr_t)type;
     uintptr_t n;
-    if (t < 0x08800000u || t >= 0x0a000000u || (t & 3u) != 0u) return "?";
+    if (t < 0x08800000u || t >= MGRT_PSP_USER_RAM_END || (t & 3u) != 0u) return "?";
     n = *(const uintptr_t *)type;
-    if (n < 0x08800000u || n >= 0x0a000000u) return "?";
+    if (n < 0x08800000u || n >= MGRT_PSP_USER_RAM_END) return "?";
     return (const char *)n;
 }
 
@@ -52,7 +59,7 @@ static const char *gc_type_name(IL2C_RUNTIME_TYPE type)
 static inline int gc_in_ram(const void *p)
 {
     uintptr_t v = (uintptr_t)p;
-    return v >= 0x08800000u && v < 0x0a000000u;
+    return v >= 0x08800000u && v < MGRT_PSP_USER_RAM_END;
 }
 static inline int gc_ptr_ok(const void *p)
 {
@@ -75,7 +82,7 @@ static int gc_type_ok_depth(IL2C_RUNTIME_TYPE t, int depth)
     const char *nm;
     IL2C_RUNTIME_TYPE base;
     if (depth > 24) return 0;
-    if (v < 0x08800000u || v >= 0x0a000000u || (v & 3u) != 0u) return 0;
+    if (v < 0x08800000u || v >= MGRT_PSP_USER_RAM_END || (v & 3u) != 0u) return 0;
     nm = t->pTypeName;
     if (!gc_in_ram(nm)) return 0;
     flags = t->flags;
@@ -113,7 +120,7 @@ int mgrt_gc_range_ok(const void *p, uintptr_t n)
     if (v < 0x08800000u || n > 0x02000000u) return 0;
     end = v + n;
     if (end < v) return 0;
-    return end <= 0x0a000000u;
+    return end <= MGRT_PSP_USER_RAM_END;
 }
 
 // Stop the world global lock.

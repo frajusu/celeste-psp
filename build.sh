@@ -36,6 +36,7 @@ if ! command -v psp-gcc >/dev/null 2>&1; then
   exit 1
 fi
 PSP_HOME="$(cd "$(dirname "$(command -v psp-gcc)")/.." && pwd)"
+export PATH="$PSP_HOME/bin:$PATH"
 PSP_HOME_W="$(cygpath -m "$PSP_HOME" 2>/dev/null || echo "$PSP_HOME")"
 export PSP_HOME PSP_HOME_W
 if [ ! -f "$R/$GEN/src/Scan_build.c" ]; then
@@ -45,7 +46,7 @@ fi
 
 cd "$R" || exit 1
 mkdir -p "$OBJDIR" || exit 1
-if [ "$CLEAN" = 1 ]; then rm -rf "$OBJDIR"; mkdir -p "$OBJDIR"; fi
+if [ "$CLEAN" = 1 ]; then rm -rf "$OBJDIR" "$OUTDIR/obj64"; fi
 
 CFLAGS=(
   -std=gnu11 "-DMGRT_GAME_NAME=\"celeste\"" -Werror=implicit-function-declaration
@@ -73,48 +74,65 @@ while IFS= read -r f; do SRCS+=("$f"); done < <(find third_party/sh4zam/source/s
 
 objname() { echo "$OBJDIR/$(echo "$1" | sed 's|/|__|g').o"; }
 
-JOBS_LIST=()
-for s in "${SRCS[@]}"; do
-  o=$(objname "$s")
-  if [ ! -f "$o" ] || [ "$s" -nt "$o" ]; then JOBS_LIST+=("$s"); fi
-done
-echo "sources=${#SRCS[@]} to_compile=${#JOBS_LIST[@]} jobs=$JOBS"
+# Build one PRX variant. $1=name $2=object dir $3=extra CFLAGS for both compile and link.
+# Variant psp1000 is the original PSP-1000 build; psp2000 compiles with -DMGRT_PSP_64MB=1
+# (MEMSIZE=1, 64 MB user RAM, GC range/budget, page pool and sprite cache tuned for it).
+BUILT_PRX=""
+build_variant() {
+  local name="$1" objdir="$2" extraflag="$3"
+  local jobs_list=() s o
+  mkdir -p "$objdir" || exit 1
+  for s in "${SRCS[@]}"; do
+    o="$objdir/$(echo "$s" | sed 's|/|__|g').o"
+    if [ ! -f "$o" ] || [ "$s" -nt "$o" ]; then jobs_list+=("$s"); fi
+  done
+  echo "[$name] sources=${#SRCS[@]} to_compile=${#jobs_list[@]} jobs=$JOBS"
+  if [ "${#jobs_list[@]}" -gt 0 ]; then
+    printf '%s
+' "${jobs_list[@]}" | xargs -P "$JOBS" -I{} bash -c '
+      OBJDIR="$1"; GEN="$2"; ART="$3"; PSP_HOME_W="$4"; EXTRA_FLAG="$5"; src="$6"
+      obj="$OBJDIR/$(echo "$src" | sed "s|/|__|g").o"
+      extra="-O2 -ffunction-sections -fdata-sections"
+      case "$src" in
+        *Scan_build.c) extra="-O2 -fno-inline -ffunction-sections -fdata-sections" ;;
+        *mgrt_wchar.c) extra="-O2 -ffunction-sections -fdata-sections -fno-builtin" ;;
+      esac
+      rm -f "$obj"
+      psp-gcc -std=gnu11 -DMGRT_GAME_NAME="\"celeste\"" -Werror=implicit-function-declaration \
+        -Iruntime/third_party/il2c/include -Iruntime/third_party/il2c/src -I$GEN/include -I$GEN/src -Iruntime/core \
+        -O2 $extra -fshort-wchar -G0 -DIL2C_RETRO -DMGRT_DATA_DIR="\"data\"" -D_PSP_FW_VERSION=600 \
+        -I"$PSP_HOME_W/psp/include" -I"$PSP_HOME_W/psp/sdk/include" -Ithird_party/sh4zam/include -DSHZ_TLS_MODEL=0 \
+        -Wno-incompatible-pointer-types -Wno-int-conversion -Wno-discarded-qualifiers \
+        -DMGRT_PSP_LOGFILE -DMGRT_GC_THRESHOLD=8388608 -Ithird_party/stb $EXTRA_FLAG \
+        -c "$src" -o "$obj" 2>&1 | grep -E "error|Error" | head -5
+      test -f "$obj"
+    ' _ "$objdir" "$GEN" "$ART" "$PSP_HOME_W" "$extraflag" {} || { echo "[$name] COMPILE FAILED"; exit 1; }
+  fi
+  local objs=() cflags=("${CFLAGS[@]}")
+  for s in "${SRCS[@]}"; do objs+=("$objdir/$(echo "$s" | sed 's|/|__|g').o"); done
+  [ -n "$extraflag" ] && cflags+=("$extraflag")
+  echo "[$name] linking..."
+  local elf="$OUTDIR/celeste-$name.elf" prx="$OUTDIR/celeste-$name.prx"
+  psp-gcc "${cflags[@]}" "${objs[@]}" -o "$elf" "${LIBS[@]}" || { echo "[$name] LINK FAILED"; exit 1; }
+  psp-fixup-imports "$elf" || exit 1
+  psp-prxgen "$elf" "$prx" || exit 1
+  BUILT_PRX="$prx"
+}
 
-export OBJDIR GEN ART
-if [ "${#JOBS_LIST[@]}" -gt 0 ]; then
-  printf '%s\n' "${JOBS_LIST[@]}" | xargs -P "$JOBS" -I{} bash -c '
-    OBJDIR="$OBJDIR"; GEN="$GEN"; ART="$ART"
-    src="$1"
-    obj="$OBJDIR/$(echo "$src" | sed "s|/|__|g").o"
-    extra="-O2 -ffunction-sections -fdata-sections"
-    case "$src" in
-      *Scan_build.c) extra="-O2 -fno-inline -ffunction-sections -fdata-sections" ;;
-      *mgrt_wchar.c) extra="-O2 -ffunction-sections -fdata-sections -fno-builtin" ;;
-    esac
-    rm -f "$obj"
-    psp-gcc -std=gnu11 -DMGRT_GAME_NAME="\"celeste\"" -Werror=implicit-function-declaration \
-      -Iruntime/third_party/il2c/include -Iruntime/third_party/il2c/src -I$GEN/include -I$GEN/src -Iruntime/core \
-      -O2 $extra -fshort-wchar -G0 -DIL2C_RETRO -DMGRT_DATA_DIR="\"data\"" -D_PSP_FW_VERSION=600 \
-      -I"$PSP_HOME_W/psp/include" -I"$PSP_HOME_W/psp/sdk/include" -Ithird_party/sh4zam/include -DSHZ_TLS_MODEL=0 \
-      -Wno-incompatible-pointer-types -Wno-int-conversion -Wno-discarded-qualifiers \
-      -DMGRT_PSP_LOGFILE -DMGRT_GC_THRESHOLD=8388608 -Ithird_party/stb \
-      -c "$src" -o "$obj" 2>&1 | grep -E "error|Error" | head -5
-    test -f "$obj"
-  ' _ {} || { echo "COMPILE FAILED"; exit 1; }
-fi
+OBJDIR="$OUTDIR/obj"
+build_variant psp1000 "$OBJDIR" "" || exit 1
+PRX1000="$BUILT_PRX"
+build_variant psp2000 "$OUTDIR/obj64" "-DMGRT_PSP_64MB=1" || exit 1
+PRX2000="$BUILT_PRX"
 
-OBJS=()
-for s in "${SRCS[@]}"; do OBJS+=("$(objname "$s")"); done
-echo "linking..."
-psp-gcc "${CFLAGS[@]}" "${OBJS[@]}" -o "$OUTDIR/celeste.elf" "${LIBS[@]}" || { echo "LINK FAILED"; exit 1; }
-psp-fixup-imports "$OUTDIR/celeste.elf" || exit 1
-psp-prxgen "$OUTDIR/celeste.elf" "$OUTDIR/celeste.prx" || exit 1
-# Two EBOOT variants: PSP-1000 uses MEMSIZE=1; PSP-2000/3000/Street uses MEMSIZE=0
-# (32 MB mode) so the PSP-1000-tuned memory/GC limits do not hurt 64 MB consoles.
+# Two EBOOT variants, both MEMSIZE=1 (64 MB user RAM mode):
+#  - PSP-1000: original build, unchanged from v1.4 (psp2000-only changes are behind
+#    MGRT_PSP_64MB, so this EBOOT stays byte-identical).
+#  - PSP-2000/3000/Street: MGRT_PSP_64MB=1 build that actually uses the 64 MB.
 mksfoex -d MEMSIZE=1 'Celeste' "$OUTDIR/PARAM-PSP1000.SFO" || exit 1
-pack-pbp "$OUTDIR/EBOOT-PSP1000.PBP" "$OUTDIR/PARAM-PSP1000.SFO" "$ART/ICON0.PNG" NULL NULL "$ART/PIC1.PNG" NULL "$OUTDIR/celeste.prx" NULL || exit 1
-mksfoex -d MEMSIZE=0 'Celeste' "$OUTDIR/PARAM-PSP2000-3000.SFO" || exit 1
-pack-pbp "$OUTDIR/EBOOT-PSP2000-3000.PBP" "$OUTDIR/PARAM-PSP2000-3000.SFO" "$ART/ICON0.PNG" NULL NULL "$ART/PIC1.PNG" NULL "$OUTDIR/celeste.prx" NULL || exit 1
+pack-pbp "$OUTDIR/EBOOT-PSP1000.PBP" "$OUTDIR/PARAM-PSP1000.SFO" "$ART/ICON0.PNG" NULL NULL "$ART/PIC1.PNG" NULL "$PRX1000" NULL || exit 1
+mksfoex -d MEMSIZE=1 'Celeste' "$OUTDIR/PARAM-PSP2000-3000.SFO" || exit 1
+pack-pbp "$OUTDIR/EBOOT-PSP2000-3000.PBP" "$OUTDIR/PARAM-PSP2000-3000.SFO" "$ART/ICON0.PNG" NULL NULL "$ART/PIC1.PNG" NULL "$PRX2000" NULL || exit 1
 mkdir -p "$ROOT/dist"
 cp -f "$OUTDIR/EBOOT-PSP1000.PBP" "$ROOT/dist/EBOOT-PSP1000.PBP"
 cp -f "$OUTDIR/EBOOT-PSP2000-3000.PBP" "$ROOT/dist/EBOOT-PSP2000-3000.PBP"

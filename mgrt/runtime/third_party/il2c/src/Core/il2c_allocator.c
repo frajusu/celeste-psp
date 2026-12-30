@@ -35,10 +35,37 @@ static uintptr_t g_gc_trigger__ = (384u * 1024u);
  * keep the high-water mark under 21 MB and let garbage accumulate up to that budget (capped at
  * 4 MB) between collections. With plenty of headroom (boot/menus) this avoids dozens of tiny
  * collections; near the limit it collects often enough to stay safe. */
+#if defined(MGRT_PSP_64MB)
+/* PSP-2000/3000 build (MEMSIZE=1): use the 64 MB user RAM ceiling
+ * (0x08800000..0x0c000000, 56 MB) with a 4 MB safety reserve for non-GC
+ * allocations instead of the PSP-1000 21 MB cap. */
+uint32_t mgrt_64mb_heap_cap(void)
+{
+    static uint32_t cap;
+    if (cap == 0u) {
+        const uint32_t reserve = 4096u * 1024u;
+        cap = (uint32_t)(0x0c000000u - 0x08800000u) - reserve; /* 52 MB */
+    }
+    return cap;
+}
+#endif
 #define MGRT_GC_HEAP_CAP (21000u * 1024u)
 extern int mgrt_core_heap_end(void) __attribute__((weak));
 static uintptr_t mgrt_gc_max_trigger(void)
 {
+#if defined(MGRT_PSP_64MB)
+    uintptr_t heap_used, cap;
+    if (mgrt_core_heap_end == NULL) return MGRT_GC_MAX;
+    heap_used = (uintptr_t)mgrt_core_heap_end();
+    if (heap_used < 0x08800000u) heap_used = 0x08800000u;
+    heap_used -= 0x08800000u;
+    cap = (uintptr_t)mgrt_64mb_heap_cap();
+    if (heap_used < cap) {
+        const uintptr_t room = cap - heap_used;
+        return room > (4u * 1024u * 1024u) ? (4u * 1024u * 1024u) : room;
+    }
+    return 128u * 1024u;
+#else
     uintptr_t heap_used;
     if (mgrt_core_heap_end == NULL) return MGRT_GC_MAX;
     heap_used = (uintptr_t)mgrt_core_heap_end();
@@ -49,6 +76,7 @@ static uintptr_t mgrt_gc_max_trigger(void)
         return room > (4u * 1024u * 1024u) ? (4u * 1024u * 1024u) : room;
     }
     return 128u * 1024u;
+#endif
 }
 
 /* Port (PSP) Fase RAM: GC-object slab allocator (feature bit 0, see psp_system.c features.cfg).

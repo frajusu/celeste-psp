@@ -10,7 +10,7 @@ It guides you through everything needed to play on a PSP:
   2. installs the Python packages (`numpy`, `Pillow`) if missing,
   3. installs the .NET 8 SDK if missing (local user install, no admin needed),
   4. lets you choose your PSP model (PSP-1000 or PSP-2000/3000/Street) and
-     downloads the matching prebuilt EBOOT.PBP from release v1.4 if needed,
+     downloads the matching prebuilt EBOOT.PBP from release v1.5 if needed,
   5. runs the existing asset scripts:
        - Windows:     prepare_assets.py + prepare_audio.py
        - macOS/Linux: prepare_assets.py + prepare_audio_unix.py
@@ -32,7 +32,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 TOOLS = HERE / "celeste-gate0" / "tools"
 DIST = HERE / "dist"
-EBOOT_VERSION = "v1.4"
+EBOOT_VERSION = "v1.5"
 EBOOT_RELEASE_URL = "https://github.com/frajusu/celeste-psp/releases/download/%s" % EBOOT_VERSION
 PSP_MODELS = {
     "1000": ("PSP-1000", "EBOOT-PSP1000.PBP"),
@@ -273,9 +273,9 @@ def ask_psp_model(cli_model):
     if cli_model:
         return cli_model
     print("Which PSP model are you using?")
-    print("  1) PSP-1000")
-    print("  2) PSP-2000 / PSP-3000 / PSP Street")
-    print("The installer downloads the matching EBOOT.PBP (both use the same game data).")
+    print("  1) PSP-1000 (original PSP-1000 memory build)")
+    print("  2) PSP-2000 / PSP-3000 / PSP Street (uses the full 64 MB RAM)")
+    print("The installer downloads the EBOOT.PBP for your model (both use the same game data).")
     while True:
         try:
             ans = input("Select [1/2] (default 2): ").strip().lower()
